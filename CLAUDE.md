@@ -415,6 +415,11 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   One of the three links supplied on 2026-09-06 carried `elevati09-20` — copied from someone
   else's page, so it would have paid a stranger; it was held back until a fresh link was cut.
   All three were re-verified on 2026-09-07 and are correct.
+  **`link.amazon/<id>` short links** (the Intermarket entry since 2026-11-29) answer a HEAD with
+  **404**, which looks like a dead link and is not: GET them and follow the chain
+  (`link.amazon` → `amzlinks.in` → the local store) with a browser user agent, then apply the
+  same anchored grep to the last hop. From here that hop lands on amazon.de, which is the
+  geo-redirect doing its job, not a hardcoded marketplace.
   The two standing paragraphs at the top are load-bearing and were rewritten twice the same
   day: the first says none of it is the desk's work; the second says which links are paid and
   states outright that **the shelf leads the page because it pays**. The original single
