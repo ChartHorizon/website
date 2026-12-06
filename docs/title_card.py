@@ -279,7 +279,12 @@ def front_matter(slug: str) -> dict:
     return yaml.safe_load(text[3:end]) or {}
 
 
-def render(slug: str, motif: str, chart: pathlib.Path | None) -> None:
+def compose(slug: str, motif: str, chart: pathlib.Path | None,
+            edition: str | None = None) -> Image.Image:
+    """The finished 1280x720 card, unsaved. `edition` overrides the front matter's for the
+    kicker only: it is how a card is re-lettered after a post changes section (2026-12-06,
+    when 23 Tape notes became Wire reports and Explainers) without re-rendering it, by
+    rendering the kicker strip twice and swapping just that strip into the published card."""
     fm = front_matter(slug)
     title = str(fm["title"])
     # A post that pins its publication TIME (to break a same-day tie on the cover)
@@ -291,7 +296,7 @@ def render(slug: str, motif: str, chart: pathlib.Path | None) -> None:
         date = datetime.date.fromisoformat(date.split()[0])
     # The kicker names the post's edition: `edition:` front matter when it has one (Full
     # Hand reports do), the Weekly Tape otherwise, which is every other post with a card.
-    edition = str(fm.get("edition") or "Weekly Tape").upper()
+    edition = str(edition or fm.get("edition") or "Weekly Tape").upper()
     kicker = f"{edition}  ·  {date.strftime('%B %-d, %Y').upper()}"
 
     img = base_photo(motif)
@@ -323,7 +328,11 @@ def render(slug: str, motif: str, chart: pathlib.Path | None) -> None:
     wb = d.textbbox((0, 0), "CHARTHORIZON", font=wf)
     d.text((W - m - (wb[2] - wb[0]), m), "CHARTHORIZON", font=wf, fill=CREAM)
 
-    out = img.resize((1280, 720), Image.LANCZOS)
+    return img.resize((1280, 720), Image.LANCZOS)
+
+
+def render(slug: str, motif: str, chart: pathlib.Path | None) -> None:
+    out = compose(slug, motif, chart)
     dest = REPO / "assets/posts" / slug
     dest.mkdir(parents=True, exist_ok=True)
     out.save(dest / "title.jpg", "JPEG", quality=86, optimize=True, progressive=True)
