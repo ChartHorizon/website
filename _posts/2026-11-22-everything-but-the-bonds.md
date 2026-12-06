@@ -9,6 +9,7 @@ image: /assets/posts/2026-11-22-everything-but-the-bonds/title.jpg
 image_alt: "Title card: a vault door, with the December 2026 gold contract's price action since June drawn across it"
 seo_title: "Gold Sold With Stocks in the Nasdaq's Worst Week Since 2020"
 description: "The Nasdaq 100 fell 10.4% and gold 9.5% in a week as real yields dropped: a dash for cash, not a rates trade. Gold's producers are the least short since 2014."
+markets: ["Nasdaq 100", "Gold", "Treasuries"]
 ---
 
 The Nasdaq 100 lost 10.4 per cent in the week to Friday, its worst week since March 2020. It

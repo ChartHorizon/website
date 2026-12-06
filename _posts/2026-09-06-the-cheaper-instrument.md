@@ -11,6 +11,7 @@ image: /assets/posts/2026-09-06-the-cheaper-instrument/title.jpg
 image_alt: "Title card: a crowd of traders bidding in a 1920 pit, with the summer's dollar-yen price action drawn across it"
 seo_title: "Japan's ¥15.39tn Yen Intervention Bought Nothing"
 description: "Tokyo spent ¥15.39 trillion in a month, the largest ever recorded. On 3 September the yen gained 2.18 per cent with no official money behind it."
+markets: ["Yen"]
 ---
 
 There are two ways for a government to buy its own currency. It can buy the currency, or it can

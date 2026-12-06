@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-02-sold-by-the-longs/title.jpg
 image_alt: "Title card: an assay balance and a rank of plain bullion bars, with the December 2026 gold contract's price action since June drawn across it"
 seo_title: "Gold and Silver COT: Hedgers Buy Back, Open Interest Falls"
 description: "Gold is 30% off its record. Producers hold their lightest hedge book in years and open interest fell against its season, but the spread has not turned."
+markets: ["Gold", "Silver"]
 ---
 
 Gold's front-month future settled at $3,898.90 on Friday, its lowest close since 2 October last

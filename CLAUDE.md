@@ -81,6 +81,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
      market**, one dashboard chart card shot with `&paper=1` as its `image:` (with
      `image_w`/`image_h`, so the cover shows it whole), and always the researched news behind
      the move. Longer multi-market pieces are a Tape or an Explainer.
+     **The format is what a report is since 2026-12-06, not what the archive is**: the 17 reports
+     relabelled that day run 1,000-2,800 words, 16 lead with a title card and some cover several
+     markets. `/wire/` and `/about/` say so in as many words (critique of 2026-12-06); copy that
+     promised "short reports" over that run was a label the paper's own archive contradicted.
    - **Explainer** (`explainer`, `/explainers/`) — `edition: "Explainer"` + `category: explainer`.
      How a piece of the market works (collateral, funding, FX turnover …); holds for months.
    - **Hedgers' Ledger** (`ledger`, `/ledger/`) — the generator, unchanged.
@@ -88,6 +92,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    the two still lands on the hub its dateline names; set both anyway, because only `category:`
    reaches the feed. Nothing about the section is in the URL (permalink has no `:categories`),
    which is why 23 published posts could be relabelled on 2026-12-06 without a redirect.
+   **`markets:`** (since 2026-12-06, optional): a list of at most three names a trader would look
+   for (`["Gold", "Silver"]`, `["Crude oil"]`, `["Stock indices", "Gold"]`), printed in ink after
+   the date in every list's dateline (cover strands and second lead, hubs, `/archive/`, "Elsewhere
+   in the paper") through `_includes/post-markets.html`. **Set it on every hand-written post**:
+   the headlines are oblique on purpose, and before the field no list told a reader which post was
+   the desk's read on gold. Keep the vocabulary steady (Treasuries, not "bonds" in one post and
+   "T-Notes" in the next). The Ledger carries none (its headline names its markets), nor does a
+   piece about no one market. The hubs also print each post's `subtitle` under its headline
+   (`_includes/hub-row.html`, one row markup for all four hubs), which the cover deliberately does not.
    Two gitignored checks cover the scheme: `.preview/check-sections.py _site` (today's posts in
    their sections, URLs unchanged — its expectations are pinned to the 2026-12-06 run of 49
    posts, so it is a migration check, not a standing one) and `.preview/check-fixtures.py`, which
@@ -210,6 +223,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   content and the per-post disclaimer. The dateline sits **under the dek, not over the
   headline**: until 2026-09-13 an article showed no date anywhere on the page, and a label
   above the heading is the eyebrow pattern the rest of the site moved away from the same day.
+  **Three phone affordances since 2026-12-06** (critique: the "Hike Anyway" Tape ran 13,008px on
+  a phone with its conclusion at y=11,373): a **"Skip to the read ↓"** link in the dateline,
+  printed only when the body has the `id="the-read"` anchor a `## The read` heading produces;
+  the **`sources` line is a `<details>`** that a script closes under 560px and leaves open
+  everywhere else (and without JavaScript); and **every `.post-body` image is wrapped in a link
+  to its own file** by a script at the end of the article, so a reader can open a 1200px card
+  whose labels render at 4-5 CSS px on a phone. Both scripts are enhancements: without them the
+  page is what it was before. Small print is capped in its own `em` (sources 36em, disclaimer
+  and footer 31em, `.board figcaption` 34em), not in `--measure`, which is sized for 19px prose.
   Then the **"Elsewhere in the paper"** block: 4-6 links to other editions, all
   derived, so no post needs front matter. It exists for crawling — before it, a post was
   reachable only from the home page (10 most recent) and `/archive/`, and Google left 15 of
@@ -224,7 +246,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   market's own price action drawn across it and the headline set into the image, cropped to
   16:9) and a
   second lead (the newest Wire report, with its picture set small beside the text — a floated
-  thumbnail on phones, where stacking made it as large as the Tape's), then the four sections as
+  thumbnail on phones, where stacking made it as large as the Tape's). **That picture is a chart
+  card or nothing** (`plates_only` in `lead-figure.html`, since 2026-12-06): a title card at
+  thumbnail size printed its kicker at 3-6px and repeated the headline beside it, and most of the
+  Wire's archive leads with one. Then the four sections as
   strands of four headlines each, two to a row (The Wire | Hedgers' Ledger, Explainers | The
   Weekly Tape), each ending in its own hub link, then a rail carrying
   the FX standing from
@@ -510,6 +535,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   FX currency-strength scoreboard (bias columns + neutral + pairs grid + interest-rate table)
   natively in the paper theme from **`_data/fx.json`**, interleaved with two **TradingView**
   widgets (ticker tape, economic calendar). See "The FX Map page" below.
+- **The dark edition is warm carbon, not navy** (operator call, 2026-12-06, after the critique
+  of that day; it reverses the September decision to keep the app's navy): `--paper #12110e`, `--card #1b1915`,
+  warm-grey hairlines and a light tramline (`--rule-strong #aaa293`), every text tone
+  re-measured against all three grounds (figures in the comment above `[data-theme="dark"]`).
+  Navy under a gold accent was the "navy-and-gold fintech" look PRODUCT.md rejects first; the
+  app's navy now appears only inside the dark dashboard plates, where it is the app. The same
+  tokens are copied into `feed.xslt.xml` and into `fx.html`'s TradingView `PALETTE.dark`, and
+  nothing checks either copy for drift.
 - **`assets/css/blog.css`** is the single source of truth for the look — a cool-newsprint
   financial-broadsheet theme: tokens in `:root` (`--paper #f5f4f1`, `--ink #17150f`, gold
   `--gold #c8a24a`, `--rule-strong` for the masthead double rule, `--card`, `--bull`/`--bear`,

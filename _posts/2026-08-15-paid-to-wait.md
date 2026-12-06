@@ -9,6 +9,7 @@ image: /assets/posts/2026-08-15-paid-to-wait/title.jpg
 image_alt: "Title card: grain elevators at dawn, with corn's price action drawn across them"
 seo_title: "Grain Producers Hedged Into the August WASDE Yield Cut"
 description: "Tuesday the grain producers sat near the short end of their three-year range. Wednesday the USDA cut the corn yield. By Friday wheat had added 3.3 per cent."
+markets: ["Corn", "Wheat"]
 ---
 
 On Tuesday, 11 August, the producers and merchants who grow and handle American grain were

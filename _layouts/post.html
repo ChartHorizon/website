@@ -16,13 +16,58 @@ layout: default
       <span class="post-edition">{% include edition.html post=page %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
       <time class="post-date" datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {%- comment -%} The conclusion, one tap away. Most hand-written posts close on a
+        "## The read" section (kramdown gives it id="the-read"), and on a phone it sat ten to
+        thirteen screens down (at y=11,373 of 13,008px on "Hike Anyway"). Only printed when the
+        anchor exists, so a post without one never offers a link that goes nowhere. {%- endcomment -%}
+      {%- if content contains 'id="the-read"' %}
+      <span class="sep" aria-hidden="true">&middot;</span>
+      <a class="jump-read" href="#the-read">Skip to the read<span aria-hidden="true">&nbsp;&darr;</span></a>
+      {%- endif %}
     </p>
-    {% if page.sources %}<p class="post-sources">{{ page.sources }}</p>{% endif %}
+    {%- comment -%} The provenance line folds on phones, where it ran four to six lines of grey
+      (137-176px) between the dateline and the first word of the story. It is a <details> that
+      is open by default and closed by the script below under 560px only: without JavaScript,
+      and at every desktop width, it reads exactly as the plain line it replaced. {%- endcomment -%}
+    {% if page.sources %}<details class="post-sources" open>
+      <summary>Sources and data dates</summary>
+      <p>{{ page.sources }}</p>
+    </details>
+    <script>
+    (function () {
+      var d = document.currentScript.previousElementSibling;
+      var mq = window.matchMedia && window.matchMedia('(max-width: 560px)');
+      if (!d || !mq) return;
+      function fit() { d.open = !mq.matches; }
+      fit();
+      if (mq.addEventListener) mq.addEventListener('change', fit);
+    })();
+    </script>{% endif %}
   </header>
 
   <div class="post-body">
     {{ content }}
   </div>
+
+  {%- comment -%} Every chart opens at full size. On a phone a 1200px card is drawn 346px wide
+    and its axis labels come out at 4-5 CSS px; tapping through to the file is the pinch-zoom
+    view a reader needs, and it stays first-party. Done here rather than in 95 <figure>s and the
+    Ledger's generated markdown, and as an enhancement: without JavaScript the picture is simply
+    not a link, which is what it was before. {%- endcomment %}
+  <script>
+  (function () {
+    var imgs = document.querySelectorAll('.post-body img');
+    for (var i = 0; i < imgs.length; i++) {
+      var img = imgs[i];
+      if (img.closest('a')) continue;
+      var a = document.createElement('a');
+      a.className = 'img-full';
+      a.href = img.getAttribute('src');
+      img.parentNode.insertBefore(a, img);
+      a.appendChild(img);
+    }
+  })();
+  </script>
 
   <hr>
   <p class="post-disclaimer">Informational and educational only — not financial advice. Futures

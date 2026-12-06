@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-22-flat-out-and-still-short/title.jpg
 image_alt: "Title card: a tank farm at dusk, with US distillate fuel stocks since June 2025 drawn across it, falling"
 seo_title: "Record-Low US Diesel Stocks for November, SPR at a 1982 Low"
 description: "US distillate stocks are the lowest for mid-November in records back to 1982, with refineries near 96% of capacity and the oil reserve at a 1982 low."
+markets: ["Diesel", "Crude oil"]
 ---
 
 On 18 November the weekly report of the Energy Information Administration was summed up the

@@ -10,6 +10,7 @@ image_alt: "Title card: a dust storm rolling over a plains farmstead, with the w
 # SEO-only fields (do not change the on-page <h1>/dek): keyword-rich title + meta description for search results.
 seo_title: "Grain Futures Turn Bearish: Corn, Soybeans, Wheat"
 description: "Corn, soybeans and Chicago wheat all turn bearish 4/4 as season, COT positioning, hedging and term structure align. Weekly grain futures notes."
+markets: ["Corn", "Soybeans", "Wheat"]
 ---
 The grain complex went over to one side of the boat this week. Corn, soybeans, and Chicago
 wheat — the three sisters the country watches as one — each show the full hand: the season, the

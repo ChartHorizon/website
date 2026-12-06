@@ -14,6 +14,7 @@ image_w: 1200
 image_h: 1036
 seo_title: "Euro-Funded Carry Trade Survives the Yen Intervention"
 description: "Two weeks after the first joint US-Japan intervention since 2011, the dollar is back at 159.21 and the hedgers have sold 69 per cent of their yen long."
+markets: ["Yen", "Euro"]
 ---
 
 A fortnight ago this desk wrote that governments can buy a currency but have never yet bought a

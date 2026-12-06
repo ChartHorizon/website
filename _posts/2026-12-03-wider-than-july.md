@@ -11,6 +11,7 @@ image: /assets/posts/2026-12-03-wider-than-july/title.jpg
 image_alt: "Title card: a freighter loading at the dock, with the dollar-yen exchange rate since June drawn across it"
 seo_title: "Yen Above 160: The Rate Gap Is Wider Than in July"
 description: "The yen is back above 160. The US-Japan two-year gap is wider than when Tokyo intervened in July, and the speculative short July squeezed is gone."
+markets: ["Yen"]
 ---
 
 The dollar closed above 160 yen in New York on Tuesday for the first time since 1 September, at

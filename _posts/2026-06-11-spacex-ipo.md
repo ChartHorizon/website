@@ -9,6 +9,7 @@ image: /assets/posts/2026-06-11-spacex-ipo/title.jpg
 image_alt: "Title card: cotton bales stacked in a dark warehouse"
 seo_title: "SpaceX IPO (SPCX): A Speculator's Case for Patience"
 description: "SpaceX (SPCX) prices its IPO at $135 for a $1.77 trillion Nasdaq debut. Why a speculator waits for a tape before chasing the hottest new issue."
+markets: ["SpaceX"]
 ---
 Tonight, after the bell, the bankers will hand the market a number. One hundred and
 thirty-five dollars a share, and a company priced at one and three-quarter trillion —

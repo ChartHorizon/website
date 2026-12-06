@@ -10,6 +10,7 @@ image_alt: "Title card: an assay balance and a rank of plain bullion bars, with 
 # SEO-only fields (do not change the on-page <h1>/dek): keyword-rich title + meta description for search results.
 seo_title: "Dollar Index Stalls at 100, Sterling Turns: a Risk-On Lean"
 description: "The Dollar Index stalls at the 100 handle while sterling turns up and the stock leaders hold their advance — a short-term risk-on read for the week ahead."
+markets: ["Dollar", "Sterling", "Stock indices"]
 ---
 A man does not read one market in a corner; he sizes up the whole board first, then trades the
 single name. Read the group, not the lone quote — and the group this week leans on one hinge. The

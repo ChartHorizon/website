@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-04-where-the-metal-went/title.jpg
 image_alt: "Title card: a foundry pour, with gold's price action drawn across it"
 seo_title: "COMEX Gold Outflows and the Eastward Shift in the Bid"
 description: "COMEX gold stocks fell from 45.1m ounces to the middle twenties. The Shanghai premium stayed flat: what moved east was the bid, not the bullion."
+markets: ["Gold"]
 ---
 
 There is a number the gold internet has been reciting for eighteen months, and it is true. In early

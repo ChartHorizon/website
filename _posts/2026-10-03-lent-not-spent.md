@@ -11,6 +11,7 @@ image: /assets/posts/2026-10-03-lent-not-spent/title.jpg
 image_alt: "Title card: an oil tank farm, with the November 2026 WTI crude contract's price action since June drawn across it"
 seo_title: "SPR Loans and the Flattening WTI Futures Curve"
 description: "After the Fed's hike, November WTI fell $6.40 and December 2027 rose $3.01. The reserve oil behind the drop is lent, not sold, and is due back by 2028."
+markets: ["Crude oil"]
 ---
 
 Two weeks ago, on the day the Federal Reserve raised its rate into $100 oil, this desk's note

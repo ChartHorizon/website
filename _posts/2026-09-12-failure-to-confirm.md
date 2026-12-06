@@ -9,6 +9,7 @@ image: /assets/posts/2026-09-12-failure-to-confirm/title.jpg
 image_alt: "Title card: the floor of the New York Stock Exchange in 1920, with the 30-year Treasury bond's price action since 2023 drawn across it"
 seo_title: "Intermarket Divergence: Bonds, Grains, FX and Stocks"
 description: "The 30-year yield broke its 2023 peak; the 10-year did not. Grains, currencies and stock indices refused to confirm in the same week, days before the Fed."
+markets: ["Treasuries", "Grains", "Stock indices"]
 ---
 
 The oldest rule in Dow Theory is also its simplest. When one member of a family makes a new extreme
