@@ -1,0 +1,31 @@
+{%- comment -%}
+  The cover's FX standing. It is in the markup twice and on screen once (critique of
+  2026-12-06): in the rail beside the strands on a wide sheet (where="rail"), and between the
+  leads and the strands once the cover folds to one column below 940px (where="main"), because
+  there the rail sits under all four strands and the FX read was ~2,600px down a phone. blog.css
+  shows one copy per width with display:none, which also takes the other out of the
+  accessibility tree, so nothing is read twice.
+
+  Usage: {% include fx-standing.html where="main" %} | {% include fx-standing.html where="rail" %}
+{%- endcomment -%}
+  {%- assign fx = site.data.fx -%}
+  {%- assign nbull = fx.bullish | size -%}
+  {%- if nbull > 0 %}
+  <section class="rail-block rail-fx rail-fx--{{ include.where }}">
+    <h2 class="section-rule"><span>FX standing</span></h2>
+    {%- comment -%} The scale rides along because "AUD +3" means nothing without it, and the
+    only other place it is printed is /fx/. {%- endcomment %}
+    <p class="rail-meta">Currency strength −{{ fx.max_score }}…+{{ fx.max_score }} &middot; <time datetime="{{ fx.as_of | date: '%Y-%m-%d' }}">{{ fx.as_of | date: "%b %-d, %Y" }}</time></p>
+    <div class="fx-chips fx-col--bull">
+      {%- for c in fx.bullish limit: 3 %}<span class="fx-chip">{{ c.cur }} <b>{{ c.label }}</b></span>{% endfor %}
+    </div>
+    <div class="fx-chips fx-col--bear">
+      {%- for c in fx.bearish limit: 3 %}<span class="fx-chip">{{ c.cur }} <b>{{ c.label }}</b></span>{% endfor %}
+    </div>
+    {%- if fx.bullish_pairs and fx.bullish_pairs.size > 0 -%}
+      {%- assign top = fx.bullish_pairs | first %}
+    <p class="rail-lede">Widest spread: <strong>{{ top.pair }}</strong> &middot; {{ top.label }}</p>
+    {%- endif %}
+    <p class="more-issues"><a href="{{ '/fx/' | relative_url }}">The full FX map &rarr;</a></p>
+  </section>
+  {%- endif %}

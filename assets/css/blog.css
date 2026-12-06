@@ -619,7 +619,7 @@ button.fx-pair:active{transform:translateY(1px)}
 .fx-rate-wrap{overflow-x:auto}
 /* Shown only where the ledger actually has to scroll, so the clipped edge is announced
    rather than discovered. Hidden from AT above the breakpoint via display:none. */
-.fx-rate-scroll{display:none; font:italic 13px/1.5 var(--serif); color:var(--muted); margin:9px 0 0}
+.fx-rate-scroll{display:none; font:italic 13px/1.5 var(--serif); color:var(--muted); margin:0 0 9px}
 /* ledger numerals: aligned figures across every FX data surface (font: shorthand resets variant-numeric, so set it per element) */
 .fxmap-meta,.fx-count,.fx-chip,.fx-chip b,.fx-pair-sp,.fx-pair-nm,.fx-rate-table{font-variant-numeric:tabular-nums lining-nums}
 /* Borders are drawn per cell (right + bottom; the header row and the first column close the top
@@ -845,6 +845,13 @@ body.wide-page main.wide{max-width:1080px; margin-inline:auto}
 .strand-list .post-link{display:inline-block; margin:.14em 0 0; font:600 19px/1.24 var(--serif);
   color:var(--ink); border:none; text-wrap:balance}
 .strand-list .post-link:hover{color:var(--gold-ink)}
+/* The whole row is the target, not just the headline (critique of 2026-12-06: a one-line
+   headline is a 24px strip inside a 75px row, and a thumb that lands on the date or the markets
+   above it hit nothing). The link's ::after covers its row; nothing else in these rows is
+   interactive, and hovering anywhere in the row lights the headline it will open. Same for
+   "Elsewhere in the paper", /archive/ and the hubs, which share the row shape. */
+:is(.strand-list,.post-more-list,.archive-list) li{position:relative}
+:is(.strand-list,.post-more-list) .post-link::after,.archive-list .archive-link::after{content:""; position:absolute; inset:0}
 /* The two columns rarely hold the same number of wrapped headlines, so the feet would
    otherwise sit at different heights — on a page whose argument is column discipline,
    that reads as an accident. Flex + auto margin pins both hub links to a shared baseline. */
@@ -863,14 +870,23 @@ body.wide-page main.wide{max-width:1080px; margin-inline:auto}
 .rail{min-width:0}
 .rail-block + .rail-block{margin-top:30px}
 .rail-meta{font:12.5px/1.4 var(--sans); color:var(--muted); margin:9px 0 11px}
-.rail .fx-chips + .fx-chips{margin-top:7px}
-.rail .fx-chip{font-size:12.5px; padding:7px 10px}
+.rail-fx .fx-chips + .fx-chips{margin-top:7px}
+.rail-fx .fx-chip{font-size:12.5px; padding:7px 10px}
 .rail-lede{font:15px/1.5 var(--serif); color:var(--muted); margin:12px 0 0; max-width:none}
 .rail-lede strong{color:var(--ink)}
 /* the plate is furniture here, not a plate on a product page: no bleed, tighter caption */
 .rail .board{margin:12px 0 0}
 .rail .board figcaption{font-size:13px; margin-top:8px; text-align:left}
-.rail .more-issues{margin-top:14px; padding-top:11px; border-top-width:1px}
+.rail .more-issues,.rail-fx .more-issues{margin-top:14px; padding-top:11px; border-top-width:1px}
+/* FX standing is in the markup twice and on screen once (_includes/fx-standing.html): in the
+   rail on a wide sheet, and between the leads and the strands once the cover folds to one
+   column, where the rail sits under all four strands and the FX read was ~2,600px down a phone
+   (critique of 2026-12-06). display:none also takes the idle copy out of the accessibility tree. */
+.rail-fx--main{display:none}
+@media (max-width:939px){
+  .rail-fx--main{display:block; margin:0 0 30px}
+  .rail-fx--rail{display:none}
+}
 
 /* below the fold-down the rail is a full-width footer band, so its two blocks sit
    side by side instead of stacking into a second long ladder */

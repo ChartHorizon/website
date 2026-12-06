@@ -171,6 +171,10 @@ scores run ±max_score, pair spreads are the difference of two of them and run �
 <p>The policy-rate backdrop behind the strength scores — the rate-bias column is how each central
    bank's stance feeds the board above.</p>
 <section class="fxmap">
+  {%- comment -%} Above the table, not under it: on a phone the ledger runs ~580px, and a hint
+    that arrives after the reader has scrolled past every row announces the clipped columns too
+    late to matter (critique of 2026-12-06). {%- endcomment %}
+  <p class="fx-rate-scroll">Scroll the ledger sideways for the central bank, instrument and as-of columns.</p>
   <div class="fx-rate-wrap">
     <table class="fx-rate-table">
       <thead>
@@ -190,7 +194,6 @@ scores run ±max_score, pair spreads are the difference of two of them and run �
       </tbody>
     </table>
   </div>
-  <p class="fx-rate-scroll">Scroll the ledger sideways for the central bank, instrument and as-of columns.</p>
 </section>
 
 <!-- Per-pair chart overlay — opened on click from the pairs grid above. A native <dialog>,

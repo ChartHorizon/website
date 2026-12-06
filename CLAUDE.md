@@ -268,7 +268,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   Weekly Tape), each ending in its own hub link, then a rail carrying
   the FX standing from
   `_data/fx.json`, a dashboard plate, and an **"On video"** card from `_data/videos.yml`
-  (newest entry only). That card is a **link, never an embed**: its still is a copy committed
+  (newest entry only). **The FX standing is `_includes/fx-standing.html`, rendered twice**
+  (`where="rail"` and `where="main"`) and shown once: below 940px, where the rail drops under all
+  four strands, the main copy sits between the leads and the strands instead (it was at
+  y≈2,600 on a 390px phone, now ≈1,030); `display:none` keeps the idle copy out of the
+  accessibility tree. **Every list row is its own target** since 2026-12-06: the headline link's
+  `::after` covers its row in the strands, "Elsewhere in the paper", `/archive/` and the hubs,
+  because a one-line headline was a 24px strip in a 75px row. Keep those rows free of any other
+  link or button, or the overlay will swallow it. That card is a **link, never an embed**: its still is a copy committed
   under `assets/video/<id>.webp`, because an iframe — or even a thumbnail pulled from
   `i.ytimg.com` — would put Google on the most-visited page of a site whose standing promise
   is zero third-party requests, and would make `privacy.html` wrong. `videos.yml` is
@@ -726,7 +733,9 @@ and the rate-decision calendar next to it.
   would not move with the stuck cell. The pair overlay names the read in words beside the pair
   ("Bull +8/10", taken from the tile) instead of a bull/bear stripe along its top edge, which said
   the direction in colour alone. Both blocked-embed notes end with the remedy (allowing
-  TradingView in the filter, for this page).
+  TradingView in the filter, for this page). The phone-only "Scroll the ledger sideways" line
+  sits **above** the rate table since 2026-12-06; under it, a reader met it only after scrolling
+  past all ~580px of rows.
 - **Refresh (cross-repo — runs on the dashboard machine, NOT in this repo):** the private
   dashboard's daily job (`AUTO_UPDATE_CHARTHORIZON.command`, launchd ~23:30) calls
   `content_bot/fx_blog_push.command` → `content_bot/fx_blog_export.py`, which renders the real

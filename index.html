@@ -95,6 +95,8 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
   </article>
   {%- endif %}
 
+  {%- include fx-standing.html where="main" %}
+
   <div class="strands">
     {%- include strand.html key="wire" title="The Wire" hub="/wire/" label="All Wire reports" skip=lead_wire.url %}
     {%- include strand.html key="ledger" title="Hedgers&rsquo; Ledger" hub="/ledger/" label="All Ledger releases" %}
@@ -105,27 +107,7 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
 </div>
 
 <aside class="rail">
-  {%- assign fx = site.data.fx -%}
-  {%- assign nbull = fx.bullish | size -%}
-  {%- if nbull > 0 %}
-  <section class="rail-block rail-fx">
-    <h2 class="section-rule"><span>FX standing</span></h2>
-    {%- comment -%} The scale rides along because "AUD +3" means nothing without it, and the
-    only other place it is printed is /fx/. {%- endcomment %}
-    <p class="rail-meta">Currency strength −{{ fx.max_score }}…+{{ fx.max_score }} &middot; <time datetime="{{ fx.as_of | date: '%Y-%m-%d' }}">{{ fx.as_of | date: "%b %-d, %Y" }}</time></p>
-    <div class="fx-chips fx-col--bull">
-      {%- for c in fx.bullish limit: 3 %}<span class="fx-chip">{{ c.cur }} <b>{{ c.label }}</b></span>{% endfor %}
-    </div>
-    <div class="fx-chips fx-col--bear">
-      {%- for c in fx.bearish limit: 3 %}<span class="fx-chip">{{ c.cur }} <b>{{ c.label }}</b></span>{% endfor %}
-    </div>
-    {%- if fx.bullish_pairs and fx.bullish_pairs.size > 0 -%}
-      {%- assign top = fx.bullish_pairs | first %}
-    <p class="rail-lede">Widest spread: <strong>{{ top.pair }}</strong> &middot; {{ top.label }}</p>
-    {%- endif %}
-    <p class="more-issues"><a href="{{ '/fx/' | relative_url }}">The full FX map &rarr;</a></p>
-  </section>
-  {%- endif %}
+  {%- include fx-standing.html where="rail" %}
 
   <section class="rail-block rail-board">
     <h2 class="section-rule"><span>The dashboard</span></h2>
