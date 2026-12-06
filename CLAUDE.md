@@ -66,16 +66,34 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    "Weekly Tape"). **The Ledger generator always writes `edition:`**, because its headline no
    longer names the series (see the hubs bullet under "Architecture"). Callers that
    need to compare editions rather than display them — the cover's lead/strand selection, the
-   two hubs — call `edition.html` with `key=true`, which returns the machine key `tape`/`ledger`
-   instead: the display name carries an HTML entity (`&rsquo;`) no caller should have to spell
-   to match on (so does the "Elsewhere in the paper" block, since 2026-11-20).
+   hubs — call `edition.html` with `key=true`, which returns the machine key instead: the display
+   name carries an HTML entity (`&rsquo;`) no caller should have to spell to match on (so does
+   the "Elsewhere in the paper" block, since 2026-11-20).
+   **Four sections since 2026-12-06** (operator call: the Tape had become a catch-all of 9 week
+   reviews, 17 event pieces and 6 explainers). Each has a key, a hub and a cover strand:
+   - **Weekly Tape** (`tape`, `/tape/`) — **every Friday or Saturday**, the week in review across
+     the desk's markets **and the week ahead** (data, central-bank meetings, the COT date). No
+     front matter needed: a post without a section label is a Tape note. A week review written
+     mid-week is a sign it is really a Wire piece.
+   - **The Wire** (`wire`, `/wire/`) — `edition: "The Wire"` + `category: wire`. **Short, one
+     market**, one dashboard chart card shot with `&paper=1` as its `image:` (with
+     `image_w`/`image_h`, so the cover shows it whole), and always the researched news behind
+     the move. Longer multi-market pieces are a Tape or an Explainer.
+   - **Explainer** (`explainer`, `/explainers/`) — `edition: "Explainer"` + `category: explainer`.
+     How a piece of the market works (collateral, funding, FX turnover …); holds for months.
+   - **Hedgers' Ledger** (`ledger`, `/ledger/`) — the generator, unchanged.
+   The key comes off `category:` with `edition:` as a fallback, so a post carrying only one of
+   the two still lands on the hub its dateline names; set both anyway, because only `category:`
+   reaches the feed. Nothing about the section is in the URL (permalink has no `:categories`),
+   which is why 23 published posts could be relabelled on 2026-12-06 without a redirect.
    **Full Hand** (since 2026-11-20, first issue: coffee) is a third, occasional format: one
    report on one market that has newly turned 3/3, a section per light plus the news and
    what would switch it off. It sets `edition: "Full Hand"` **and** `category: full-hand`.
    The first is the dateline label (and `docs/title_card.py`'s kicker); the second is the
    only front matter that reaches the Atom feed, where `feed.xslt.xml` labels it. It keys
-   as `tape` on purpose (Tape strand, `/tape/`, may lead the cover), so it has no hub of its own
-   until there is a run to fill one.
+   as **`wire`** since 2026-12-06 (it is the Wire format at length: one market, its dashboard
+   read, the news behind it), so it sits on `/wire/` and may take the cover's second lead; it
+   has no hub of its own until there is a run to fill one.
    **Small Print** (since 2026-11-22, first issue: US diesel and crude stocks, "Flat Out and Still
    Short") is a fourth, occasional format, the operator's "über den Tellerrand" request: a report
    that starts from a **public statistic** at a multi-year extreme (EIA, Treasury, Fed …) rather
@@ -84,10 +102,11 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    and every claim rests on a number charted from the public data, with the original publisher
    in the caption and the source named in prose, never linked. Topics come from the monorepo's
    `livermore blog scout` (Telegram list); the report is written in a session, never generated.
-   Wired exactly like Full Hand: `edition: "Small Print"` + `category: small-print`, keys as
-   `tape`, a `feed.xslt.xml` branch, a line in `edition.html`'s comment, and `/about/` lists it
-   as the fourth edition, where the "computed from end-of-day futures and CFTC data" sentence
-   now names the editions it is true of. Its title card uses a motif and a trace of the
+   Wired like Full Hand: `edition: "Small Print"` + `category: small-print`, keys as
+   **`explainer`** since 2026-12-06 (it starts from a number, not a headline, and ages slowly),
+   a `feed.xslt.xml` branch, a line in `edition.html`'s comment, and `/about/` lists it
+   as the Explainers' statistical form, where the "computed from end-of-day futures and CFTC
+   data" sentence names the sections it is true of. Its title card uses a motif and a trace of the
    statistic itself (the first issue: `energy`, distillate stocks), not a price.
    The post body is **only** the article — the `post` layout supplies
    the `<h1>`, the dek, and the trailing educational/risk disclaimer automatically.
@@ -107,11 +126,17 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    on. The upstream bot does this automatically — `content/livermore/blog/publish.py`
    writes both and prunes the unused PNGs.
 
-   Weekly Tape posts also get a **title card**: `docs/title_card.py` composites a dark
+   Weekly Tape and Explainer posts get a **title card** (a Wire report leads with its dashboard
+   chart card instead): `docs/title_card.py` composites a dark
    photographic motif (`--motif`) with the week's price action drawn across it
    (`--chart`; `--no-chart` for a post without one) and the headline set into the image,
    1280×720. The motifs themselves live in the private content repo, resolved through
-   `$CH_CONTENT` — only the finished card is committed here. That card becomes the post's
+   `$CH_CONTENT` — only the finished card is committed here. **The kicker prints the section**
+   (`edition:`), so a post that changes section needs its card re-lettered: re-render only if
+   you still have the chart source (they are usually pruned after publishing); otherwise use
+   `compose(slug, motif, None, edition=…)` to render the old and new kicker over the bare motif
+   and swap just the pixels where they differ, as was done for 23 cards on 2026-12-06 (motif
+   identified from the card's top rows, above the price band). That card becomes the post's
    `image:`, and therefore its share image and its cover lead figure. It's written as
    `title.jpg` (q86, the WebP-incompatible-crawler twin) + `title.webp` (what the page
    loads) — **JPEG, not PNG**, because a title card is a photograph and PNG's lossless
@@ -142,14 +167,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    runs the same two commands, so a committed post also goes out on its own that evening.)
    A `git push` is backup only — it deploys nothing, so it never substitutes for the two
    commands above. "Committed and pushed" is not "published".
-   The post appears on the cover automatically, as a lead if it is the newest of its edition
-   or a strand row otherwise.
+   The post appears on the cover automatically: the newest Tape is the lead, the newest Wire
+   report the second lead, and everything else a strand row in its section.
    `permalink` is `/:year/:month/:day/:title/`.
-   **The cover shows ten post links, not simply the ten most recent**: two derived leads (the
-   newest Weekly Tape, the newest Hedgers' Ledger) plus four more of each edition in the
-   strands below — capped so the Ledger's weekly cadence can't turn an uncapped `site.posts`
-   loop into a hundred-row ladder within a year. Everything older is on the archive page,
-   grouped by year.
+   **The cover shows eighteen post links, not simply the eighteen most recent**: two derived
+   leads (the newest Weekly Tape, the newest Wire report) plus four of each section in the four
+   strands below — capped so no section's cadence can turn an uncapped `site.posts` loop into a
+   hundred-row ladder within a year. (Ten until 2026-12-06, with the Ledger as second lead.)
+   Everything older is on the archive page, grouped by year.
 
 > **Bump `css_version` in `_config.yml` whenever you touch `assets/css/blog.css`.** It is
 > the stylesheet's cache key. It used to be `site.time`, which made every daily FX push
@@ -190,8 +215,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   Weekly Tape, usually shown as its **title card** — a dark photographic motif with the
   market's own price action drawn across it and the headline set into the image, cropped to
   16:9) and a
-  second lead (the newest Hedgers' Ledger, no picture), then the two editions as side-by-side
-  strands of four headlines each, each strand ending in its own hub link, then a rail carrying
+  second lead (the newest Wire report, with its picture set small beside the text — a floated
+  thumbnail on phones, where stacking made it as large as the Tape's), then the four sections as
+  strands of four headlines each, two to a row (The Wire | Hedgers' Ledger, Explainers | The
+  Weekly Tape), each ending in its own hub link, then a rail carrying
   the FX standing from
   `_data/fx.json`, a dashboard plate, and an **"On video"** card from `_data/videos.yml`
   (newest entry only). That card is a **link, never an embed**: its still is a copy committed
@@ -207,9 +234,12 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   The standfirst under the masthead dropped its closing "Data: ChartHorizon." the same day and
   steps down to 16.5px on phones, where it ran four lines above the lead.
   The lead is the newest *Tape*, not simply the newest
-  post: the Ledger publishes automatically every week, and as a permanent lead it would bury
-  the written notes under a generated one every week. Ten post links total (2 leads + 4 +
-  4); a "Back issues" link closes the page to `/archive/`.
+  post: the Tape is the paper's weekly fixture, and a cover whose top story changed with every
+  Wire report would bury it by Tuesday — the same reason the generated Ledger lost the second
+  lead on 2026-12-06 ("option A", operator call). Eighteen post links total (2 leads + 4 × 4);
+  a "Back issues" link closes the page to `/archive/`. Both leads' pictures come from
+  `_includes/lead-figure.html` and the strands from `_includes/strand.html`, which renders
+  nothing for a section without posts; an odd last strand takes the whole row in `blog.css`.
   **The lead picture is a link to its own story** — readers click the picture before the
   headline, and a cover plate that goes nowhere is a dead target. It is a plain `<a>`, not
   the `aria-hidden`/`tabindex="-1"` decoration trick usually used for a link that repeats the
@@ -225,15 +255,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   left a leader line pointing at nothing). Such a post carries `image_w`/`image_h` so the
   browser can still reserve the space; a title card needs no front matter, being always
   1280×720.
-- **`tape.html`** / **`ledger.html`** (`/tape/`, `/ledger/`) — one hub per edition: that
-  edition's full run, grouped by year, reusing `/archive/`'s list markup. **An edition can have
+- **`tape.html`** / **`wire.html`** / **`explainers.html`** / **`ledger.html`** (`/tape/`,
+  `/wire/`, `/explainers/`, `/ledger/`) — one hub per section: that section's full run, grouped by year, reusing `/archive/`'s list markup. **An edition can have
   an empty run** — the Ledger did from 2026-08-30, when the eleven old releases were retired
   (they 301 to `/ledger/` from `_redirects`, spelled out date by date because the bot reuses the
   `hedgers-ledger` slug every week), until the first issue of the reworked edition. Both places
   that would otherwise render a heading over nothing carry a state for it: the hub shows
-  `.hub-empty` saying why, and the cover puts `strands-single` on `.strands` so the Tape strand
-  takes the full width instead of leaving a headed empty column. `lead_ledger == nil` is the
-  has-any test — it is the newest post of the whole run.
+  `.hub-empty` saying why, and the cover's `strand.html` renders no strand at all for a section
+  without posts, the odd strand left over taking the full row.
   The hubs exist because Google left 15 of 22 URLs at "discovered, currently not indexed" and
   thin internal linking was the half of that problem fixable here — every post's foot
   (`_layouts/post.html`) now links its own hub, and so does the cover's matching strand.
@@ -256,7 +285,7 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   verdict comes from. Hence `prog_<key>.webp` alongside `<key>.webp` — a market can be an extreme
   and a turn in the same issue, and the two pictures are not the same picture.
 - **`about.html`** (`/about/`) — the anonymous "About the Desk" page (`default` layout, normal
-  indexed page): the three-signal method, the editions (Tape, Ledger, Full Hand, Small Print), the not-advice stance, and the
+  indexed page): the three-signal method, the sections (Tape, Wire with Full Hand, Explainers with Small Print, Ledger), each linked to its hub, the not-advice stance, and the
   deliberate no-byline statement. Links only X (`@ChartHorizon`) — support/social only, per the
   public-repo constraint. Gets an `AboutPage` JSON-LD branch in `default.html`.
 - **`dashboard.html`** (`/dashboard/`, the **Dashboard** tab) — `default` layout, normal indexed
@@ -439,7 +468,7 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   also drops to 7px of vertical padding over 14px row gaps: targets stay ≥24px (WCAG 2.5.8)
   and meet the row below instead of overlapping it. The masthead's top padding drops from 38px
   to 24px there to pay for it, so no page's content starts lower on a phone than before.
-- **`tape.html` / `ledger.html` carry a `.hub-intro`** under the dek — how the edition is read,
+- **Every hub carries a `.hub-intro`** under the dek — how the section is read,
   in body ink rather than the dek's muted italic, because two muted italic blocks in a row read
   as one long subtitle nobody finishes. It exists because both hubs were nearly contentless
   (the Ledger was 80 words, most of them post titles) and because it is the natural place for
@@ -464,7 +493,9 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   would rot — and copies that file's dark tokens into an inline `@media` block, which nothing
   checks for drift. **The edition label comes off the `/hedgers-ledger/` slug, not the title**:
   the Ledger's headline stopped naming the series and a feed carries no `edition:` front matter,
-  so the title test alone labelled every Ledger a Tape note. XSLT is 1.0 (hence the substring
+  so the title test alone labelled every Ledger a Tape note. Every other label comes off
+  `<category term>` (`full-hand`, `small-print`, `wire`, `explainer`), the one piece of front
+  matter jekyll-feed carries. XSLT is 1.0 (hence the substring
   date arithmetic), and Chrome has announced its intent to remove it — when that lands, the page
   degrades to the XML it replaced and the feed is untouched.
 - **`fx.html`** (`/fx/`, the **FX Map** tab) — `default` layout; renders ChartHorizon's daily
@@ -676,14 +707,14 @@ scripts, so the analytics↔privacy coupling is untouched.
   upstream in `content/livermore/blog/` (`cot_seo`), not here.
 - **`last_modified_at` puts a `<lastmod>` on a standing page** — `jekyll-sitemap` takes a
   post's from its date and a page's from this field and nothing else. It is set on `/about/`,
-  `/dashboard/` and `/resources/`, and **deliberately not** on `/`, `/archive/`, `/tape/`,
-  `/ledger/` or `/fx/`: those redraw from the posts or from the daily `_data/fx.json`, so a
+  `/dashboard/` and `/resources/`, and **deliberately not** on `/`, `/archive/`, the four hubs
+  or `/fx/`: those redraw from the posts or from the daily `_data/fx.json`, so a
   hand-typed date is wrong by the next build — and an inaccurate lastmod is discarded outright
   rather than merely being stale, which is worse than having none.
 - **Every indexed page now carries a JSON-LD branch** in `default.html`: `BlogPosting`,
   `WebSite` (home), `AboutPage`, `WebPage` (`/dashboard/`, `/fx/`), `CollectionPage`
-  (`/resources/`, `/archive/`, `/tape/`, `/ledger/`). Only `/resources/` adds an `ItemList`,
-  because its entries are off-site and exist nowhere else on the domain; on the three list
+  (`/resources/`, `/archive/` and the four hubs). Only `/resources/` adds an `ItemList`,
+  because its entries are off-site and exist nowhere else on the domain; on the other list
   pages the posts already carry their own `BlogPosting` markup, so a list there would restate
   what the crawler has.
 - **The nav does not count for much.** Crawlers discount site-wide chrome, and on 2026-09-07
