@@ -32,28 +32,32 @@
 }
 
 /* ---- dark edition ----
-   The night press run. Grounds are the dashboard's own dark tokens (--bg/--surface/
-   --surface2/--border), so the paper and the app read as one product; the type stays
-   Newsreader and the accent stays the newspaper's gold, so this is still the paper.
+   The night press run: warm carbon, not navy (preview branch dark-carbon, critique of
+   2026-12-06). Until then the grounds were the dashboard's own dark tokens, so the paper and
+   the app would read as one product; but navy under a gold accent is the "navy-and-gold
+   fintech" look PRODUCT.md rejects first, and most readers of the paper never see the app.
+   So the night edition is the day edition's own ink and paper turned over: a warm near-black
+   sheet, warm-grey hairlines, a light tramline where the day run has an ink one. The app's
+   navy now appears only where it is genuinely the app, in the dark dashboard plates.
 
    Two rules from DESIGN.md carry over and were re-measured against these grounds, not
    assumed (all figures vs. paper / card / quote-bg):
      · Muted Floor — every tone that carries text clears 4.5:1 on all three surfaces.
-       muted 5.96/5.32/4.84, muted-2 5.66/5.05/4.59, bull 7.16/6.39/5.81,
-       bear 6.97/6.22/5.66, gold-ink 9.25/8.26/7.51.
+       muted 5.93/5.51/5.05, muted-2 5.69/5.29/4.84, bull 7.24/6.73/6.17,
+       bear 7.06/6.56/6.01, gold-ink 9.36/8.70/7.97.
      · Ink Ring — :focus-visible is `2px solid var(--ink)` and needs no dark branch at
-       all: ink inverts to near-white here and measures 17.22:1 on paper.
+       all: ink inverts to warm near-white here and measures 15.74:1 on paper.
 
    The one real inversion is the accent. --gold-ink exists in the light theme only
    because Foil Gold manages 2.19:1 on paper and cannot legally be text there. On this
-   ground the same gold measures 7.75:1, so the accent finally carries itself and
+   ground the same gold measures 7.84:1, so the accent finally carries itself and
    --gold-ink is a *lift* of the gold rather than a darkened stand-in. */
 [data-theme="dark"]{
-  --paper:#0b131d; --ink:#f3f6fa; --gold:#c8a24a; --gold-ink:#d6b264;
-  --rule:#243240; --rule-strong:#6b8099; --thead:#1b2734;
-  --muted:#8493a6; --muted-2:#808fa2;
-  --quote-bg:#1b2734; --quote-ink:#c3cedb; --card:#141f2b;
-  /* Same two hues as the light theme, lifted off the navy — not the dashboard's
+  --paper:#12110e; --ink:#efeadf; --gold:#c8a24a; --gold-ink:#d6b264;
+  --rule:#34302a; --rule-strong:#aaa293; --thead:#23211c;
+  --muted:#998f80; --muted-2:#958c7d;
+  --quote-bg:#23211c; --quote-ink:#cfc8ba; --card:#1b1915;
+  /* Same two hues as the light theme, lifted off the dark sheet — not the dashboard's
      neon #1ec9a0/#f0664f, which would read as trading UI rather than as newsprint. */
   --bull:#6fae83; --bear:#d98a76;
   --shadow-tint:0,0,0;

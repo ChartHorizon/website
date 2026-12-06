@@ -535,6 +535,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   FX currency-strength scoreboard (bias columns + neutral + pairs grid + interest-rate table)
   natively in the paper theme from **`_data/fx.json`**, interleaved with two **TradingView**
   widgets (ticker tape, economic calendar). See "The FX Map page" below.
+- **The dark edition is warm carbon, not navy** (branch `dark-carbon`, a preview from the
+  2026-12-06 critique, until the operator merges it): `--paper #12110e`, `--card #1b1915`,
+  warm-grey hairlines and a light tramline (`--rule-strong #aaa293`), every text tone
+  re-measured against all three grounds (figures in the comment above `[data-theme="dark"]`).
+  Navy under a gold accent was the "navy-and-gold fintech" look PRODUCT.md rejects first; the
+  app's navy now appears only inside the dark dashboard plates, where it is the app. The same
+  tokens are copied into `feed.xslt.xml` and into `fx.html`'s TradingView `PALETTE.dark`, and
+  nothing checks either copy for drift.
 - **`assets/css/blog.css`** is the single source of truth for the look — a cool-newsprint
   financial-broadsheet theme: tokens in `:root` (`--paper #f5f4f1`, `--ink #17150f`, gold
   `--gold #c8a24a`, `--rule-strong` for the masthead double rule, `--card`, `--bull`/`--bear`,
