@@ -1,0 +1,42 @@
+---
+layout: default
+permalink: /explainers/
+title: Explainers
+seo_title: "Explainers: How Futures, Funding and Collateral Work"
+description: "How the plumbing behind futures markets works, from collateral and funding to FX turnover and delivery, explained from public data and named sources."
+---
+{%- comment -%}
+  Explainers (since 2026-12-06): how a piece of the market works. Small Print keys here too.
+  Same structure as /tape/ and /ledger/; the run filters on edition.html's key, so a post lands
+  here by front matter alone (`category: explainer`). No last_modified_at: the page redraws from
+  the posts, and a hand-typed date would be wrong by the next build.
+{%- endcomment -%}
+<h1>Explainers</h1>
+<p class="dek">How a piece of the market works, written to hold for months rather than a week.</p>
+<p class="hub-intro">An explainer starts from a question rather than a price move: what counts as
+   collateral, who funds the carry trade, what a day of currency volume actually buys. Each is
+   built from public data and names its sources. Small Print reports, which start from a public
+   statistic at a multi-year extreme, run here as well.
+   <a href="{{ '/about/' | relative_url }}">About the desk</a> sets out how they sit beside the Tape and the Ledger.</p>
+
+{%- assign run = "" | split: "" -%}
+{%- for post in site.posts -%}
+  {%- capture k %}{% include edition.html post=post key=true %}{% endcapture -%}
+  {%- if k == "explainer" -%}{%- assign run = run | push: post -%}{%- endif -%}
+{%- endfor -%}
+{%- assign by_year = run | group_by_exp: "post", "post.date | date: '%Y'" -%}
+{% for year in by_year %}
+<h2 class="section-rule archive-year"><span>{{ year.name }}</span></h2>
+<ul class="archive-list hub-list">
+  {% for post in year.items %}
+  <li>
+    <div class="post-dateline">
+      <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time>
+    </div>
+    <a class="archive-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+<p class="more-issues"><a href="{{ '/archive/' | relative_url }}">All back issues &rarr;</a></p>
