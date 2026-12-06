@@ -81,6 +81,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
      market**, one dashboard chart card shot with `&paper=1` as its `image:` (with
      `image_w`/`image_h`, so the cover shows it whole), and always the researched news behind
      the move. Longer multi-market pieces are a Tape or an Explainer.
+     **The format is what a report is since 2026-12-06, not what the archive is**: the 17 reports
+     relabelled that day run 1,000-2,800 words, 16 lead with a title card and some cover several
+     markets. `/wire/` and `/about/` say so in as many words (critique of 2026-12-06); copy that
+     promised "short reports" over that run was a label the paper's own archive contradicted.
    - **Explainer** (`explainer`, `/explainers/`) — `edition: "Explainer"` + `category: explainer`.
      How a piece of the market works (collateral, funding, FX turnover …); holds for months.
    - **Hedgers' Ledger** (`ledger`, `/ledger/`) — the generator, unchanged.
@@ -224,7 +228,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   market's own price action drawn across it and the headline set into the image, cropped to
   16:9) and a
   second lead (the newest Wire report, with its picture set small beside the text — a floated
-  thumbnail on phones, where stacking made it as large as the Tape's), then the four sections as
+  thumbnail on phones, where stacking made it as large as the Tape's). **That picture is a chart
+  card or nothing** (`plates_only` in `lead-figure.html`, since 2026-12-06): a title card at
+  thumbnail size printed its kicker at 3-6px and repeated the headline beside it, and most of the
+  Wire's archive leads with one. Then the four sections as
   strands of four headlines each, two to a row (The Wire | Hedgers' Ledger, Explainers | The
   Weekly Tape), each ending in its own hub link, then a rail carrying
   the FX standing from

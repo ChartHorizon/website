@@ -277,6 +277,11 @@ blockquote p{margin:.3em 0}
    two muted italic blocks in a row read as one long subtitle nobody finishes. */
 .hub-intro{max-width:var(--measure); margin:0 0 1.35em; line-height:1.6}
 .hub-intro a{color:var(--gold-ink)}
+/* /about/ "The editions": one term per section. It was five run-in paragraphs joined by <br>,
+   which read as a single wall of text. */
+.editions dt{font:650 19px/1.35 var(--serif); margin:1.15em 0 .2em}
+.editions dt:first-child{margin-top:.6em}
+.editions dd{margin:0}
 .hub-list .post-dateline{width:6.5rem}
 @media (max-width:560px){ .hub-list .post-dateline{width:auto} }
 /* Standing-in for a hub with no run yet: reads as an editorial note, not as an error. */

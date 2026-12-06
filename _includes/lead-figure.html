@@ -29,10 +29,24 @@
   that repeats the headline: image_alt describes a chart with real numbers in it, so hiding the
   link would take that description away from screen readers to save one tab stop.
 
+  plates_only=true (the second lead) renders a chart card and nothing else. A title card set
+  at the second lead's thumbnail size (284x160 on a desktop, 138x78 on a phone) printed its own
+  kicker at 3-6px and its headline again beside the same headline in type, so a Wire report
+  that leads with a title card (most of the Wire's archive, relabelled from the Tape) shows
+  as a headline and dek only. The Wire format itself leads with its dashboard chart card.
+
   Usage: {% include lead-figure.html post=lead_tape %}
+         {% include lead-figure.html post=lead_wire plates_only=true %}
 {%- endcomment -%}
 {%- assign lf_post = include.post -%}
+{%- assign lf_show = false -%}
 {%- if lf_post.image and lf_post.image != site.og_image -%}
+  {%- assign lf_show = true -%}
+  {%- if include.plates_only -%}
+    {%- unless lf_post.image contains "/cards/" -%}{%- assign lf_show = false -%}{%- endunless -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if lf_show -%}
   {%- assign lf_img = lf_post.image | split: "." | first | append: ".webp" -%}
   {%- assign lf_class = "lead-figure" -%}
   {%- assign lf_w = 1280 -%}
