@@ -503,6 +503,13 @@ a.dl-btn:active{transform:translateY(1px)}
 .dl-firstrun li{margin:5px 0}
 .dl-firstrun b{color:var(--ink); font-weight:700}
 .dl-firstrun code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--quote-bg); border:1px solid var(--rule); border-radius:4px; padding:1px 5px}
+/* "Checking the download": command over value, one pair per system. The value breaks anywhere
+   (64 hex digits are wider than the card) and one click selects all of it. */
+.dl-sums dl{margin:0 0 14px; padding:0 15px}
+.dl-sums dt{margin:14px 0 3px}
+.dl-sums dd{margin:0}
+.dl-sums .dl-cmd{display:block; background:none; border:0; padding:0; margin:0 0 5px; overflow-wrap:anywhere}
+.dl-sums .dl-hash{display:block; box-sizing:content-box; max-width:32ch; color:var(--ink); word-break:break-all; user-select:all; -webkit-user-select:all; padding:5px 8px}
 /* The source offer, the block's closing line. Sans and muted, not the italic serif of
    .dl-note: that line carries the one thing a reader must know before clicking, and two
    italic lines under the buttons read as one paragraph nobody finishes. */

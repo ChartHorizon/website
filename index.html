@@ -48,20 +48,20 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
     {%- capture lead_fig %}{% include lead-figure.html post=lead_tape %}{% endcapture %}
     {{- lead_fig }}
     {%- comment -%}
-      A title card already prints the edition, the date and the headline into the picture, so
-      under one the dateline is kept for screen readers only (the card's alt describes the
-      photograph, not the date) and the headline stays as the link. A chart-card lead prints
-      no date of its own and keeps the visible dateline.
+      A LETTERED title card already prints the edition, the date and the headline into the
+      picture, so under one the dateline is kept for screen readers only (the card's alt
+      describes the photograph, not the date) and the headline stays as the link. The bare twin
+      (title-bare.webp, see lead-figure.html) and a chart card print no date of their own, so
+      under them the dateline shows. Tested on the rendered figure, so this cannot drift from
+      the include's own choice of picture.
     {%- endcomment -%}
-    {%- comment -%} Same rule lead-figure.html uses: a card of its own, not under /cards/. {%- endcomment -%}
-    {%- assign lead_is_title_card = false -%}
-    {%- if lead_tape.image and lead_tape.image != site.og_image -%}
-      {%- unless lead_tape.image contains "/cards/" -%}{%- assign lead_is_title_card = true -%}{%- endunless -%}
-    {%- endif %}
-    <div class="post-dateline{% if lead_is_title_card %} visually-hidden{% endif %}">
+    {%- assign lead_is_lettered = false -%}
+    {%- if lead_fig contains "/title.webp" -%}{%- assign lead_is_lettered = true -%}{%- endif %}
+    <div class="post-dateline{% if lead_is_lettered %} visually-hidden{% endif %}">
       <span class="post-edition">{% include edition.html post=lead_tape %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
       <time class="post-date" datetime="{{ lead_tape.date | date: '%Y-%m-%d' }}">{{ lead_tape.date | date: "%B %-d, %Y" }}</time>
+      {%- include post-markets.html post=lead_tape %}
     </div>
     <h2 class="lead-head"><a class="post-link" href="{{ lead_tape.url | relative_url }}">{{ lead_tape.title }}</a></h2>
     {%- if lead_tape.subtitle %}<p class="lead-dek">{{ lead_tape.subtitle }}</p>{% endif %}
@@ -112,7 +112,7 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
     <h2 class="section-rule"><span>FX standing</span></h2>
     {%- comment -%} The scale rides along because "AUD +3" means nothing without it, and the
     only other place it is printed is /fx/. {%- endcomment %}
-    <p class="rail-meta">Currency strength −{{ fx.max_score }}…+{{ fx.max_score }} &middot; {{ fx.as_of }}</p>
+    <p class="rail-meta">Currency strength −{{ fx.max_score }}…+{{ fx.max_score }} &middot; <time datetime="{{ fx.as_of | date: '%Y-%m-%d' }}">{{ fx.as_of | date: "%b %-d, %Y" }}</time></p>
     <div class="fx-chips fx-col--bull">
       {%- for c in fx.bullish limit: 3 %}<span class="fx-chip">{{ c.cur }} <b>{{ c.label }}</b></span>{% endfor %}
     </div>

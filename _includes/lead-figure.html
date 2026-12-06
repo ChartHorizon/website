@@ -35,6 +35,17 @@
   that leads with a title card (most of the Wire's archive, relabelled from the Tape) shows
   as a headline and dek only. The Wire format itself leads with its dashboard chart card.
 
+  The first lead shows a title card's UNLETTERED twin, <slug>/title-bare.webp, when the post has
+  one (docs/title_card.py writes it beside every card since 2026-12-06). The lettered card put
+  the headline in caps right above the same headline in type, and the edition and date above
+  the visible dateline: the cover said its top story twice. The bare twin is the same motif and
+  price band without kicker, headline, rule or wordmark, so the type under it says everything
+  once; index.html shows the dateline again when it is used (it tests the rendered figure for
+  "/title.webp", the lettered card, rather than repeating this file's rules). Found through
+  site.static_files, so a post published before the twin existed keeps its lettered card and
+  needs nothing in its front matter. Never the share image: that stays the lettered card,
+  which travels without a page around it.
+
   Usage: {% include lead-figure.html post=lead_tape %}
          {% include lead-figure.html post=lead_wire plates_only=true %}
 {%- endcomment -%}
@@ -55,6 +66,10 @@
     {%- assign lf_class = "lead-figure lead-figure-plate" -%}
     {%- assign lf_w = lf_post.image_w -%}
     {%- assign lf_h = lf_post.image_h -%}
+  {%- elsif include.plates_only != true -%}
+    {%- assign lf_bare = lf_post.image | split: "." | first | append: "-bare.webp" -%}
+    {%- assign lf_bare_file = site.static_files | where: "path", lf_bare | first -%}
+    {%- if lf_bare_file -%}{%- assign lf_img = lf_bare -%}{%- endif -%}
   {%- endif %}
     <figure class="{{ lf_class }}">
       <a href="{{ lf_post.url | relative_url }}">

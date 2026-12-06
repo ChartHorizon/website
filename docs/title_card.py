@@ -4,7 +4,14 @@
     python3 docs/title_card.py 2026-08-15-paid-to-wait --motif grains --chart corn.png
     python3 docs/title_card.py 2026-06-11-spacex-ipo  --motif softs --no-chart
 
-Writes assets/posts/<slug>/title.jpg and title.webp, both 1280x720. The WebP is what
+Writes assets/posts/<slug>/title.jpg and title.webp, both 1280x720, plus title-bare.webp:
+the same motif and price band without any lettering, which is what the cover shows when the
+post is its lead (since 2026-12-06). The lettered card printed the headline in caps 13px above
+the same headline set in type, so the cover said it twice; the lettered card stays the share
+image, where it travels without the page around it. For a post already published, render only
+the bare card with --bare-only (the lettered one is left untouched).
+
+The WebP is what
 the page loads; the JPEG twin exists for the same reason every card gets one — share
 card crawlers are the one audience whose WebP support is not worth betting on — but
 this card is JPEG rather than PNG because it is a PHOTOGRAPH: q86 JPEG holds a
@@ -298,11 +305,13 @@ def section_name(fm: dict) -> str:
 
 
 def compose(slug: str, motif: str, chart: pathlib.Path | None,
-            edition: str | None = None) -> Image.Image:
+            edition: str | None = None, lettered: bool = True) -> Image.Image:
     """The finished 1280x720 card, unsaved. `edition` overrides the front matter's for the
     kicker only: it is how a card is re-lettered after a post changes section (2026-12-06,
     when 23 Tape notes became Wire reports and Explainers) without re-rendering it, by
-    rendering the kicker strip twice and swapping just that strip into the published card."""
+    rendering the kicker strip twice and swapping just that strip into the published card.
+    `lettered=False` is the cover's bare card: motif, price band and scrim, no kicker, no
+    headline, no rule, no wordmark."""
     fm = front_matter(slug)
     title = str(fm["title"])
     # A post that pins its publication TIME (to break a same-day tie on the cover)
@@ -321,6 +330,8 @@ def compose(slug: str, motif: str, chart: pathlib.Path | None,
     if chart is not None:
         img = kursband(img, chart)
     img = scrim(img)
+    if not lettered:
+        return img.resize((1280, 720), Image.LANCZOS)
 
     d = ImageDraw.Draw(img)
     m = 74 * SS
@@ -349,13 +360,20 @@ def compose(slug: str, motif: str, chart: pathlib.Path | None,
     return img.resize((1280, 720), Image.LANCZOS)
 
 
-def render(slug: str, motif: str, chart: pathlib.Path | None) -> None:
-    out = compose(slug, motif, chart)
+def render(slug: str, motif: str, chart: pathlib.Path | None, bare_only: bool = False) -> None:
     dest = REPO / "assets/posts" / slug
     dest.mkdir(parents=True, exist_ok=True)
-    out.save(dest / "title.jpg", "JPEG", quality=86, optimize=True, progressive=True)
-    out.save(dest / "title.webp", "WEBP", quality=84, method=6)
-    print(f"  {slug}  ->  title.jpg + title.webp   ({motif}"
+    written = []
+    if not bare_only:
+        out = compose(slug, motif, chart)
+        out.save(dest / "title.jpg", "JPEG", quality=86, optimize=True, progressive=True)
+        out.save(dest / "title.webp", "WEBP", quality=84, method=6)
+        written += ["title.jpg", "title.webp"]
+    # WebP only: the bare card is never a share image, so it needs no crawler twin.
+    compose(slug, motif, chart, lettered=False).save(dest / "title-bare.webp", "WEBP",
+                                                      quality=84, method=6)
+    written.append("title-bare.webp")
+    print(f"  {slug}  ->  {' + '.join(written)}   ({motif}"
           f"{', no chart' if chart is None else ', ' + chart.name})")
 
 
@@ -366,19 +384,28 @@ def main() -> None:
     ap.add_argument("--chart", help="file under assets/posts/<slug>/cards/, e.g. corn.png")
     ap.add_argument("--no-chart", action="store_true",
                     help="omit the price band (for a post that has no chart card)")
+    ap.add_argument("--bare-only", action="store_true",
+                    help="write only title-bare.webp (the cover's unlettered card) and leave "
+                         "a published post's title.jpg/title.webp untouched")
+    ap.add_argument("--chart-path",
+                    help="the price source as any path, for a post whose card was pruned from "
+                         "cards/ after publishing (e.g. a title_src.png regenerated from its data)")
     a = ap.parse_args()
 
-    if a.no_chart and a.chart:
-        sys.exit("!! --chart and --no-chart are mutually exclusive")
-    if not a.no_chart and not a.chart:
-        sys.exit("!! pass --chart <file>, or --no-chart if the post has none")
+    given = sum(bool(x) for x in (a.chart, a.chart_path, a.no_chart))
+    if given > 1:
+        sys.exit("!! --chart, --chart-path and --no-chart are mutually exclusive")
+    if given == 0:
+        sys.exit("!! pass --chart <file>, --chart-path <path>, or --no-chart if the post has none")
 
     chart = None
     if a.chart:
         chart = REPO / "assets/posts" / a.slug / "cards" / a.chart
-        if not chart.exists():
-            sys.exit(f"!! chart card not found: {chart}")
-    render(a.slug, a.motif, chart)
+    elif a.chart_path:
+        chart = pathlib.Path(a.chart_path).expanduser().resolve()
+    if chart is not None and not chart.exists():
+        sys.exit(f"!! chart card not found: {chart}")
+    render(a.slug, a.motif, chart, bare_only=a.bare_only)
 
 
 if __name__ == "__main__":

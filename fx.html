@@ -56,7 +56,10 @@ description: "A daily currency strength meter and forex economic calendar: bias 
 beside a 13px sans-caps "FX Strength & Pairs" h2 that restated the h1 in a heading voice nothing
 else on the site uses (removed 2026-09-14). Both scales, because the board shows both: currency
 scores run ±max_score, pair spreads are the difference of two of them and run ±pair_max. {%- endcomment %}
-<p class="fxmap-meta">Data as of {{ fx.as_of }} · currency −{{ fx.max_score }}…+{{ fx.max_score }} · pair −{{ fx.pair_max }}…+{{ fx.pair_max }}</p>
+{%- comment -%} The export writes as_of as "Dec 04, 2026"; printed as every article's dateline
+  prints a date (December 4, 2026), the cover rail as its strands do (Dec 4, 2026). The build's
+  snapshot check reads the <time datetime>, not this text. {%- endcomment %}
+<p class="fxmap-meta">Data as of <time datetime="{{ fx.as_of | date: '%Y-%m-%d' }}">{{ fx.as_of | date: "%B %-d, %Y" }}</time> · currency −{{ fx.max_score }}…+{{ fx.max_score }} · pair −{{ fx.pair_max }}…+{{ fx.pair_max }}</p>
 
 <section class="fxmap" aria-label="Strength board">
 
@@ -89,22 +92,30 @@ scores run ±max_score, pair spreads are the difference of two of them and run �
   </div>
   {% endif %}
 
+  {%- comment -%} A pair is shown only when its two currencies are at least a point apart
+    (fx_pair_floor, on the ±pair_max scale). The export takes the top six on each side whatever
+    their size, so on a quiet day "Bearish pairs" was padded with EUR/USD at −0.1/10: two
+    currencies level with each other, filed under a bias. Set here and not in the export, like
+    the shelf labels, because the dashboard's own tab keeps the full ranking. {%- endcomment %}
+  {%- assign fx_pair_floor = 1 -%}
+  {%- assign bull_pairs = fx.bullish_pairs | where_exp: "p", "p.spread >= fx_pair_floor" -%}
+  {%- assign bear_pairs = fx.bearish_pairs | where_exp: "p", "p.spread >= fx_pair_floor" %}
   <div class="fx-pairs">
     <div class="fx-pairshelf">
       <div class="fx-pairshelf-head fx-pairshelf-head--bull">Bullish pairs</div>
       <div class="fx-pairshelf-note">Strongest base versus weakest quote · canonical FX notation · <span class="fx-pair-hint">select a pair for its live chart</span></div>
-      {% if fx.bullish_pairs and fx.bullish_pairs.size > 0 %}
+      {% if bull_pairs.size > 0 %}
       <div class="fx-pairlist">
-        {% for p in fx.bullish_pairs %}<button type="button" class="fx-pair fx-pair--bull" data-symbol="{{ p.pair | remove: '/' | prepend: 'FOREXCOM:' }}" data-pair="{{ p.pair }}" data-dir="bull"><span class="fx-pair-nm">{{ p.pair }}</span><span class="fx-pair-sp">{{ p.label }}</span></button>{% endfor %}
+        {% for p in bull_pairs %}<button type="button" class="fx-pair fx-pair--bull" data-symbol="{{ p.pair | remove: '/' | prepend: 'FOREXCOM:' }}" data-pair="{{ p.pair }}" data-dir="bull"><span class="fx-pair-nm">{{ p.pair }}</span><span class="fx-pair-sp">{{ p.label }}</span></button>{% endfor %}
       </div>
       {% else %}<p class="fx-empty">No bullish divergence today.</p>{% endif %}
     </div>
     <div class="fx-pairshelf">
       <div class="fx-pairshelf-head fx-pairshelf-head--bear">Bearish pairs</div>
       <div class="fx-pairshelf-note">Weakest base versus strongest quote · canonical FX notation · <span class="fx-pair-hint">select a pair for its live chart</span></div>
-      {% if fx.bearish_pairs and fx.bearish_pairs.size > 0 %}
+      {% if bear_pairs.size > 0 %}
       <div class="fx-pairlist">
-        {% for p in fx.bearish_pairs %}<button type="button" class="fx-pair fx-pair--bear" data-symbol="{{ p.pair | remove: '/' | prepend: 'FOREXCOM:' }}" data-pair="{{ p.pair }}" data-dir="bear"><span class="fx-pair-nm">{{ p.pair }}</span><span class="fx-pair-sp">{{ p.label }}</span></button>{% endfor %}
+        {% for p in bear_pairs %}<button type="button" class="fx-pair fx-pair--bear" data-symbol="{{ p.pair | remove: '/' | prepend: 'FOREXCOM:' }}" data-pair="{{ p.pair }}" data-dir="bear"><span class="fx-pair-nm">{{ p.pair }}</span><span class="fx-pair-sp">{{ p.label }}</span></button>{% endfor %}
       </div>
       {% else %}<p class="fx-empty">No bearish divergence today.</p>{% endif %}
     </div>
@@ -117,7 +128,8 @@ scores run ±max_score, pair spreads are the difference of two of them and run �
     <p><strong>Season, hedging program:</strong> +1 bullish / −1 bearish ·
        <strong>Term structure:</strong> +1 premium / −1 discount ·
        <strong>Rate bias:</strong> +{{ fx.rate_range }} highest / −{{ fx.rate_range }} lowest,
-       scaled across the FX basket. Pairs shown are the strongest divergences, ranked by score spread.</p>
+       scaled across the FX basket. Pairs shown are the strongest divergences, ranked by score spread;
+       a pair whose currencies are less than a point apart is level, not a bias, and is left off.</p>
   </div>
 </section>
 

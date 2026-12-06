@@ -132,6 +132,19 @@ dl_linux: ""            # derive from version
 dl_size_macos: "39.5 MB"
 dl_size_windows: "35.7 MB"
 dl_size_linux: "79.9 MB"
+# SHA-256 of each installer AS SERVED from R2, printed in the "Checking the download" card under
+# the buttons (since 2026-12-06: an unsigned build had no way to be checked at all). KEYED TO A
+# VERSION: the card renders only while dl_sha256.version equals dl_version, so a bump that
+# forgets these hides the card instead of printing the last release's sums against this
+# release's files, which would tell a careful reader that a good download is a bad one.
+# ops/website-installers.sh prints this block once an upload verifies, hashed from the HTTPS
+# download itself and checked against the file it uploaded. A platform without a line here
+# simply gets no row.
+dl_sha256:
+  version: "1.3.4"
+  macos: "23b26bc7edb6c738f30d3589d20ec428401d53b70da09e68641738ec9a76441e"
+  windows: "aaf7799ece8bc458eba84054a0cab504d513a9365e0c2a665006f6b65fed44b1"
+  linux: "92556f8bfeae8eeaaeafd87d5232c7205cccd30cb1c7c7d213e8f5973506b218"
 ---
 {%- comment -%} Resolve each download URL: explicit URL wins · "soon" forces Coming-soon · else derive from dl_version. {%- endcomment -%}
 {%- assign dl_repo = "https://dl.chart-horizon.com" -%}
@@ -286,6 +299,32 @@ readied now. Until then, the rest of this paper <em>is</em> the dashboard, set i
       <li><b>Linux</b> — make it executable: <code>chmod +x ChartHorizon-*-x86_64.AppImage</code>, then run it. If it reports “AppImages require FUSE,” install <code>libfuse2</code> or run it with <code>--appimage-extract-and-run</code>.</li>
     </ul>
   </details>
+  {%- assign sums = page.dl_sha256 -%}
+  {%- if sums and sums.version == ver %}
+  {%- comment -%} The second card, same furniture as the first. Each row pairs the command a
+    reader types on that system (a plain line of its own) with the value it must print (boxed,
+    two even lines of 32 digits), so nobody has to match a hash in one place to a platform named
+    in another. The filename comes off the button's own URL.
+    user-select:all on the value (blog.css) makes one click take all 64 characters. {%- endcomment %}
+  <details class="dl-firstrun dl-sums">
+    <summary>Checking the download</summary>
+    <p>An unsigned build carries no publisher&rsquo;s seal, so compare the file&rsquo;s SHA-256 checksum with the value for its system. A different value means a different file: don&rsquo;t open it. Windows prints the value in capitals, the same digits.</p>
+    <dl>
+      {%- if url_macos != "" and sums.macos %}
+      <dt><b>macOS</b> · in Terminal</dt>
+      <dd><code class="dl-cmd">shasum -a 256 {{ url_macos | split: "/" | last }}</code><code class="dl-hash">{{ sums.macos }}</code></dd>
+      {%- endif %}
+      {%- if url_windows != "" and sums.windows %}
+      <dt><b>Windows</b> · in PowerShell</dt>
+      <dd><code class="dl-cmd">Get-FileHash {{ url_windows | split: "/" | last }}</code><code class="dl-hash">{{ sums.windows }}</code></dd>
+      {%- endif %}
+      {%- if url_linux != "" and sums.linux %}
+      <dt><b>Linux</b> · in a terminal</dt>
+      <dd><code class="dl-cmd">sha256sum {{ url_linux | split: "/" | last }}</code><code class="dl-hash">{{ sums.linux }}</code></dd>
+      {%- endif %}
+    </dl>
+  </details>
+  {%- endif %}
   {%- endif %}
   {%- comment -%} The source offer sits AT the download, which is where the question is asked:
   the app is AGPL-3.0, so whoever takes a binary is entitled to the code it was frozen from,

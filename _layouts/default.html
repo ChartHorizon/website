@@ -197,7 +197,10 @@
       <a href="{{ '/resources/' | relative_url }}"{% if page.url == '/resources/' %} class="active" aria-current="page"{% endif %}>Resources</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>About</a>
     </nav>
-    <span class="edition">No.&nbsp;{{ 'now' | date: "%V" }} · {{ 'now' | date: "%B %-d, %Y" }}</span>
+    {%- comment -%} Today's date and nothing else. It read "No. 49 · December 6, 2026" until
+      2026-12-06, and the number was the ISO week, not an issue count: a paper that prints "No."
+      is claiming a run, and the reader who checks finds it moves every Monday. {%- endcomment %}
+    <span class="edition">{{ 'now' | date: "%B %-d, %Y" }}</span>
     <!-- Sun in the light edition, moon in the dark one — the glyph names the edition you
          are reading, matching the dashboard's header control exactly. -->
     <button class="theme-toggle" type="button" aria-label="Switch to the dark edition" title="Switch light / dark edition">
@@ -287,15 +290,7 @@
 (function () {
   var el = document.querySelector('.dateline .edition');
   if (!el) return;
-  var d = new Date();
-  // ISO-8601 week number (matches Liquid's %V): shift to the week's Thursday, count from the year's first Thursday.
-  var t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7) + 3);
-  var firstThu = new Date(Date.UTC(t.getUTCFullYear(), 0, 4));
-  firstThu.setUTCDate(firstThu.getUTCDate() - ((firstThu.getUTCDay() + 6) % 7) + 3);
-  var week = 1 + Math.round((t - firstThu) / 6048e5);
-  var date = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-  el.textContent = 'No. ' + week + ' · ' + date;
+  el.textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 })();
 </script>
 

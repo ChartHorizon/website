@@ -158,7 +158,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    `compose(slug, motif, None, edition=…)` to render the old and new kicker over the bare motif
    and swap just the pixels where they differ, as was done for 23 cards on 2026-12-06 (motif
    identified from the card's top rows, above the price band). That card becomes the post's
-   `image:`, and therefore its share image and its cover lead figure. It's written as
+   `image:`, and therefore its share image. **The cover does not show it** since 2026-12-06:
+   `title_card.py` also writes **`title-bare.webp`**, the same motif and price band with no
+   lettering, and the cover lead uses that whenever it exists (`lead-figure.html` looks it up in
+   `site.static_files`), because the lettered card printed the headline in caps 13px above the
+   same headline in type. For a post published before, render only the twin with `--bare-only`
+   (and `--chart-path` for a price source pruned from `cards/`, e.g. a `title_src.png`
+   regenerated from the post's own data script); check the recomposed lettered card against the
+   published `title.jpg` first, as was done for "Hike Anyway" (mean difference ~1/255). The
+   lettered card is written as
    `title.jpg` (q86, the WebP-incompatible-crawler twin) + `title.webp` (what the page
    loads) — **JPEG, not PNG**, because a title card is a photograph and PNG's lossless
    encoding mostly buys size for grain it doesn't need to keep (the nine cards ran 8.5MB
@@ -209,7 +217,8 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   `The Weekly Tape · Futures Desk` sub-line, closed by a 3px double rule, then a dateline row —
   nav **Front Page** (home; "The Tape" until 2026-09-13, a name that belongs to one of the two
   editions; active on the cover only) / **FX Map** (`/fx/`) / **Dashboard** (`/dashboard/`) /
-  **Resources** (`/resources/`) / **About** (`/about/`) + edition date + Support pill), and the footer (risk disclaimer +
+  **Resources** (`/resources/`) / **About** (`/about/`) + edition date + Support pill; the date
+  alone since 2026-12-06, when "No. 49" went: it was the ISO week, not an issue count), and the footer (risk disclaimer +
   RSS feed/Impressum/Datenschutz links; the feed link since 2026-09-14, when the Atom feed was
   otherwise only a `<link>` in the head — and since 2026-09-19 it leads somewhere legible, see
   `feed.xslt.xml` below). A page widens to 1080px by setting `wide: true` in its front
@@ -278,9 +287,12 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   the `aria-hidden`/`tabindex="-1"` decoration trick usually used for a link that repeats the
   headline beneath it, because `image_alt` describes a chart with real numbers in it and
   hiding the link would take that away from screen readers to save one tab stop.
-  **Under a title card the lead's dateline is `.visually-hidden`**: the card already prints the
-  edition, the date and the headline into the picture, and repeating them right under it was
-  the cover saying its headline three times. A chart-card lead prints no date and keeps it.
+  **The lead shows the unlettered twin `title-bare.webp`** when the post has one (see
+  "Publishing a post"), and then its dateline is visible like a chart-card lead's, markets
+  included. Only under a **lettered** title card (an older lead without a twin) is the dateline
+  `.visually-hidden`: that card prints the edition, the date and the headline into the picture.
+  `index.html` decides by testing the rendered figure for `/title.webp`, not by repeating the
+  include's rules.
   **`.lead-figure-plate`**: when the lead's `image:` is a chart card (path contains
   `/cards/`) the 16:9 crop is dropped and the card renders whole. A title card is *built* to
   be cropped — headline in the lower half, motif carrying the rest — but a chart is read, and
@@ -379,7 +391,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   Under it sits a `.dl-size` line from `dl_size_macos` / `dl_size_windows` / `dl_size_linux`
   (decimal MB, as Finder shows them). **They belong to `dl_version` and are bumped with it**: a
   size left over from the last release is a quiet lie on the one line a reader checks before
-  clicking. `ops/website-installers.sh` prints both lines once an upload verifies. Since
+  clicking. `ops/website-installers.sh` prints both lines once an upload verifies, plus a
+  **`dl_sha256:` block** (since 2026-12-06) for the **"Checking the download"** card, a second
+  `.dl-firstrun` under the first: per platform the command to type and the SHA-256 it must print.
+  The script hashes the **HTTPS download**, i.e. what a reader gets, and refuses to print anything
+  if that differs from the file it uploaded (or the `--from-dir` file under `--verify-only`). The
+  block carries **`version:`, and the card renders only while it equals `dl_version`**: a bump
+  that forgets the sums hides the card instead of telling careful readers their good download is
+  bad. Since
   2026-09-14 the `.dl-note` under the buttons says the builds are **not code-signed yet**; it
   used to repeat "local-first / no account" while the unsigned fact surfaced only inside the
   collapsed first-run notes, and the page said "local-first / no account" nine times in all.
@@ -661,6 +680,13 @@ and the rate-decision calendar next to it.
   score scale. `fx.html` iterates it at build time; **the snapshot half is static daily, not
   live** (a public static site can't query the local dashboard) — the live half is the TradingView
   widgets.
+- **A pair needs a point.** `fx.html` drops pairs whose spread is under `fx_pair_floor` (1 on the
+  ±10 scale) since 2026-12-06: the export takes the top six per side whatever their size, and a
+  quiet day filed EUR/USD at −0.1/10 under "Bearish pairs". The filter lives in the template, not
+  the export, because the dashboard's own tab keeps the full ranking. `as_of` is printed as a
+  `<time datetime>` in the site's own date forms ("December 4, 2026" on /fx/, "Dec 4, 2026" on
+  the cover rail) rather than the export's "Dec 04, 2026"; `ops/website-build.sh` checks the
+  `datetime` attribute.
 - **Bias, never calls.** The heads say `Bullish bias` / `Bearish bias` and `Bullish pairs` /
   `Bearish pairs`. Until 2026-09-14 they said "Long bias" and "Bullish pairs · buy" / "Bearish
   pairs · short": the only imperative on the site, on the page a reader is likeliest to mistake
