@@ -86,6 +86,12 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    the two still lands on the hub its dateline names; set both anyway, because only `category:`
    reaches the feed. Nothing about the section is in the URL (permalink has no `:categories`),
    which is why 23 published posts could be relabelled on 2026-12-06 without a redirect.
+   Two gitignored checks cover the scheme: `.preview/check-sections.py _site` (today's posts in
+   their sections, URLs unchanged — its expectations are pinned to the 2026-12-06 run of 49
+   posts, so it is a migration check, not a standing one) and `.preview/check-fixtures.py`, which
+   builds a copy with an empty Ledger, an imageless Wire lead and one-field posts. **Never test a
+   capture with `!= blank` here**: in this toolchain's Liquid a string is never `blank`, so the
+   test is always true (`strip` it and compare with `""`, or count, as `strand.html` does).
    **Full Hand** (since 2026-11-20, first issue: coffee) is a third, occasional format: one
    report on one market that has newly turned 3/3, a section per light plus the news and
    what would switch it off. It sets `edition: "Full Hand"` **and** `category: full-hand`.

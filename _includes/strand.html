@@ -27,7 +27,10 @@
         </li>
   {%- endfor -%}
 {%- endcapture -%}
-{%- if st_items != blank %}
+{%- comment -%} st_n, not `st_items != blank`: in this toolchain's Liquid a string never equals
+  `blank`, so that test is always true and an empty section rendered a headed, empty strand.
+  st_n is assigned inside the capture, and assigns are global. {%- endcomment -%}
+{%- if st_n > 0 %}
     <section class="strand">
       <h2 class="section-rule"><span>{{ include.title }}</span></h2>
       <ul class="strand-list">{{ st_items }}

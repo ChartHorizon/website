@@ -53,8 +53,11 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
       photograph, not the date) and the headline stays as the link. A chart-card lead prints
       no date of its own and keeps the visible dateline.
     {%- endcomment -%}
+    {%- comment -%} Same rule lead-figure.html uses: a card of its own, not under /cards/. {%- endcomment -%}
     {%- assign lead_is_title_card = false -%}
-    {%- if lead_fig != blank and lead_fig contains 'class="lead-figure"' -%}{%- assign lead_is_title_card = true -%}{%- endif %}
+    {%- if lead_tape.image and lead_tape.image != site.og_image -%}
+      {%- unless lead_tape.image contains "/cards/" -%}{%- assign lead_is_title_card = true -%}{%- endunless -%}
+    {%- endif %}
     <div class="post-dateline{% if lead_is_title_card %} visually-hidden{% endif %}">
       <span class="post-edition">{% include edition.html post=lead_tape %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
@@ -72,7 +75,11 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
     date printed into it to be read, and this is the one place the cover names The Wire.
   {%- endcomment -%}
   {%- capture wire_fig %}{% include lead-figure.html post=lead_wire %}{% endcapture %}
-  <article class="lead lead-second{% if wire_fig != blank %} has-figure{% endif %}">
+  {%- comment -%} strip and compare with "", never `!= blank`: in this toolchain's Liquid a
+      string is never `blank`, so that test was always true and a Wire lead without a picture
+      was laid out in the picture's column. {%- endcomment -%}
+  {%- assign wire_fig = wire_fig | strip %}
+  <article class="lead lead-second{% if wire_fig != "" %} has-figure{% endif %}">
     {{- wire_fig }}
     <div class="lead-text">
     <div class="post-dateline">

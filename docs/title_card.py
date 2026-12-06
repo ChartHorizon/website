@@ -279,6 +279,24 @@ def front_matter(slug: str) -> dict:
     return yaml.safe_load(text[3:end]) or {}
 
 
+CATEGORY_NAMES = {"wire": "The Wire", "explainer": "Explainer",
+                  "full-hand": "Full Hand", "small-print": "Small Print"}
+
+
+def section_name(fm: dict) -> str:
+    """The section name the kicker prints: the same rule as _includes/edition.html's display
+    (`edition:`, else the name of the `category:`, else Weekly Tape), so a post that carries
+    only `category: wire` gets a THE WIRE card, not a WEEKLY TAPE one. Ledger posts carry a
+    chart card, not a title card, so the title test edition.html also runs is not needed here."""
+    if fm.get("edition"):
+        return str(fm["edition"])
+    cats = fm.get("category") or fm.get("categories") or []
+    for c in [cats] if isinstance(cats, str) else cats:
+        if str(c) in CATEGORY_NAMES:
+            return CATEGORY_NAMES[str(c)]
+    return "Weekly Tape"
+
+
 def compose(slug: str, motif: str, chart: pathlib.Path | None,
             edition: str | None = None) -> Image.Image:
     """The finished 1280x720 card, unsaved. `edition` overrides the front matter's for the
@@ -294,9 +312,9 @@ def compose(slug: str, motif: str, chart: pathlib.Path | None,
     date = fm["date"]
     if isinstance(date, str):
         date = datetime.date.fromisoformat(date.split()[0])
-    # The kicker names the post's edition: `edition:` front matter when it has one (Full
-    # Hand reports do), the Weekly Tape otherwise, which is every other post with a card.
-    edition = str(edition or fm.get("edition") or "Weekly Tape").upper()
+    # The kicker names the post's section (section_name: `edition:`, else its category's
+    # name, else the Weekly Tape), unless the caller overrides it.
+    edition = str(edition or section_name(fm)).upper()
     kicker = f"{edition}  ·  {date.strftime('%B %-d, %Y').upper()}"
 
     img = base_photo(motif)

@@ -7,16 +7,20 @@
     · Explainer       key `explainer` how a piece of the market works; holds for months
     · Hedgers' Ledger key `ledger`    the generated COT release
 
-  DISPLAY: `edition:` front matter wins; otherwise it is derived from the title, so the
-  Hedgers' Ledger bot needs no change to be labelled correctly, and a post without either is
-  a Weekly Tape note.
+  DISPLAY: `edition:` front matter wins; otherwise the name of the post's `category:`
+  (wire -> The Wire, explainer -> Explainer, full-hand -> Full Hand, small-print -> Small
+  Print); otherwise it is derived from the title, so the Hedgers' Ledger bot needs no change
+  to be labelled correctly, and a post with none of these is a Weekly Tape note.
 
   KEY (with `key=true`): callers that COMPARE sections must use the key — the display name
   carries an HTML entity (&rsquo;), and no caller should have to spell that to match on it.
   The Wire and Explainer key off `category:` (`wire`, `explainer`), the one piece of front
   matter that also reaches the Atom feed (feed.xslt.xml labels from it). The `edition:` name is
-  a fallback on purpose: a post that carries only one of the two fields must still land on the
-  hub its dateline names, or the page and the hub disagree.
+  a fallback on purpose, and the display falls back to the category in turn: a post that
+  carries only one of the two fields must still land on the hub its dateline names, or the
+  page, the cover, the hub and the feed disagree (the final review of 2026-12-06 caught a
+  category-only post reading "Weekly Tape" in the Wire's own cover slot, and an edition-only
+  Full Hand taking the Tape's lead). .preview/check-fixtures.py builds exactly those posts.
 
   Two named formats display their own name but key into a section:
     · Full Hand (`category: full-hand`, since 2026-11-20: one market that has turned 3/3) keys
@@ -31,23 +35,24 @@
   Usage: {% include edition.html post=post %}           -> "The Wire" | "Hedgers&rsquo; Ledger" | "Weekly Tape" | …
          {% include edition.html post=post key=true %}  -> "tape" | "wire" | "explainer" | "ledger"
 {%- endcomment -%}
-{%- assign is_ledger = false -%}
-{%- if include.post.edition -%}
-  {%- if include.post.edition contains "Hedgers" -%}{%- assign is_ledger = true -%}{%- endif -%}
-{%- elsif include.post.title contains "Hedgers" -%}
-  {%- assign is_ledger = true -%}
-{%- endif -%}
-{%- if include.key -%}
 {%- assign cats = include.post.categories -%}
-{%- if is_ledger -%}ledger
-{%- elsif cats contains "wire" or cats contains "full-hand" or include.post.edition == "The Wire" -%}wire
-{%- elsif cats contains "explainer" or cats contains "small-print" or include.post.edition == "Explainer" -%}explainer
+{%- assign ed = include.post.edition -%}
+{%- assign ed_name = ed -%}
+{%- unless ed_name -%}
+  {%- if include.post.title contains "Hedgers" -%}{%- assign ed_name = "Hedgers&rsquo; Ledger" -%}
+  {%- elsif cats contains "wire" -%}{%- assign ed_name = "The Wire" -%}
+  {%- elsif cats contains "explainer" -%}{%- assign ed_name = "Explainer" -%}
+  {%- elsif cats contains "full-hand" -%}{%- assign ed_name = "Full Hand" -%}
+  {%- elsif cats contains "small-print" -%}{%- assign ed_name = "Small Print" -%}
+  {%- else -%}{%- assign ed_name = "Weekly Tape" -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- if include.key -%}
+{%- if ed_name contains "Hedgers" -%}ledger
+{%- elsif cats contains "wire" or cats contains "full-hand" or ed_name == "The Wire" or ed_name == "Full Hand" -%}wire
+{%- elsif cats contains "explainer" or cats contains "small-print" or ed_name == "Explainer" or ed_name == "Small Print" -%}explainer
 {%- else -%}tape
 {%- endif -%}
-{%- elsif include.post.edition -%}
-{{- include.post.edition -}}
-{%- elsif is_ledger -%}
-Hedgers&rsquo; Ledger
 {%- else -%}
-Weekly Tape
+{{- ed_name -}}
 {%- endif -%}
