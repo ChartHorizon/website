@@ -223,6 +223,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   content and the per-post disclaimer. The dateline sits **under the dek, not over the
   headline**: until 2026-09-13 an article showed no date anywhere on the page, and a label
   above the heading is the eyebrow pattern the rest of the site moved away from the same day.
+  **Three phone affordances since 2026-12-06** (critique: the "Hike Anyway" Tape ran 13,008px on
+  a phone with its conclusion at y=11,373): a **"Skip to the read ↓"** link in the dateline,
+  printed only when the body has the `id="the-read"` anchor a `## The read` heading produces;
+  the **`sources` line is a `<details>`** that a script closes under 560px and leaves open
+  everywhere else (and without JavaScript); and **every `.post-body` image is wrapped in a link
+  to its own file** by a script at the end of the article, so a reader can open a 1200px card
+  whose labels render at 4-5 CSS px on a phone. Both scripts are enhancements: without them the
+  page is what it was before. Small print is capped in its own `em` (sources 36em, disclaimer
+  and footer 31em, `.board figcaption` 34em), not in `--measure`, which is sized for 19px prose.
   Then the **"Elsewhere in the paper"** block: 4-6 links to other editions, all
   derived, so no post needs front matter. It exists for crawling — before it, a post was
   reachable only from the home page (10 most recent) and `/archive/`, and Google left 15 of
