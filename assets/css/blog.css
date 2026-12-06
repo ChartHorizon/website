@@ -253,6 +253,14 @@ blockquote p{margin:.3em 0}
 .post-dateline,.post-meta{display:block; font:500 12.5px/1.4 var(--sans); font-variant-numeric:tabular-nums lining-nums}
 .post-edition{color:var(--gold-ink); font-weight:600}
 .post-date{color:var(--muted-2)}
+/* The markets a post is about (post-markets.html). The subject of the row, so ink, not the
+   muted tone of the date beside it, and not gold, which is the edition's slot. */
+.post-markets{color:var(--ink); font-weight:600}
+/* Where the dateline is a narrow column (/archive/, the hubs) the markets take their own line. */
+@media (min-width:561px){
+  .archive-list .sep-markets{display:none}
+  .archive-list .post-markets{display:block; margin-top:2px; white-space:normal}
+}
 :is(.post-dateline,.post-meta) .sep{color:var(--muted-2)}
 
 /* back issues: the front page is capped, everything else lives on /archive/ */
@@ -282,8 +290,12 @@ blockquote p{margin:.3em 0}
 .editions dt{font:650 19px/1.35 var(--serif); margin:1.15em 0 .2em}
 .editions dt:first-child{margin-top:.6em}
 .editions dd{margin:0}
-.hub-list .post-dateline{width:6.5rem}
+.hub-list .post-dateline{width:9rem}
 @media (max-width:560px){ .hub-list .post-dateline{width:auto} }
+/* A hub row (hub-row.html): headline, then the dek a strand on the cover leaves out. */
+.hub-entry{flex:1 1 16ch; min-width:0}
+.hub-entry .archive-link{display:block}
+.hub-dek{margin:.3em 0 0; max-width:var(--measure); font:italic 16.5px/1.5 var(--serif); color:var(--muted); text-wrap:pretty}
 /* Standing-in for a hub with no run yet: reads as an editorial note, not as an error. */
 .hub-empty{margin:30px 0 0; padding-top:18px; border-top:2px solid var(--rule-strong);
   color:var(--muted); line-height:1.55; max-width:var(--measure)}

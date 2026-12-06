@@ -10,6 +10,7 @@ image: /assets/posts/2026-09-01-what-volume-buys/title.jpg
 image_alt: "Title card: a freighter at the dock, with the headline What Volume Buys"
 seo_title: "The Safest Currencies to Trade: FX Volume Share (BIS)"
 description: "Global FX turnover hit $9.6 trillion a day. The dollar is on one side of 89.2 per cent of trades and six pairs carry 58 per cent of the market."
+markets: ["Currencies"]
 ---
 
 The question arrives in some form most weeks, and it arrived again this one: which are the

@@ -9,6 +9,7 @@ image: /assets/posts/2026-12-06-hike-anyway/title.jpg
 image_alt: "Title card: a rotary printing press running a blank web, with the December 2026 two-year Treasury note contract's price action since September drawn across it"
 seo_title: "Payrolls Fell, the Fed Hike Stayed Priced, Gold Left Stocks"
 description: "Payrolls fell 6,000 in November, yet futures still price a Fed hike on 9 December. The S&P 500 ended flat; gold rose against shares and real yields."
+markets: ["Fed funds", "Gold", "Crude oil"]
 ---
 
 American employers shed 6,000 jobs in November, the Bureau of Labor Statistics reported on

@@ -1,0 +1,29 @@
+{%- comment -%}
+  One row of a section hub (/tape/, /wire/, /explainers/, /ledger/). It was four copies of the
+  same markup until 2026-12-06, when the row gained three things a hub has room for and the
+  cover does not:
+  · the markets the post is about (post-markets.html), as on /archive/ and the cover strands;
+  · the sub-format's name where a post runs under one (Full Hand on /wire/, Small Print on
+    /explainers/), which the hub intros promise ("under its own name") and the rows never said;
+  · the dek (`subtitle`), because a hub is where a reader picks one issue out of a run of
+    eighteen, and a title alone ("Bucketed", "Paid in Growth") says nothing about it.
+
+  Usage: {% include hub-row.html post=post %}
+{%- endcomment -%}
+{%- assign hr = include.post -%}
+  <li>
+    <div class="post-dateline">
+      {%- if hr.category == "full-hand" or hr.category == "small-print" %}
+      <span class="post-edition">{% include edition.html post=hr %}</span>
+      <span class="sep" aria-hidden="true">&middot;</span>
+      {%- endif %}
+      <time class="post-date" datetime="{{ hr.date | date: '%Y-%m-%d' }}">{{ hr.date | date: "%b %-d" }}</time>
+      {%- include post-markets.html post=hr %}
+    </div>
+    <div class="hub-entry">
+      <a class="archive-link" href="{{ hr.url | relative_url }}">{{ hr.title }}</a>
+      {%- if hr.subtitle %}
+      <p class="hub-dek">{{ hr.subtitle }}</p>
+      {%- endif %}
+    </div>
+  </li>

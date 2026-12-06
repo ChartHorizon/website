@@ -11,6 +11,7 @@ image: /assets/posts/2026-12-05-the-lock-nobody-picked/title.jpg
 image_alt: "Title card: an open bank vault door, with bitcoin's price since its October 2025 record drawn across it"
 seo_title: "Bitcoin's Worst Week Since 2022, on a Quantum Warning"
 description: "Bitcoin fell 24.5% in a week on a cryptography warning that saw no immediate threat, into a futures market the carry trade and ETF buyers had already left."
+markets: ["Bitcoin"]
 ---
 
 Bitcoin lost a quarter of its price this week. It closed Wednesday at $58,858 and Friday at

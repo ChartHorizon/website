@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-27-priced-in-dollars/title.jpg
 image_alt: "Title card: grain elevators, with Chicago wheat's 2026 drawn across them"
 seo_title: "Why Wheat Went Limit Up: Black Sea Risk and the Dollar"
 description: "Chicago wheat closed limit up on 26 August, corn and soybeans at contract highs, on Black Sea export risk — and the producers were already short into it."
+markets: ["Wheat", "Corn", "Soybeans"]
 ---
 
 December wheat settled limit up on Wednesday, 45 cents higher at $7.48¼. December corn took 13

@@ -11,6 +11,7 @@ seo_title: "Can Bitcoin Be Collateral? Volatility and Haircuts"
 description: "Collateral explained, and what bitcoin's volatility means for it: a 30% two-week cushion since 2018, three times the S&P 500's, and no Basel recognition."
 image: /assets/posts/2026-12-05-good-for-half/title.jpg
 image_alt: "Title card: an assay balance and bars of metal, with bitcoin's price since 2018 drawn across it"
+markets: ["Bitcoin"]
 ---
 
 Bitcoin lost 23 per cent in two days this week, from $58,858 on Wednesday to $45,199 on Friday,

@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-25-fifty-funds/title.jpg
 image_alt: "Title card: a steel tower frame with a girder on the hook, with USD/JPY's summer drawn across it"
 seo_title: "Hedge Fund Treasury Exposure and the Yen Carry Trade"
 description: "The yen is the funding leg, not the trigger. Hedge funds hold $4tn of gross Treasury exposure, ninety per cent of it in fifty funds, financed by $3tn of repo."
+markets: ["Treasuries", "Yen"]
 ---
 
 The dollar bought 163.59 yen on 28 July, a level it had not seen since 1986. Two sessions later it

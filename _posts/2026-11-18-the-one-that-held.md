@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-18-the-one-that-held/title.jpg
 image_alt: "Title card: the floor of the New York Stock Exchange in 1920, with the December 2026 Nasdaq 100 contract's price action since September drawn across it"
 seo_title: "Nasdaq Holds Its Low as the S&P 500 and Dow Break Theirs"
 description: "The S&P 500, Dow and Russell futures broke their 6 November lows; the Nasdaq 100, which led the fall, held. Gold fell below $3,800 on Fed hike bets."
+markets: ["Stock indices", "Gold"]
 ---
 
 The Dow Jones Industrial Average fell 849 points on Tuesday, 1.6 per cent, and closed at 50,759.42.

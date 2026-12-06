@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-20-bid-of-last-resort/title.jpg
 image_alt: "Title card: the open door of a bank vault, with the 30-year Treasury bond's price action drawn across it"
 seo_title: "Treasury Doubles Long-Bond Buybacks, Hedgers Long First"
 description: "The 30-year yield touched 5.33 per cent, its highest since 2007, and the Treasury doubled its buybacks. The hedgers had been long since 11 August."
+markets: ["Treasuries"]
 ---
 
 On Tuesday, 18 August, the yield on the thirty-year Treasury bond touched 5.33 per cent — the

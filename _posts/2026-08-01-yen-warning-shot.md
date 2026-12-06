@@ -9,6 +9,7 @@ image: /assets/posts/2026-08-01-yen-warning-shot/title.jpg
 image_alt: "Title card: a freighter at the dock, with the dollar-yen price action drawn across it"
 seo_title: "Yen Intervention: Tokyo and Washington Turn USD/JPY"
 description: "Tokyo spent an estimated ¥8.45tn in one night and Washington joined for the first time since 2011. But the hedgers were already 96th-percentile long."
+markets: ["Yen"]
 ---
 
 There is no market so friendless as the one everybody uses and nobody wants. For a year the yen

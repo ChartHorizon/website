@@ -29,12 +29,7 @@ description: "How the plumbing behind futures markets works, from collateral and
 <h2 class="section-rule archive-year"><span>{{ year.name }}</span></h2>
 <ul class="archive-list hub-list">
   {% for post in year.items %}
-  <li>
-    <div class="post-dateline">
-      <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time>
-    </div>
-    <a class="archive-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  </li>
+  {%- include hub-row.html post=post %}
   {% endfor %}
 </ul>
 {% endfor %}

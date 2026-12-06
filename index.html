@@ -87,6 +87,7 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
       <span class="post-edition">{% include edition.html post=lead_wire %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
       <time class="post-date" datetime="{{ lead_wire.date | date: '%Y-%m-%d' }}">{{ lead_wire.date | date: "%B %-d, %Y" }}</time>
+      {%- include post-markets.html post=lead_wire %}
     </div>
     <h2 class="lead-head"><a class="post-link" href="{{ lead_wire.url | relative_url }}">{{ lead_wire.title }}</a></h2>
     {%- if lead_wire.subtitle %}<p class="lead-dek">{{ lead_wire.subtitle }}</p>{% endif %}

@@ -11,6 +11,7 @@ image: /assets/posts/2026-12-06-thin-at-the-gate/title.jpg
 image_alt: "Title card: cattle pens in raking light, with the US cattle herd's fall since its 1975 peak drawn across them"
 seo_title: "Record-Low October Cattle Placements, US Herd at 1951 Low"
 description: "US feedlots placed 1.89 million cattle in October, the fewest for the month since 1996, from a herd at its smallest since 1951 and a border barely open."
+markets: ["Cattle"]
 ---
 
 On 20 November the Department of Agriculture's monthly Cattle on Feed report was read the way it

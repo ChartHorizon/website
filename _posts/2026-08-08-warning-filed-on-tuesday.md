@@ -9,6 +9,7 @@ image: /assets/posts/2026-08-08-warning-filed-on-tuesday/title.jpg
 image_alt: "Title card: a rotary press running a blank web, with the Dow's price action drawn across it"
 seo_title: "Hedgers Record Long Bonds, Record Short the Dollar"
 description: "The week payrolls fell 23,000, the commercial book was already record long the T-Note and record short the dollar — filed three days before the number."
+markets: ["Treasuries", "Dollar"]
 ---
 
 On Monday the Dow Jones Industrial Average closed at 53,178.41, up 693 points, an all-time high.

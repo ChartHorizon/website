@@ -12,6 +12,7 @@
     <span class="post-edition">{% include edition.html post=include.post %}</span>
     <span class="sep" aria-hidden="true">&middot;</span>
     <time class="post-date" datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: "%b %-d, %Y" }}</time>
+    {%- include post-markets.html post=include.post %}
   </div>
   <a class="post-link" href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
 </li>

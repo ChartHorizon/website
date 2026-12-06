@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-20-who-sold-into-it/title.jpg
 image_alt: "Title card: cotton bales in a warehouse, with sugar's price action drawn across them"
 seo_title: "Sugar and Cotton Growers Hedged Into the Softs Rally"
 description: "Five softs rallied in the same week. The producer book went to the 6th percentile short in sugar and a three-year low in cotton — and barely moved in coffee."
+markets: ["Sugar", "Cotton", "Coffee"]
 ---
 
 Every soft commodity on the board went up last week. Sugar added 4.4 per cent, cocoa 6.5, orange

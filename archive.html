@@ -23,6 +23,7 @@ description: "The full run of ChartHorizon's futures positioning notes, grouped 
       <span class="post-edition">{% include edition.html post=post %}</span>
       <span class="sep" aria-hidden="true">·</span>
       <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time>
+      {%- include post-markets.html post=post %}
     </div>
     <a class="archive-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
   </li>

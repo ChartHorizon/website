@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-20-scarce-now-plenty-later/title.jpg
 image_alt: "Title card: a commodity warehouse stacked high with bales, with the March 2027 arabica coffee contract's price action since September drawn across it"
 seo_title: "Arabica Coffee: ICE Stocks at a 1999 Low, Brazil Supply Ahead"
 description: "Arabica is the only futures market with all three ChartHorizon signals bullish. ICE stocks sit at a 1999 low while the curve prices a big Brazil supply."
+markets: ["Coffee"]
 ---
 
 Coffee is the only market on the ChartHorizon board where all three lights agree. The season,

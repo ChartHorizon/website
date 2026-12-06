@@ -92,6 +92,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    the two still lands on the hub its dateline names; set both anyway, because only `category:`
    reaches the feed. Nothing about the section is in the URL (permalink has no `:categories`),
    which is why 23 published posts could be relabelled on 2026-12-06 without a redirect.
+   **`markets:`** (since 2026-12-06, optional): a list of at most three names a trader would look
+   for (`["Gold", "Silver"]`, `["Crude oil"]`, `["Stock indices", "Gold"]`), printed in ink after
+   the date in every list's dateline (cover strands and second lead, hubs, `/archive/`, "Elsewhere
+   in the paper") through `_includes/post-markets.html`. **Set it on every hand-written post**:
+   the headlines are oblique on purpose, and before the field no list told a reader which post was
+   the desk's read on gold. Keep the vocabulary steady (Treasuries, not "bonds" in one post and
+   "T-Notes" in the next). The Ledger carries none (its headline names its markets), nor does a
+   piece about no one market. The hubs also print each post's `subtitle` under its headline
+   (`_includes/hub-row.html`, one row markup for all four hubs), which the cover deliberately does not.
    Two gitignored checks cover the scheme: `.preview/check-sections.py _site` (today's posts in
    their sections, URLs unchanged — its expectations are pinned to the 2026-12-06 run of 49
    posts, so it is a migration check, not a standing one) and `.preview/check-fixtures.py`, which

@@ -11,6 +11,7 @@ image: /assets/posts/2026-09-17-priced-to-pass/title.jpg
 image_alt: "Title card: a refinery's cracking towers under a gas flare, with WTI crude oil's price action since June drawn across it"
 seo_title: "WTI Backwardation and the Fed's First Hike Since 2023"
 description: "The Fed hiked into $100 oil. The WTI futures curve prices December 2027 at $72.55, almost $30 under October: the market expects the shock to pass."
+markets: ["Crude oil"]
 ---
 
 On Wednesday afternoon the Federal Reserve raised its policy rate for the first time since July

@@ -1,0 +1,21 @@
+{%- comment -%}
+  The markets a post is about, appended to its dateline: " · Gold, Silver". From the post's
+  `markets:` front matter (a list, at most three, the names a trader would look for: "Yen",
+  "Crude oil", "Stock indices"). Since 2026-12-06: the headlines are oblique on purpose ("Lent,
+  Not Spent" is the oil reserve, "Wider Than July" the yen), so before this a reader looking for
+  the desk's read on one market had no way to find it from any list.
+
+  Renders nothing without the field. The Hedgers' Ledger carries none: the generator names its
+  markets in the headline, and a tag repeating the headline is the bug /resources/ warns about.
+  Pieces about no one market (a seasonality test across 35 of them, prop-firm contracts) carry
+  none either.
+
+  Where a list sets the dateline as a narrow column (/archive/, the hubs), blog.css drops the
+  separator and puts the markets on a line of their own under the date.
+
+  A name never breaks inside itself ("Stock / indices" in the archive's narrow column), only
+  between names: the spaces within one become no-break spaces.
+
+  Usage: inside a .post-dateline, after the <time>: {% include post-markets.html post=p %}
+{%- endcomment -%}
+{%- if include.post.markets and include.post.markets.size > 0 %} <span class="sep sep-markets" aria-hidden="true">&middot;</span> <span class="post-markets">{{ include.post.markets | join: "|" | replace: " ", "&nbsp;" | replace: "|", ", " }}</span>{% endif -%}

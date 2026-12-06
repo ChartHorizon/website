@@ -11,6 +11,7 @@ image: /assets/posts/2026-10-27-paid-in-growth/title.jpg
 image_alt: "Title card: the cracking towers of an oil refinery, with the December 2026 Brent crude contract's price action since June drawn across it"
 seo_title: "Brent at $116 While Long-Run Inflation Expectations Fall"
 description: "Brent rose to $116 and December 2027 WTI crossed $80, yet the 5y5y inflation rate fell to 2.21%. Oil, bonds and the hedgers, the day before the Fed decides."
+markets: ["Crude oil", "Treasuries"]
 ---
 
 Three weeks ago this desk's note [Lent, Not Spent](/2026/10/03/lent-not-spent/) set four tests

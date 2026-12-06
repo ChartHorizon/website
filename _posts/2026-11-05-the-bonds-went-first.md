@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-05-the-bonds-went-first/title.jpg
 image_alt: "Title card: exchange trading posts in 1922, with the December 2026 two-year Treasury note contract's price action since August drawn across them"
 seo_title: "Nasdaq Breaks Its July Low as the Two-Year Treasury Holds"
 description: "The Nasdaq broke its July low on AI build-out fears while the S&P 500 and Dow held. The two-year Treasury bottomed in September. A stop run, or a breakdown?"
+markets: ["Nasdaq 100", "Treasuries"]
 ---
 
 Shortly after 2 p.m. in New York on Thursday, December Nasdaq 100 futures stood at 26,890, 5.9

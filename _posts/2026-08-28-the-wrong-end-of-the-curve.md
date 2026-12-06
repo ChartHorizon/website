@@ -11,6 +11,7 @@ image: /assets/posts/2026-08-28-the-wrong-end-of-the-curve/title.jpg
 image_alt: "Title card: the New York Stock Exchange facade in 1928, with the 30-year Treasury bond's summer drawn across it"
 seo_title: "Why Jackson Hole Cannot Fix the Long End of the Curve"
 description: "Since 1 July the two-year future has lost 0.19 per cent and the thirty-year 2.88 — damage that scales with duration, not with the funds rate."
+markets: ["Treasuries"]
 ---
 
 Kevin Warsh speaks at Jackson Hole this morning, ten o'clock Mountain time, in his first keynote

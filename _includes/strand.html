@@ -22,6 +22,7 @@
         <li>
           <div class="post-dateline">
             <time class="post-date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %-d, %Y" }}</time>
+            {%- include post-markets.html post=p %}
           </div>
           <a class="post-link" href="{{ p.url | relative_url }}">{{ p.title }}</a>
         </li>

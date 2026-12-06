@@ -11,6 +11,7 @@ image: /assets/posts/2026-11-16-not-the-oil/title.jpg
 image_alt: "Title card: a rotary printing press, with the December 2026 two-year Treasury note contract's price action since September drawn across it"
 seo_title: "Hot CPI Gives the Two-Year Yield Its Biggest Week Since 2024"
 description: "October's CPI showed inflation spreading beyond oil. The two-year yield rose 37 basis points, the dollar hit a 19-month high and gold fell. What comes next."
+markets: ["Treasuries", "Dollar", "Gold"]
 ---
 
 On Tuesday morning the Bureau of Labor Statistics reported that consumer prices rose 0.4 per cent
