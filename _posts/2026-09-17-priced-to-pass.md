@@ -2,6 +2,8 @@
 layout: post
 title: "Priced to Pass"
 date: 2026-09-17
+edition: "The Wire"
+category: wire
 subtitle: "The Fed raised rates into $100 oil on Wednesday, while the futures market priced December 2027 crude almost thirty dollars below October's."
 sources: "Prices through 16 September 2026 · COT through the 8 September report · Data: ChartHorizon, CFTC, CME Group, U.S. Treasury, Federal Reserve, FRED & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-09-17-priced-to-pass/cards

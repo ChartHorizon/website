@@ -2,6 +2,8 @@
 layout: post
 title: "Fifty Funds"
 date: 2026-08-25 07:00:00 +0200
+edition: "Explainer"
+category: explainer
 subtitle: "The yen is the funding leg, not the trigger. Hedge funds hold $4tn of gross Treasury exposure, ninety per cent of it in fifty funds, financed by $3tn of repo."
 sources: "Prices through 24 August 2026 · COT through the 18 August report · a structure note · Data: ChartHorizon, CFTC, Federal Reserve, OFR & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-08-25-fifty-funds/cards

@@ -2,6 +2,8 @@
 layout: post
 title: "The Cheaper Instrument"
 date: 2026-09-06
+edition: "The Wire"
+category: wire
 subtitle: "Tokyo spent ¥15.39 trillion in a month, the largest ever recorded. On 3 September the yen gained 2.18 per cent with no official money behind it."
 sources: "Prices through 4 September 2026 · COT through the 1 September report · a currency note · Data: ChartHorizon, CFTC & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-09-06-the-cheaper-instrument/cards

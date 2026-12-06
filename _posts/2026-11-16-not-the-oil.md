@@ -2,6 +2,8 @@
 layout: post
 title: "Not the Oil"
 date: 2026-11-16 06:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "Brent fell below $90 in the week October's consumer prices showed inflation spreading well beyond oil, and the two-year Treasury yield had its biggest weekly rise since 2024 as the market priced a Fed that may have to do more."
 sources: "Prices through 13 November 2026 · COT through the 3 November report · Data: ChartHorizon, CFTC, CME Group, ICE, U.S. Treasury, FRED, ICE BofA, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-16-not-the-oil/cards

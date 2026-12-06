@@ -2,6 +2,8 @@
 layout: post
 title: "Wider Than July"
 date: 2026-12-03 07:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "The yen is back above 160 per dollar, but the gap between US and Japanese two-year yields is wider than when Tokyo intervened in July, most of the move is the dollar's, and the speculative short that July squeezed has all but gone."
 sources: "Prices through the 2 December New York close · COT through the 24 November report · Data: ChartHorizon, CFTC, US Treasury, Japan Ministry of Finance, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-03-wider-than-july/cards

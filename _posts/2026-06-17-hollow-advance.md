@@ -2,6 +2,8 @@
 layout: post
 title: "The Tape Answers Back: A Hollow Advance"
 date: 2026-06-17
+edition: "The Wire"
+category: wire
 subtitle: "Last week the board leaned risk-on — on one condition the dollar never met. In the sessions since, the stock leaders have made new highs without it, and three divergences now argue the climb is unconfirmed: the leaders, the bond board, and the Dow's own term structure. Data: ChartHorizon."
 cards: /assets/posts/2026-06-17-hollow-advance/cards
 image: /assets/posts/2026-06-17-hollow-advance/title.jpg

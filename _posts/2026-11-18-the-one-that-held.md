@@ -2,6 +2,8 @@
 layout: post
 title: "The One That Held"
 date: 2026-11-18 08:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "The S&P 500, Dow and Russell 2000 contracts fell through their early-November lows as Fed officials talked of more rate rises, while the Nasdaq 100, which had led the fall, held above its own and gold went below $3,800."
 sources: "Prices through the 17 November settlement, overnight trade to 2 a.m. New York on 18 November · COT through the 10 November report · Data: ChartHorizon, CFTC, CME Group, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-18-the-one-that-held/cards

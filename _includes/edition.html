@@ -1,28 +1,35 @@
 {%- comment -%}
-  The masthead section a post ran under, for the index, the hubs and the archive datelines.
+  The section a post ran under, for the cover, the hubs, the archive and every dateline.
 
-  `edition:` front matter wins; otherwise it is derived from the title, so the daily
-  Hedgers' Ledger bot needs no change to be labelled correctly. Everything that is not
-  a Ledger release is a Weekly Tape note — the two named editions in about.html.
+  Four sections since 2026-12-06 (operator call: the Tape had become a catch-all):
+    · Weekly Tape     key `tape`      the week in review and the week ahead, Friday or Saturday
+    · The Wire        key `wire`      a short report on one market that moved on news
+    · Explainer       key `explainer` how a piece of the market works; holds for months
+    · Hedgers' Ledger key `ledger`    the generated COT release
 
-  With `key=true` the SAME rule renders a machine key instead of the display name.
-  Callers that COMPARE editions must use the key: the display name carries an HTML
-  entity (&rsquo;), and no caller should have to spell that to match on it.
+  DISPLAY: `edition:` front matter wins; otherwise it is derived from the title, so the
+  Hedgers' Ledger bot needs no change to be labelled correctly, and a post without either is
+  a Weekly Tape note.
 
-  The key is total by construction — anything that is not a Ledger is `tape` — so the
-  two hubs always partition the run and no post can fall out of both.
+  KEY (with `key=true`): callers that COMPARE sections must use the key — the display name
+  carries an HTML entity (&rsquo;), and no caller should have to spell that to match on it.
+  The Wire and Explainer key off `category:` (`wire`, `explainer`), the one piece of front
+  matter that also reaches the Atom feed (feed.xslt.xml labels from it). The `edition:` name is
+  a fallback on purpose: a post that carries only one of the two fields must still land on the
+  hub its dateline names, or the page and the hub disagree.
 
-  A Full Hand report (`edition: "Full Hand"`, since 2026-11-20: one market that has turned
-  3/3) displays its own name but keys as `tape` on purpose. It is a written note like the
-  Tape, so it may lead the cover, sits in the Tape strand and on /tape/, and needs no third
-  hub until there is a run of them to fill one.
+  Two named formats display their own name but key into a section:
+    · Full Hand (`category: full-hand`, since 2026-11-20: one market that has turned 3/3) keys
+      as `wire` — one market, its dashboard read and the news behind it, at length.
+    · Small Print (`category: small-print`, since 2026-11-22: a report that starts from a
+      public statistic at a multi-year extreme) keys as `explainer` — it starts from a number,
+      not a headline, and ages slowly.
 
-  A Small Print report (`edition: "Small Print"`, since 2026-11-22: a report that starts from a
-  public statistic at a multi-year extreme rather than from the desk's own signals) keys as
-  `tape` for the same reasons and needs no logic here either: it is not a Ledger.
+  The key is total by construction — anything that matches nothing is `tape` — so the four
+  hubs always partition the run and no post can fall out of all of them.
 
-  Usage: {% include edition.html post=post %}           -> "Hedgers&rsquo; Ledger" | "Weekly Tape"
-         {% include edition.html post=post key=true %}  -> "ledger" | "tape"
+  Usage: {% include edition.html post=post %}           -> "The Wire" | "Hedgers&rsquo; Ledger" | "Weekly Tape" | …
+         {% include edition.html post=post key=true %}  -> "tape" | "wire" | "explainer" | "ledger"
 {%- endcomment -%}
 {%- assign is_ledger = false -%}
 {%- if include.post.edition -%}
@@ -31,7 +38,12 @@
   {%- assign is_ledger = true -%}
 {%- endif -%}
 {%- if include.key -%}
-{%- if is_ledger -%}ledger{%- else -%}tape{%- endif -%}
+{%- assign cats = include.post.categories -%}
+{%- if is_ledger -%}ledger
+{%- elsif cats contains "wire" or cats contains "full-hand" or include.post.edition == "The Wire" -%}wire
+{%- elsif cats contains "explainer" or cats contains "small-print" or include.post.edition == "Explainer" -%}explainer
+{%- else -%}tape
+{%- endif -%}
 {%- elsif include.post.edition -%}
 {{- include.post.edition -}}
 {%- elsif is_ledger -%}
