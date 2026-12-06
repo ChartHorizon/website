@@ -3,7 +3,7 @@ layout: post
 title: "Good for Half"
 date: 2026-12-05 14:30:00 +0100
 subtitle: "Bitcoin already secures loans at exchanges, lenders and, since last December, US futures brokers; measured the way banks measure stocks and gold, it would count for about half its price."
-sources: "Prices through the 3 December close (bitcoin) and 4 December (others) · Data: ChartHorizon, CME Group, Basel Committee, CFTC & press reports"
+sources: "Futures through 3 December (bitcoin) and 4 December (others); bitcoin spot through 15:00 CET on 5 December · Data: ChartHorizon, CME Group, Bitstamp, Basel Committee, CFTC, SEC filings & press reports"
 cards: /assets/posts/2026-12-05-good-for-half/cards
 seo_title: "Can Bitcoin Be Collateral? Volatility and Haircuts"
 description: "Collateral explained, and what bitcoin's volatility means for it: a 30% two-week cushion since 2018, three times the S&P 500's, and no Basel recognition."
@@ -11,12 +11,16 @@ image: /assets/posts/2026-12-05-good-for-half/title.jpg
 image_alt: "Title card: an assay balance and bars of metal, with bitcoin's price since 2018 drawn across it"
 ---
 
-Bitcoin lost 23 per cent in two days this week, from $58,858 on Wednesday to $45,199 on Friday.
+Bitcoin lost 23 per cent in two days this week, from $58,858 on Wednesday to $45,199 on Friday,
+and on Saturday it kept falling. At $40,782 on Bitstamp it touched its lowest price since January
+2024, 31 per cent below Wednesday's close and two-thirds below its record of October 2025.
+
 It fell just as more of the regulated financial system had begun to take it as security for
 loans. A year ago the staff of the Commodity Futures Trading Commission let US futures brokers
 accept it as customer margin. On 23 November they told exchanges and clearing houses that it may
-count toward their financial reserves. And JPMorgan, Bloomberg reported in October 2025, plans to
-lend against it.
+count toward their financial reserves. JPMorgan, Bloomberg reported in October 2025, plans to lend
+against it. And on Friday, Reuters reported, Trump Media paid $25 million to meet a margin call on
+a loan it had taken against its bitcoin four days earlier.
 
 So the question is a fair one for a week like this. What is collateral, how does a lender decide
 what it is worth, and what does bitcoin's own record say about the cushion it needs?
@@ -162,6 +166,12 @@ left for two weeks without a margin call. How often would the cushion have faile
 | 60% | 40% | 0.1% (3 of 2,226) |
 | 50% | 50% | none |
 
+This fortnight now belongs in that table. From the close of 21 November to Saturday's low, bitcoin
+fell 32 per cent, through the cushion of the second row, before it recovered a little. Only 16 of
+the 2,226 windows since 2018 fell further, all in four earlier episodes: November 2018, the
+pandemic crash of 2020, May 2021 and June 2022. Over four weeks, from 7 November, the fall reached
+46 per cent; only eight windows went deeper, all in 2018 and early 2020.
+
 <figure class="board">
   <img src="{{ page.cards }}/volatility_by_year.webp" width="1200" height="760" loading="lazy"
        alt="Lines of annualised weekly volatility by calendar year from 2018 to 2026. Bitcoin runs from 74.3 per cent in 2018 to a peak of 79.1 in 2020, falls to 38.8 in 2025 and ends at 47.7 in 2026. The S&P 500 moves between 10.7 and 29.1 and ends at 16.0. Gold runs from 9.5 in 2018 to 27.6 in 2026, its highest in the period.">
@@ -175,9 +185,11 @@ as the S&P 500.
 
 *The figures come from the desk's archive of daily closes on the continuous front-month futures of
 CME Group (bitcoin, the E-mini S&P 500 and Nasdaq 100, gold, euro FX and the ten-year Treasury
-note) from 2 January 2018 to 4 December 2026. Bitcoin's run ends on 3 December, so Friday's fall
-is not in it. Contract rolls shift single readings by a few percentage points and leave the
-picture unchanged.*
+note) from 2 January 2018 to 4 December 2026. Bitcoin's run ends on 3 December, so the falls of
+Friday and Saturday are not in it. The paragraph on this fortnight measures them on Bitstamp's
+spot price and to Saturday's intraday low, where the archive uses closing prices; at 15:00 CET the
+fall from 21 November stood at 28 per cent, and from 7 November at 43. Contract rolls shift single
+readings by a few percentage points and leave the picture unchanged.*
 
 ## Where bitcoin already serves
 
@@ -189,6 +201,15 @@ inverse contracts it is the currency of settlement too: margin, profit and loss 
 the coin. A trader who posts bitcoin to buy bitcoin doubles the risk, because position and
 collateral fall together.
 
+- **4 December 2026.** Trump Media
+  [sent $25 million](https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761)
+  to Blockchain.com to meet a margin call, Reuters reported, citing a person familiar with the
+  matter. On 30 November the company had
+  [borrowed](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+  $200 million there at 74 per cent of the value of bitcoin it handed over by outright transfer of
+  title, and $250 million from Coinbase at 70 per cent, with an options collar built in. Bitcoin
+  stood near $60,000 then, so on paper the Blockchain.com loan's cushion of 26 per cent ran out at
+  about $44,400, a price bitcoin crossed on Friday evening.
 - **23 November 2026.** CFTC staff
   [advised](https://www.cftc.gov/PressRoom/PressReleases/9331-26) that US exchanges and clearing
   houses may count bitcoin, ether and payment stablecoins toward the financial resources they must
@@ -245,8 +266,8 @@ have to sell at once.
   line as ordinary creditors. Segregated custody and a ban on reuse belong in any such contract.
 - **Technology.** A government bond does not depend on cryptography; bitcoin does. This week a
   joint statement on post-quantum cryptography from the NSA, CISA and the White House's cyber
-  office was enough to
-  [take bitcoin down 23 per cent in two days](/2026/12/05/the-lock-nobody-picked/), though it said
+  office was enough to set off
+  [a fall of nearly a third in three days](/2026/12/05/the-lock-nobody-picked/), though it said
   in terms that it saw no immediate threat. No haircut table carries a risk of that kind.
 
 ## What it would take
@@ -270,8 +291,9 @@ Five conditions make it work:
 
 For the borrower the arithmetic runs the other way. A loan at 50 per cent of value would have
 survived every two-week window since 2018 without a margin call, but not every four-week one:
-between 8 January and 5 February 2018 bitcoin fell 51 per cent. Borrowing against bitcoin is, in
-effect, a promise to find cash quickly after a fall of 30 per cent.
+between 8 January and 5 February 2018 bitcoin fell 51 per cent, and in the four weeks to
+Saturday's low it fell 46. Borrowing against bitcoin is, in effect, a promise to find cash quickly
+after a fall of 30 per cent. This week such a fall took three days.
 
 Bitcoin, then, is not collateral like a Treasury bond. It is closer to a very volatile stock:
 saleable, liquid, priced around the clock, and usable only with a deep haircut and a lender ready
