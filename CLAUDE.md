@@ -72,7 +72,9 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    **Four sections since 2026-12-06** (operator call: the Tape had become a catch-all of 9 week
    reviews, 17 event pieces and 6 explainers). Each has a key, a hub and a cover strand:
    - **Weekly Tape** (`tape`, `/tape/`) — **every Friday or Saturday**, the week in review across
-     the desk's markets **and the week ahead** (data, central-bank meetings, the COT date). No
+     the desk's markets **and the week ahead** (data, central-bank meetings, the COT date, and
+     since 2026-12-06 the **seasonal windows that open or close that week**: `seasonal_event` per
+     market in the dashboard's `ff_data/screener.json`, `onset`/`offset` with a date). No
      front matter needed: a post without a section label is a Tape note. A week review written
      mid-week is a sign it is really a Wire piece.
    - **The Wire** (`wire`, `/wire/`) — `edition: "The Wire"` + `category: wire`. **Short, one
