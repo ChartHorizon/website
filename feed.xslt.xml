@@ -178,6 +178,10 @@
             <xsl:when test="atom:category/@term = 'full-hand'">Full Hand</xsl:when>
             <!-- Small Print (since 2026-11-22) rides on `category: small-print` the same way. -->
             <xsl:when test="atom:category/@term = 'small-print'">Small Print</xsl:when>
+            <!-- The Wire and Explainer (since 2026-12-06) ride on `category: wire` /
+                 `category: explainer` the same way; edition.html keys the hubs off it too. -->
+            <xsl:when test="atom:category/@term = 'wire'">The Wire</xsl:when>
+            <xsl:when test="atom:category/@term = 'explainer'">Explainer</xsl:when>
             <xsl:otherwise>Weekly Tape</xsl:otherwise>
           </xsl:choose>
         </span>

@@ -2,6 +2,8 @@
 layout: post
 title: "The Wrong End of the Curve"
 date: 2026-08-28 09:00:00 +0200
+edition: "The Wire"
+category: wire
 subtitle: "Since 1 July the two-year future has lost 0.19 per cent and the thirty-year 2.88 — damage that scales with duration, not with the funds rate."
 sources: "Prices through 27 August 2026 · COT through the 18 August report · a rates note · Data: ChartHorizon, CFTC, U.S. Treasury & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-08-28-the-wrong-end-of-the-curve/cards

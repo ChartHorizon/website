@@ -1,0 +1,45 @@
+---
+layout: default
+permalink: /wire/
+title: The Wire
+seo_title: "The Wire: Futures News Read Against Positioning"
+description: "Short reports on a futures market that moved: the news behind it, read against COT positioning, the season and the term structure."
+---
+{%- comment -%}
+  The Wire (since 2026-12-06): short single-market news reports. Full Hand keys here too.
+  Same structure as /tape/ and /ledger/; the run filters on edition.html's key, so a post lands
+  here by front matter alone (`category: wire`). No last_modified_at: the page redraws from
+  the posts, and a hand-typed date would be wrong by the next build.
+{%- endcomment -%}
+<h1>The Wire</h1>
+<p class="dek">Short reports on a market that moved: one market, its chart from the desk's
+   dashboard, and the news behind the move. The week as a whole is read in the
+   <a href="{{ '/tape/' | relative_url }}">Weekly Tape</a>.</p>
+<p class="hub-intro">A Wire report is written when a market moves for a reason worth knowing: a
+   central-bank decision, a data release, a supply shock. It reads that one market against the
+   desk's three signals, which is how it can say whether the news met a market that was already
+   positioned for it. The longer single-market reports written when all three lights come into
+   line run here too, under their own name, Full Hand.
+   <a href="{{ '/about/' | relative_url }}">The three-signal read</a> sets out the method.</p>
+
+{%- assign run = "" | split: "" -%}
+{%- for post in site.posts -%}
+  {%- capture k %}{% include edition.html post=post key=true %}{% endcapture -%}
+  {%- if k == "wire" -%}{%- assign run = run | push: post -%}{%- endif -%}
+{%- endfor -%}
+{%- assign by_year = run | group_by_exp: "post", "post.date | date: '%Y'" -%}
+{% for year in by_year %}
+<h2 class="section-rule archive-year"><span>{{ year.name }}</span></h2>
+<ul class="archive-list hub-list">
+  {% for post in year.items %}
+  <li>
+    <div class="post-dateline">
+      <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time>
+    </div>
+    <a class="archive-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+<p class="more-issues"><a href="{{ '/archive/' | relative_url }}">All back issues &rarr;</a></p>

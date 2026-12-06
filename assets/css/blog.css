@@ -734,11 +734,29 @@ body.wide-page main.wide{max-width:1080px; margin-inline:auto}
 .lead-second{border-bottom:2px solid var(--rule-strong); padding-bottom:22px; margin-bottom:26px}
 .lead-second .lead-head .post-link{font-size:clamp(21px,1.9vw,25px); line-height:1.24; letter-spacing:-.2px}
 .lead-second .lead-dek{font-size:16px}
+/* The second lead is The Wire's newest report (index.html, since 2026-12-06) and carries its
+   picture — usually a dashboard chart card, rendered whole — set small BESIDE the text so it
+   reads as the second story and never as a rival to the Tape's full-width card above it.
+   Under 600px a column split would leave the headline a few words wide, and stacking made the
+   picture exactly as large as the Tape's (measured: 346px both, on a 390px phone), so there
+   it floats right at 40% and the headline and dek wrap round it, the newspaper thumbnail. */
+.lead-second.has-figure{display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:0 22px; align-items:start}
+.lead-second.has-figure .lead-figure{margin:0}
+.lead-second.has-figure .lead-figure img{border-radius:8px}
+@media (max-width:600px){
+  .lead-second.has-figure{display:flow-root}
+  .lead-second.has-figure .lead-figure{float:right; width:40%; margin:4px 0 10px 14px}
+  /* inline, or the headline (an inline-block everywhere else) drops below the float whole */
+  .lead-second.has-figure .lead-head{line-height:1.24}
+  .lead-second.has-figure .lead-head .post-link{display:inline}
+}
 
-/* the two strands */
-.strands{display:grid; grid-template-columns:1fr 1fr; gap:34px}
-/* Empty-Ledger cover: one strand, full width, rather than a headed empty column. */
-.strands-single{grid-template-columns:1fr}
+/* the strands: one per section (The Wire | Ledger, then Explainers | Tape), two to a row.
+   A section with no posts renders no strand at all (_includes/strand.html), and an odd last
+   strand takes the whole row rather than leaving a headed hole beside it. This replaced the
+   `strands-single` class, which only knew how to handle an empty Ledger. */
+.strands{display:grid; grid-template-columns:1fr 1fr; gap:30px 34px}
+.strand:last-child:nth-child(odd){grid-column:1/-1}
 .strand{min-width:0; display:flex; flex-direction:column}
 .strand-list{list-style:none; padding:0; margin:4px 0 0}
 .strand-list li{padding:13px 0; border-top:1px solid var(--rule)}

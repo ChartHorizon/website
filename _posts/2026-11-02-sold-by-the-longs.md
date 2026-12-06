@@ -2,6 +2,8 @@
 layout: post
 title: "Sold by the Longs"
 date: 2026-11-02 12:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "Gold is 30 per cent below its January record, and since August it has been sold by longs leaving while the producers bought back their hedges. The spread has not turned with them, and in silver the funds are selling short."
 sources: "Prices through 30 October 2026 · COT through the 27 October report · Data: ChartHorizon, CFTC, CME Group, Federal Reserve, BEA & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-02-sold-by-the-longs/cards

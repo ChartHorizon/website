@@ -2,6 +2,8 @@
 layout: post
 title: "Paid in Growth"
 date: 2026-10-27 10:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "Since 2 October Brent has gained $13.56 and 2027 crude has crossed $80, yet the bond market's long-run inflation rate has fallen to 2.21 per cent. It expects this oil bill to be paid in growth."
 sources: "Prices through 26 October 2026 · COT through the 20 October report · Data: ChartHorizon, CFTC, CME Group, U.S. Treasury, FRED, Federal Reserve, U.S. Department of Energy, EIA & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-10-27-paid-in-growth/cards

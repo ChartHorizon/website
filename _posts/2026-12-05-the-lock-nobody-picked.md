@@ -2,6 +2,8 @@
 layout: post
 title: "The Lock Nobody Picked"
 date: 2026-12-05 05:30:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "Bitcoin had its worst week since June 2022 on a cryptography warning that, in its own words, saw no immediate threat, and it fell into a futures market the ETF buyers and the carry trade had spent two months leaving."
 sources: "Prices through the 4 December UTC close · COT through the 1 December report · Data: ChartHorizon, CFTC, CME Group, Yahoo Finance, SoSoValue & press reports · Charts: TradingView (Bitstamp), ChartHorizon"
 cards: /assets/posts/2026-12-05-the-lock-nobody-picked/cards

@@ -2,6 +2,8 @@
 layout: post
 title: "Good for Half"
 date: 2026-12-05 14:30:00 +0100
+edition: "Explainer"
+category: explainer
 subtitle: "Bitcoin already secures loans at exchanges, lenders and, since last December, US futures brokers; measured the way banks measure stocks and gold, it would count for about half its price."
 sources: "Futures through 3 December (bitcoin) and 4 December (others); bitcoin spot through 15:00 CET on 5 December · Data: ChartHorizon, CME Group, Bitstamp, Basel Committee, CFTC, SEC filings & press reports"
 cards: /assets/posts/2026-12-05-good-for-half/cards

@@ -116,6 +116,10 @@ layout: default
   <p class="more-issues">
     {%- if this_key == "ledger" -%}
     <a href="{{ '/ledger/' | relative_url }}">All Ledger releases &rarr;</a>
+    {%- elsif this_key == "wire" -%}
+    <a href="{{ '/wire/' | relative_url }}">All Wire reports &rarr;</a>
+    {%- elsif this_key == "explainer" -%}
+    <a href="{{ '/explainers/' | relative_url }}">All explainers &rarr;</a>
     {%- else -%}
     <a href="{{ '/tape/' | relative_url }}">All Tape notes &rarr;</a>
     {%- endif -%}

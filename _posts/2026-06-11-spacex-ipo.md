@@ -2,6 +2,8 @@
 layout: post
 title: "No Tape to Read: A Note on the SpaceX Listing"
 date: 2026-06-11
+edition: "The Wire"
+category: wire
 subtitle: "SPCX prices tonight at $135 and a $1.77 trillion mark — the loudest new issue on the board, and the one with no history behind it. A speculator reads the tape; here there is none yet."
 image: /assets/posts/2026-06-11-spacex-ipo/title.jpg
 image_alt: "Title card: cotton bales stacked in a dark warehouse"

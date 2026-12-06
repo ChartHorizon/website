@@ -2,6 +2,8 @@
 layout: post
 title: "Lent, Not Spent"
 date: 2026-10-03 08:00:00 +0200
+edition: "The Wire"
+category: wire
 subtitle: "Since the Fed's hike, November crude has lost $6.40 while December 2027 gained $3.01: the emergency barrels pulling this winter's price down are loans, repaid with interest from November into 2028."
 sources: "Prices through 2 October 2026 · COT through the 29 September report · Data: ChartHorizon, CFTC, CME Group, U.S. Department of Energy, EIA, U.S. Treasury, Federal Reserve, FRED & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-10-03-lent-not-spent/cards

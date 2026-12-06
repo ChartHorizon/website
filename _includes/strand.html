@@ -1,0 +1,40 @@
+{%- comment -%}
+  One strand on the cover: up to four headlines of one section, newest first, ending in that
+  section's hub link. Renders NOTHING when the section has no posts besides its lead — a headed
+  empty column reads as a broken page, not as "nothing here yet" (the Ledger had an empty run
+  from 2026-08-30 until the reworked edition's first issue). blog.css lets an odd last strand
+  take the full width, so a missing one never leaves a hole in the grid.
+
+  `skip` is the URL of the section's cover lead, if it has one, so a story is never on the
+  cover twice. Capped at four so a weekly or daily cadence cannot turn an uncapped site.posts
+  loop into a hundred-row ladder; everything older is on the hub and on /archive/.
+
+  Usage: {% include strand.html key="wire" title="The Wire" hub="/wire/"
+                    label="All Wire reports" skip=lead_wire.url %}
+{%- endcomment -%}
+{%- capture st_items -%}
+  {%- assign st_n = 0 -%}
+  {%- for p in site.posts -%}
+    {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
+    {%- if k != include.key or p.url == include.skip -%}{%- continue -%}{%- endif -%}
+    {%- assign st_n = st_n | plus: 1 -%}
+    {%- if st_n > 4 -%}{%- break -%}{%- endif %}
+        <li>
+          <div class="post-dateline">
+            <time class="post-date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %-d, %Y" }}</time>
+          </div>
+          <a class="post-link" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        </li>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- comment -%} st_n, not `st_items != blank`: in this toolchain's Liquid a string never equals
+  `blank`, so that test is always true and an empty section rendered a headed, empty strand.
+  st_n is assigned inside the capture, and assigns are global. {%- endcomment -%}
+{%- if st_n > 0 %}
+    <section class="strand">
+      <h2 class="section-rule"><span>{{ include.title }}</span></h2>
+      <ul class="strand-list">{{ st_items }}
+      </ul>
+      <p class="more-issues"><a href="{{ include.hub | relative_url }}">{{ include.label }} &rarr;</a></p>
+    </section>
+{%- endif -%}

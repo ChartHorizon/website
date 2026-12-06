@@ -2,6 +2,8 @@
 layout: post
 title: "The Bid of Last Resort"
 date: 2026-08-20 09:00:00 +0200
+edition: "The Wire"
+category: wire
 subtitle: "The 30-year yield touched 5.33 per cent, its highest since 2007, and the Treasury doubled its buybacks. The hedgers had been long since 11 August."
 sources: "Prices through 19 August 2026 · COT through the 11 August report · a rates note · Data: ChartHorizon, CFTC & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-08-20-bid-of-last-resort/cards

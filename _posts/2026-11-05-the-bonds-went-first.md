@@ -2,6 +2,8 @@
 layout: post
 title: "The Bonds Went First"
 date: 2026-11-05 20:00:00 +0100
+edition: "The Wire"
+category: wire
 subtitle: "The Nasdaq fell through its summer low on Thursday as the market sold the AI build-out; the S&P 500 and the Dow were still above theirs. The two-year Treasury made its low five weeks ago, held it on a hot inflation report, and has risen since."
 sources: "Prices through 5 November 2026, 2 p.m. New York · COT through the 27 October report · Data: ChartHorizon, CFTC, CME Group, U.S. Treasury, FRED, ICE BofA, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-05-the-bonds-went-first/cards
