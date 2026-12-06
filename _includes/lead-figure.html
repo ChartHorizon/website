@@ -1,0 +1,52 @@
+{%- comment -%}
+  The picture of a cover lead, for either lead (index.html). Renders nothing when the post has
+  no card of its own (no `image`, or the site default), so a lead without one is a headline only.
+
+  The picture is the post's own OG card as WebP — the format the page loads; the `image:` front
+  matter always points at the crawler twin (JPEG for a title card, PNG for a chart card) because
+  share-card crawlers are the one audience whose WebP support isn't worth betting on. Derived
+  from the filename rather than hardcoding either source extension: drop everything from the
+  first "." onward (post slugs and card filenames carry no dots of their own) and append ".webp".
+
+  A title card is built to be cropped to 16:9 — its headline sits in the lower half and the motif
+  carries the rest. A chart card is not: crop one and the cut lands somewhere arbitrary in the
+  data (on the COT card it severed the bar pane mid-annotation, leaving a leader line pointing at
+  nothing). So a chart-card lead keeps its own shape (`lead-figure-plate`). Derived from the
+  path, not from front matter, because the two kinds already live in two places: title cards at
+  <slug>/title.jpg, chart cards under <slug>/cards/. A Wire report leads with its dashboard chart
+  card, so on the cover the second lead is usually a plate.
+
+  width/height are the space the browser reserves before the picture arrives — this is the
+  first image on the site's busiest page, so getting them wrong is a visible jump. A title card
+  is always 1280x720 and needs no front matter. An uncropped chart card is whatever shape it is,
+  so it carries image_w/image_h in the post; without them the pair is simply omitted, which costs
+  the reservation but never states a wrong ratio.
+
+  The figure is a link because a cover picture that does not take you to its story is a dead
+  target — readers click the picture first. It wraps the <img> rather than sitting beside it so
+  the whole plate is the hit area; .lead-figure a in blog.css strips the gold underline an <a>
+  would otherwise draw under it. It is NOT aria-hidden/tabindex="-1", the usual trick for a link
+  that repeats the headline: image_alt describes a chart with real numbers in it, so hiding the
+  link would take that description away from screen readers to save one tab stop.
+
+  Usage: {% include lead-figure.html post=lead_tape %}
+{%- endcomment -%}
+{%- assign lf_post = include.post -%}
+{%- if lf_post.image and lf_post.image != site.og_image -%}
+  {%- assign lf_img = lf_post.image | split: "." | first | append: ".webp" -%}
+  {%- assign lf_class = "lead-figure" -%}
+  {%- assign lf_w = 1280 -%}
+  {%- assign lf_h = 720 -%}
+  {%- if lf_post.image contains "/cards/" -%}
+    {%- assign lf_class = "lead-figure lead-figure-plate" -%}
+    {%- assign lf_w = lf_post.image_w -%}
+    {%- assign lf_h = lf_post.image_h -%}
+  {%- endif %}
+    <figure class="{{ lf_class }}">
+      <a href="{{ lf_post.url | relative_url }}">
+        <img src="{{ lf_img | relative_url }}" decoding="async"
+             {% if lf_w and lf_h %}width="{{ lf_w }}" height="{{ lf_h }}" {% endif %}
+             alt="{{ lf_post.image_alt | default: lf_post.title }}">
+      </a>
+    </figure>
+{%- endif -%}

@@ -22,87 +22,31 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
    from the CFTC's Commitments of Traders report, and term structure line up.</p>
 
 {%- comment -%}
-  Selection, in one pass over site.posts (which is newest-first):
-    · lead_tape   — the newest Weekly Tape. It leads even when a Ledger is newer: the
-                    Ledger publishes automatically every week, and as a permanent lead it
-                    would bury the written notes under a generated one every week.
-    · lead_ledger — the newest Ledger, second lead, no picture.
-  A post has exactly one edition key, so nothing can appear in both strands, and the
-  strand loop below skips whichever two posts became leads.
+  Selection, in one pass over site.posts (which is newest-first), on edition.html's KEY:
+    · lead_tape — the newest Weekly Tape, first lead with its title card. It leads even when a
+                  Wire report or a Ledger is newer: the Tape is the paper's weekly fixture (Friday
+                  or Saturday, the week in review and the week ahead), and a cover whose top story
+                  changed with every news item would bury it by Tuesday — the same reason the
+                  generated Ledger lost the lead before (operator call, 2026-12-06, "option A").
+    · lead_wire — the newest Wire report, second lead, with its picture (usually a dashboard
+                  chart card, rendered whole). Full Hand keys as wire, so it can take this slot.
+  The Ledger has no lead since 2026-12-06; it is a strand like the others and starts with its
+  newest release. A post has exactly one key, so nothing appears in two strands, and each strand
+  skips its own lead. 2 leads + 4 strands x 4 = 18 post links.
 {%- endcomment -%}
 {%- for p in site.posts -%}
   {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
   {%- if k == "tape" and lead_tape == nil -%}{%- assign lead_tape = p -%}{%- endif -%}
-  {%- if k == "ledger" and lead_ledger == nil -%}{%- assign lead_ledger = p -%}{%- endif -%}
+  {%- if k == "wire" and lead_wire == nil -%}{%- assign lead_wire = p -%}{%- endif -%}
 {%- endfor -%}
-
-{%- comment -%}
-  The lead picture is the post's own OG card as WebP — the format the page loads; the
-  `image:` front matter always points at the crawler twin (JPEG for a Tape title card,
-  PNG for a Ledger chart card) because share-card crawlers are the one audience whose
-  WebP support isn't worth betting on. Derived from the filename rather than hardcoding
-  either source extension, so this keeps working whichever twin `image:` names: drop
-  everything from the first "." onward (post slugs and card filenames carry no dots of
-  their own) and append ".webp". A post whose `image` is the site default carries no
-  card of its own, so the lead renders without a figure rather than showing the logo.
-{%- endcomment -%}
-{%- assign lead_img = "" -%}
-{%- if lead_tape.image and lead_tape.image != site.og_image -%}
-  {%- assign lead_img = lead_tape.image | split: "." | first | append: ".webp" -%}
-{%- endif -%}
 
 <div class="front-grid">
 <div class="front-main">
 
   {%- if lead_tape %}
   <article class="lead">
-    {%- if lead_img != "" %}
-    {%- comment -%}
-      A title card is built to be cropped to 16:9 — its headline sits in the lower half and
-      the motif carries the rest. A chart card is not: crop one and the cut lands somewhere
-      arbitrary in the data (on the COT card it severs the bar pane mid-annotation, leaving a
-      leader line pointing at nothing). So a chart-card lead keeps its own shape. Derived from
-      the path, not from front matter, because the two kinds already live in two places:
-      title cards at <slug>/title.jpg, chart cards under <slug>/cards/.
-    {%- endcomment -%}
-    {%- assign lead_fig_class = "lead-figure" -%}
-    {%- assign lead_w = 1280 -%}
-    {%- assign lead_h = 720 -%}
-    {%- if lead_tape.image contains "/cards/" -%}
-      {%- assign lead_fig_class = "lead-figure lead-figure-plate" -%}
-      {%- assign lead_w = lead_tape.image_w -%}
-      {%- assign lead_h = lead_tape.image_h -%}
-    {%- endif -%}
-    <figure class="{{ lead_fig_class }}">
-      {%- comment -%}
-        lead_tape is always the newest WEEKLY TAPE post (edition.html's key=="tape" branch,
-        never "ledger"); a Ledger lead never reaches this figure at all (it renders
-        picture-less, see lead_ledger below).
-
-        width/height are the space the browser reserves before the picture arrives — this is
-        the first image on the site's busiest page, so getting them wrong is a visible jump.
-        A title card is always 1280x720 and needs no front matter. An uncropped chart card is
-        whatever shape it is, so it carries image_w/image_h in the post; without them the pair
-        is simply omitted, which costs the reservation but never states a wrong ratio.
-
-        The figure is a link because a cover picture that does not take you to its story is
-        a dead target — readers click the picture first. It wraps the <img> rather than
-        sitting beside it so the whole plate is the hit area; .lead-figure a in blog.css
-        strips the gold underline an <a> would otherwise draw under it.
-
-        It is NOT aria-hidden/tabindex="-1", the usual trick for a link that repeats the
-        headline below it: image_alt here describes a chart with real numbers in it, so
-        hiding the link would take that description away from screen readers to save one
-        tab stop. The .video-card pattern (one link over picture AND title) is not available
-        either — the dateline and dek sit between them.
-      {%- endcomment -%}
-      <a href="{{ lead_tape.url | relative_url }}">
-        <img src="{{ lead_img | relative_url }}" decoding="async"
-             {% if lead_w and lead_h %}width="{{ lead_w }}" height="{{ lead_h }}" {% endif %}
-             alt="{{ lead_tape.image_alt | default: lead_tape.title }}">
-      </a>
-    </figure>
-    {%- endif %}
+    {%- capture lead_fig %}{% include lead-figure.html post=lead_tape %}{% endcapture %}
+    {{- lead_fig }}
     {%- comment -%}
       A title card already prints the edition, the date and the headline into the picture, so
       under one the dateline is kept for screen readers only (the card's alt describes the
@@ -110,7 +54,7 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
       no date of its own and keeps the visible dateline.
     {%- endcomment -%}
     {%- assign lead_is_title_card = false -%}
-    {%- if lead_img != "" and lead_fig_class == "lead-figure" -%}{%- assign lead_is_title_card = true -%}{%- endif %}
+    {%- if lead_fig != blank and lead_fig contains 'class="lead-figure"' -%}{%- assign lead_is_title_card = true -%}{%- endif %}
     <div class="post-dateline{% if lead_is_title_card %} visually-hidden{% endif %}">
       <span class="post-edition">{% include edition.html post=lead_tape %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
@@ -121,67 +65,32 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
   </article>
   {%- endif %}
 
-  {%- if lead_ledger %}
-  <article class="lead lead-second">
+  {%- if lead_wire %}
+  {%- comment -%}
+    The second lead keeps its dateline visible even under a title card: the picture is set
+    small beside the text (blog.css, .lead-second.has-figure), too small for the edition and
+    date printed into it to be read, and this is the one place the cover names The Wire.
+  {%- endcomment -%}
+  {%- capture wire_fig %}{% include lead-figure.html post=lead_wire %}{% endcapture %}
+  <article class="lead lead-second{% if wire_fig != blank %} has-figure{% endif %}">
+    {{- wire_fig }}
+    <div class="lead-text">
     <div class="post-dateline">
-      <span class="post-edition">{% include edition.html post=lead_ledger %}</span>
+      <span class="post-edition">{% include edition.html post=lead_wire %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
-      <time class="post-date" datetime="{{ lead_ledger.date | date: '%Y-%m-%d' }}">{{ lead_ledger.date | date: "%B %-d, %Y" }}</time>
+      <time class="post-date" datetime="{{ lead_wire.date | date: '%Y-%m-%d' }}">{{ lead_wire.date | date: "%B %-d, %Y" }}</time>
     </div>
-    <h2 class="lead-head"><a class="post-link" href="{{ lead_ledger.url | relative_url }}">{{ lead_ledger.title }}</a></h2>
-    {%- if lead_ledger.subtitle %}<p class="lead-dek">{{ lead_ledger.subtitle }}</p>{% endif %}
+    <h2 class="lead-head"><a class="post-link" href="{{ lead_wire.url | relative_url }}">{{ lead_wire.title }}</a></h2>
+    {%- if lead_wire.subtitle %}<p class="lead-dek">{{ lead_wire.subtitle }}</p>{% endif %}
+    </div>
   </article>
   {%- endif %}
 
-{%- comment -%}
-  `strands-single` is the empty-Ledger state. The edition can legitimately have no run at all
-  — it did between 2026-08-30, when the old releases were removed, and the first issue of the
-  reworked edition — and a two-column grid with a headed but empty column reads as a broken
-  page, not as "nothing here yet". lead_ledger is nil in exactly that case (it is the newest
-  Ledger of the whole run), so it doubles as the has-any test.
-{%- endcomment -%}
-  <div class="strands{% unless lead_ledger %} strands-single{% endunless %}">
-    <section class="strand">
-      <h2 class="section-rule"><span>The Weekly Tape</span></h2>
-      <ul class="strand-list">
-        {%- assign n = 0 -%}
-        {%- for p in site.posts -%}
-          {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
-          {%- if k != "tape" or p.url == lead_tape.url -%}{%- continue -%}{%- endif -%}
-          {%- assign n = n | plus: 1 -%}
-          {%- if n > 4 -%}{%- break -%}{%- endif %}
-        <li>
-          <div class="post-dateline">
-            <time class="post-date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %-d, %Y" }}</time>
-          </div>
-          <a class="post-link" href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        </li>
-        {%- endfor %}
-      </ul>
-      <p class="more-issues"><a href="{{ '/tape/' | relative_url }}">All Tape notes &rarr;</a></p>
-    </section>
-
-    {%- if lead_ledger %}
-    <section class="strand">
-      <h2 class="section-rule"><span>Hedgers&rsquo; Ledger</span></h2>
-      <ul class="strand-list">
-        {%- assign n = 0 -%}
-        {%- for p in site.posts -%}
-          {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
-          {%- if k != "ledger" or p.url == lead_ledger.url -%}{%- continue -%}{%- endif -%}
-          {%- assign n = n | plus: 1 -%}
-          {%- if n > 4 -%}{%- break -%}{%- endif %}
-        <li>
-          <div class="post-dateline">
-            <time class="post-date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %-d, %Y" }}</time>
-          </div>
-          <a class="post-link" href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        </li>
-        {%- endfor %}
-      </ul>
-      <p class="more-issues"><a href="{{ '/ledger/' | relative_url }}">All Ledger releases &rarr;</a></p>
-    </section>
-    {%- endif %}
+  <div class="strands">
+    {%- include strand.html key="wire" title="The Wire" hub="/wire/" label="All Wire reports" skip=lead_wire.url %}
+    {%- include strand.html key="ledger" title="Hedgers&rsquo; Ledger" hub="/ledger/" label="All Ledger releases" %}
+    {%- include strand.html key="explainer" title="Explainers" hub="/explainers/" label="All explainers" %}
+    {%- include strand.html key="tape" title="The Weekly Tape" hub="/tape/" label="All Tape notes" skip=lead_tape.url %}
   </div>
 
 </div>
