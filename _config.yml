@@ -1,5 +1,9 @@
 title: ChartHorizon
-tagline: The Weekly Tape
+# The masthead sub-line, the feed's <link> title and the home <title> fallback. It read
+# "The Weekly Tape" until 2026-12-06, when the Tape became one of four sections (Tape, Wire,
+# Explainers, Ledger): a masthead naming one of them told every reader of the other three
+# that they were in the wrong paper.
+tagline: Futures Desk
 description: >-
   Weekly futures positioning notes from the CFTC Commitments of Traders report —
   where season, the hedging program and term structure line up.
@@ -39,7 +43,7 @@ markdown: kramdown
 # Stylesheet cache key, appended as ?v= in _layouts/default.html. BUMP THIS whenever
 # assets/css/blog.css changes — otherwise returning readers keep the cached copy.
 # (It used to be site.time, which made every daily FX push re-download the CSS.)
-css_version: 37
+css_version: 38
 
 # The desk's timezone. Without this, CI builds in UTC and Jekyll silently DROPS any post
 # whose date is still in the future there — a post dated today, built at 23:30 CEST

@@ -6,18 +6,34 @@
 # the monorepo) records no video ids anywhere, so there is nothing to read automatically.
 # Adding a video is this file plus one image.
 #
-# THE IMAGE: copy the YouTube thumbnail ONCE into assets/video/<id>.webp and commit it —
-# the template derives that path from the id, so nothing here points at it. Never link
-# i.ytimg.com instead. The cover makes zero third-party requests, privacy.html is written
-# on the assumption that holds, and a remote thumbnail would quietly break both.
+# THE IMAGE: assets/video/<id>.webp, 1280x720, committed — the template derives that path
+# from the id, so nothing here points at it. Never link i.ytimg.com instead. The cover makes
+# zero third-party requests, privacy.html is written on the assumption that holds, and a
+# remote thumbnail would quietly break both.
 #
-#   curl -sfL -o /tmp/yt.jpg "https://i.ytimg.com/vi/<id>/maxresdefault.jpg"
-#   python3 -c "from PIL import Image; Image.open('/tmp/yt.jpg').convert('RGB').save('assets/video/<id>.webp','WEBP',quality=82,method=6)"
+# Use the thumbnail's chart WITHOUT its lettering (since 2026-12-06). The YouTube cover sets a
+# neon headline over the chart ("FUTURES CURVE SECRETS"), and on this paper's cover that was
+# the loudest type on the page in a voice the paper never uses, the same reason the lead shows
+# title-bare.webp. The video pipeline keeps the bare chart as
+# content/video/public/runs/<run>/thumbchart.png in the monorepo (the run whose props.json
+# `thumbTitle` is the cover's headline). Crop it the way Thumbnail.tsx frames it, `cover` into
+# 16:9 with the focus 34% down, so the still and the YouTube cover show the same window:
+#
+#   python3 - thumbchart.png assets/video/<id>.webp <<'PY'
+#   import sys; from PIL import Image
+#   im = Image.open(sys.argv[1]).convert("RGB"); W, H = im.size
+#   h = W * 9 / 16; top = (H - h) * 0.34
+#   im.crop((0, round(top), W, round(top + h))).resize((1280, 720), Image.LANCZOS) \
+#     .save(sys.argv[2], "WEBP", quality=82, method=6)
+#   PY
+#
+# Only a video with no thumbchart (a plate-only cover) falls back to the YouTube thumbnail,
+# copied once: curl -sfL -o /tmp/yt.jpg "https://i.ytimg.com/vi/<id>/maxresdefault.jpg"
 
 - id: WOs5C-sl0_Y
   title: "Carrying Charges: Why the Curve Tells You More Than the Price"
   date: 2026-11-07
-  alt: "Video thumbnail — a dark candlestick chart sliding from 5.00 to 3.00 behind the words Futures Curve Secrets"
+  alt: "Chart from the video: natural gas futures, the December 2026 contract, sliding from about 5.00 to 3.00 over the year, with open interest and the producers' net below"
 
 - id: H2tFRSRPZE8
   title: "Hedgers vs Speculators: Why Rising Prices With Short Hedges Reveal the Truth"

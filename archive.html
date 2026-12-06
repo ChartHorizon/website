@@ -3,7 +3,7 @@ layout: default
 permalink: /archive/
 title: Back Issues
 seo_title: "COT Report Archive — Every Futures Positioning Note by Year"
-description: "The full run of ChartHorizon's futures positioning notes, grouped by year: CFTC Commitments of Traders readings, seasonality and term structure."
+description: "The full run of ChartHorizon's futures positioning notes, month by month: CFTC Commitments of Traders readings, seasonality and term structure."
 ---
 <h1>Back Issues</h1>
 <p class="dek">The full run, newest first: every issue in every section since the desk
@@ -13,11 +13,32 @@ description: "The full run of ChartHorizon's futures positioning notes, grouped 
    <a href="{{ '/explainers/' | relative_url }}">Explainers</a> &middot;
    <a href="{{ '/ledger/' | relative_url }}">Hedgers&rsquo; Ledger</a>.</p>
 
+{%- comment -%} Year, then month. It was one list per year until 2026-12-06, and with a
+  paper not yet a year old that meant a single unbroken column of fifty-odd rows: a reader
+  looking for "what did they write in October" had to read datelines down 4,000px of phone.
+  The month line under the dek jumps to each month; ids are "m-YYYY-MM" so they cannot collide
+  with a post heading's. site.posts is newest first and group_by_exp keeps first-seen order,
+  so both levels come out newest first without a sort. {%- endcomment -%}
 {%- assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+<nav class="archive-months" aria-label="Months">
+{%- for year in by_year %}
+  <p><span class="archive-months-year">{{ year.name }}</span>
+  {%- assign months = year.items | group_by_exp: "post", "post.date | date: '%m'" -%}
+  {%- for month in months %}
+    {%- assign m_first = month.items | first %}
+    {% unless forloop.first %}<span class="sep" aria-hidden="true">&middot;</span> {% endunless %}<a href="#m-{{ year.name }}-{{ month.name }}">{{ m_first.date | date: "%b" }}</a>
+  {%- endfor %}</p>
+{%- endfor %}
+</nav>
 {% for year in by_year %}
 <h2 class="section-rule archive-year"><span>{{ year.name }}</span></h2>
+{%- assign months = year.items | group_by_exp: "post", "post.date | date: '%m'" -%}
+{% for month in months %}
+{%- assign m_first = month.items | first %}
+<h3 class="archive-month" id="m-{{ year.name }}-{{ month.name }}">{{ m_first.date | date: "%B" }}
+  <span class="archive-count">{{ month.size }} {% if month.size == 1 %}issue{% else %}issues{% endif %}</span></h3>
 <ul class="archive-list">
-  {% for post in year.items %}
+  {% for post in month.items %}
   <li>
     <div class="post-dateline">
       <span class="post-edition">{% include edition.html post=post %}</span>
@@ -29,4 +50,5 @@ description: "The full run of ChartHorizon's futures positioning notes, grouped 
   </li>
   {% endfor %}
 </ul>
+{% endfor %}
 {% endfor %}

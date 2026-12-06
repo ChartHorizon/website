@@ -1,6 +1,7 @@
 # Chart-Horizon.com
 
-The **ChartHorizon blog** ("The Weekly Tape"), served at **chart-horizon.com** — a
+The **ChartHorizon blog**, a futures paper in four sections (Weekly Tape, The Wire,
+Explainers, Hedgers' Ledger), served at **chart-horizon.com** — a
 [Jekyll](https://jekyllrb.com/) site deployed to **Cloudflare Pages**.
 
 > **A `git push` to this repo publishes nothing.** It is a backup. The site is built from the

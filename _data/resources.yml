@@ -27,6 +27,11 @@
 # came for: an entry without one is a bare link with a price attached. It renders in full
 # ink while the borrowed material stays muted, which is the same distinction said visually.
 #
+# A TITLE IS A CITATION. Print it as published, even when it oversells ("… Secrets & Smart
+# Money Footprints", "How I Made $1,000,000 …"): a reworded title sends a reader looking for a
+# work that does not exist. Where the title says something the desk would not, the take says
+# so in its first clause (critique of 2026-12-06), which is the desk's voice doing its job.
+#
 # PAID LINKS. A section may carry `affiliate: true`, which marks EVERY item in it:
 # the template prints a visible "Affiliate link" chip on each entry and switches the
 # link to rel="sponsored nofollow noopener". Both halves are obligations, not styling —
@@ -106,8 +111,8 @@
       take: >-
         The 1973 original, and better read after the COT book than before it: the seasonal
         and positioning work here is the raw version of what the later one systematised.
-        Take the method and leave the numbers — every contract it names has rolled a few
-        thousand times since.
+        Take the method; leave the title and the numbers to 1973. Every contract it names
+        has rolled a few thousand times since.
       topics:
         - The seasonal and positioning work the later COT book grew out of
 
@@ -123,10 +128,10 @@
       source: "ICT Mentorship Core Content, Month 10"
       signal: Positioning
       take: >-
-        The clearest statement of why open interest earns its keep when price is doing
-        nothing at all. A range that narrows while open interest builds is not a quiet
-        market; it is a crowded one, and that distinction is what this desk's positioning
-        light is looking at.
+        Ignore the title: there are no secrets in it and no smart money, only the clearest
+        statement of why open interest earns its keep when price is doing nothing at all. A
+        range that narrows while open interest builds is not a quiet market; it is a crowded
+        one, and that distinction is what this desk's positioning light is looking at.
       topics:
         - Using open interest in consolidations
         - The open-interest seasonal average

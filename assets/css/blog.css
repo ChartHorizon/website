@@ -123,6 +123,11 @@ strong{color:var(--ink)}
 /* "Skip to the read" in the dateline: a 24px target on a 12.5px line, without moving the line. */
 .jump-read{padding:6px 2px; margin:-6px 0; border-bottom:none; white-space:nowrap}
 .jump-read:hover{color:var(--ink)}
+/* The article's section name links its hub. Underlined, because the same gold label is plain
+   text in every list dateline and colour alone would not say "link" here. */
+.post-meta a.post-edition{border-bottom:none; padding:6px 0; text-decoration:underline;
+  text-decoration-color:color-mix(in srgb,var(--gold) 45%,transparent); text-underline-offset:3px}
+.post-meta a.post-edition:hover{color:var(--ink); text-decoration-color:var(--gold)}
 /* Prose holds the measure; figures, boards and tables break out to the full sheet. */
 .post-body>:is(p,ul,ol,dl,blockquote){max-width:var(--measure)}
 /* A chart the generator writes as a bare markdown image arrives wrapped in a <p>, and the
@@ -144,6 +149,12 @@ th{background:var(--thead); font-weight:600}
 @media (max-width:420px){
   .post-body table{font-size:13px}
   .post-body :is(td,th){padding:7px 8px}
+}
+/* Since 2026-12-06 the fourth column is Net ("+388,686" where "New" was mostly empty), and
+   at 320px the table needed 301px of 276. Tighter cells below 360px buy it back. */
+@media (max-width:359px){
+  .post-body table{font-size:12.5px}
+  .post-body :is(td,th){padding:7px 5px}
 }
 /* The Ledger's hedging-program table: the markets that crossed the midpoint this
    report. Fixed layout so the market column does not size to whichever name happens
@@ -170,6 +181,18 @@ th{background:var(--thead); font-weight:600}
 /* one read mark, one line: on a phone the Side column wrapped "▼" and "LOW" apart and
    doubled the height of every row */
 .mark-bull,.mark-bear{white-space:nowrap}
+/* The Ledger's extremes table since 2026-12-06: a market new to the list carries this mark
+   behind its name (the fourth column was "New", empty in 11 of 12 rows, and is Net now). Muted
+   and outlined like a status, never gold, which is the desk's signal slot; the word, not the
+   outline, carries the meaning. No leading margin: the space before it in the markup is the gap,
+   and on a phone, where it wraps under the name, a margin would indent it off the column. */
+.row-new{display:inline-block; padding:0 5px; border:1px solid var(--rule-strong);
+  border-radius:3px; font:600 11px/1.45 var(--sans); color:var(--muted); white-space:nowrap; vertical-align:1px}
+/* "↑ Back to the table" under each Ledger section: the table is the issue's only contents
+   list, ~13,000px above the last section on a phone. Small furniture, a 24px target. */
+.post-body .to-table{margin:-.5em 0 0; font:500 13px/1.4 var(--sans)}
+.post-body .to-table a{border:none; display:inline-block; padding:5px 0}
+.post-body .to-table a:hover{color:var(--ink)}
 hr{border:none; border-top:1px solid var(--rule); margin:34px 0}
 /* broadsheet pull quote: tone fill inside a full hairline — no accent side-stripe */
 blockquote{border:1px solid var(--rule); background:var(--quote-bg); padding:12px 18px; margin:20px 0; border-radius:4px; color:var(--quote-ink)}
@@ -289,6 +312,18 @@ blockquote p{margin:.3em 0}
 .more-issues a{color:var(--gold-ink); border:none; padding:9px 2px; margin:-9px 0}
 .more-issues a:hover{color:var(--ink)}
 .archive-year{margin:34px 0 0}
+/* /archive/ by month (2026-12-06): a month line under the dek that jumps down the page, then a
+   serif month head over each list. The head is a sub-head in the paper's own voice, not a second
+   tracked-caps rule: the year keeps the rule, and two rules in a row read as one heading. */
+.archive-months{margin:0 0 6px; font:500 13.5px/1.5 var(--sans); font-variant-numeric:tabular-nums lining-nums}
+.archive-months p{margin:0 0 4px}
+.archive-months-year{color:var(--muted-2); font-weight:600; margin-right:10px}
+.archive-months a{border:none; padding:5px 2px; margin:-5px 0}
+.archive-months a:hover{color:var(--ink)}
+.archive-months .sep{color:var(--muted-2); margin:0 4px}
+.archive-month{margin:30px 0 0; font:italic 500 21px/1.3 var(--serif); color:var(--ink)}
+.archive-year+.archive-month{margin-top:18px}
+.archive-count{margin-left:8px; font:500 12.5px/1 var(--sans); color:var(--muted-2)}
 .archive-list{list-style:none; padding:0; margin:6px 0 0}
 .archive-list li{display:flex; align-items:baseline; gap:4px 16px; flex-wrap:wrap; padding:12px 0; border-top:1px solid var(--rule)}
 /* rem, not em: the dateline sets its own size, and the column has to clear the longest

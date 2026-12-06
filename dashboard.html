@@ -10,7 +10,7 @@ seo_title: "ChartHorizon — Free COT Dashboard & Futures Charting Software"
 # NOT on /, /archive/, /tape/, /ledger/ or /fx/: those redraw from posts or from the daily
 # _data/fx.json, so a hand-typed date there is wrong by the next build, and an inaccurate
 # lastmod is ignored outright rather than merely being old. Bump when you edit this page.
-last_modified_at: 2026-11-08
+last_modified_at: 2026-12-06
 # NOTE THE PLATFORM LIST. It said "macOS, Windows and Linux" while dl_linux was "soon",
 # which promised a download that does not exist on the one page whose job is the download.
 # Keep it in step with the dl_* switches below.
@@ -160,7 +160,7 @@ dl_sha256:
 {%- if url_macos != "" or url_windows != "" or url_linux != "" -%}{%- assign released = true -%}{%- endif -%}
 <div class="notice-head">
   <h1>The Dashboard</h1>
-  <p class="dek">The board the desk reads every evening — free and local-first, {% if released %}now open in your browser.{% else %}soon, open in your browser.{% endif %}</p>
+  <p class="dek">The board the desk reads every evening, free and local-first, {% if released %}now open in your browser.{% else %}soon, open in your browser.{% endif %}</p>
   <div class="notice-rule"></div>
   {%- comment -%}
     Release line. A shipped build has to be reachable on arrival — the full download block
@@ -191,16 +191,16 @@ dl_sha256:
 <div class="post-body">
 
 {% include board.html hero=true plate="board-futures" w=1800 h=1228
-   alt="The ChartHorizon dashboard reading WTI Crude Oil — a daily candlestick chart stacked over CFTC open interest and the commercials' net position, with the full market list down the left."
+   alt="The ChartHorizon dashboard reading WTI Crude Oil: a daily candlestick chart stacked over CFTC open interest and the commercials' net position, with the full market list down the left."
    caption="The board on one market: price, open interest and the commercials’ net, read together." %}
 
 <p>Every note on this paper is computed upstream, on ChartHorizon's own research
 dashboard: end-of-day futures and CFTC Commitments of Traders data, read against the three
-lights — season, the hedging program, term structure — with the interest-rate
-bias added across the FX majors. The Weekly Tape, the Hedgers' Ledger and the FX Map are
-what that board prints when the desk judges a market worth writing about.</p>
+lights (season, the hedging program, term structure), with the interest-rate
+bias added across the FX majors. The paper's four sections and the FX Map are what that
+board prints when the desk judges a market worth writing about.</p>
 
-<p>{% if released %}Now you run the board yourself{% else %}Soon you'll run the board yourself{% endif %} — a local-first install that lives on your machine
+<p>{% if released %}Now you run the board yourself{% else %}Soon you'll run the board yourself{% endif %}: a local-first install that lives on your machine
 and opens in your browser, the same positioning work set with the same care, only live:
 every market, every light, on demand.</p>
 
@@ -221,36 +221,36 @@ every market, every light, on demand.</p>
 </div>
 
 <h2>Every market, every light</h2>
-<p>Every futures market on the board scored on the three signals at once — season, the
-hedging program and term structure — filterable and ranked, the whole desk on a single
+<p>Every futures market on the board scored on the three signals at once (season, the
+hedging program and term structure), filterable and ranked: the whole desk on a single
 screen. It's the view that decides which market is worth a note.</p>
 {% include board.html plate="board-screener" w=1320 h=1012
    alt="The dashboard's Screener: a table of every market it covers, across indices, crypto, metals and energy, each scored on how many of the three signals agree, then read on seasonals, the hedging program and term structure."
-   caption="The Screener — every market, every signal, at a glance." %}
+   caption="The Screener: every market, every signal, at a glance." %}
 
 <h2>The season, isolated</h2>
 <p>Years of the same contract folded onto one calendar, so a market's seasonal tendency
-stands clear against where price actually sits this year — the first of the three lights,
+stands clear against where price actually sits this year: the first of the three lights,
 read on its own terms.</p>
 {% include board.html plate="board-seasonals" w=1320 h=745
    alt="The dashboard's Seasonals view for WTI Crude Oil: several years of average price path drawn over a single January-to-December calendar, with today's position marked."
-   caption="Seasonals — WTI’s path, year laid over year." %}
+   caption="Seasonals: WTI’s path, year laid over year." %}
 
 <h2>Cross-asset, side by side</h2>
-<p>Three markets on one timeline — the euro against sterling against the dollar; equities
-against bonds — so a divergence between things that usually move together shows up before
+<p>Three markets on one timeline (the euro against sterling against the dollar, equities
+against bonds), so a divergence between things that usually move together shows up before
 the turn does. Quarter boundaries marked, the lines yours to draw.</p>
 {% include board.html plate="board-macro" w=1320 h=1060
    alt="The dashboard's Macro Shift view: Euro FX, the British pound and the US Dollar Index stacked on one daily timeline so their paths can be read against each other for divergence."
-   caption="Macro Shift — markets read against each other." %}
+   caption="Macro Shift: markets read against each other." %}
 
 <h2>Down to the candle</h2>
-<p>Every contract as a full chart — price, open interest and the commercials' net on one
+<p>Every contract as a full chart: price, open interest and the commercials' net on one
 pane, years deep, with drawing tools to mark up what you see. The same data the notes are
 built on, open to your own read.</p>
 {% include board.html plate="board-charts" w=1320 h=825
    alt="The dashboard's full charting view of the E-mini S&P 500: a five-year daily candlestick chart over CFTC open interest and the commercials' net position, with a drawing toolbar."
-   caption="Charts — the E-mini S&P 500, positioning stacked under price." %}
+   caption="Charts: the E-mini S&P 500, positioning stacked under price." %}
 
 {% if released %}
 <p>The board is ready. Pick your platform below.</p>
@@ -294,9 +294,9 @@ readied now. Until then, the rest of this paper <em>is</em> the dashboard, set i
     <summary>Opening it the first time</summary>
     <p>One step on each system gets it running:</p>
     <ul>
-      <li><b>macOS</b> — drag <b>ChartHorizon</b> onto <b>Applications</b>, then right-click (or Control-click) the app and choose <b>Open</b> → <b>Open</b>. If macOS still calls it “damaged,” clear the quarantine once: <code>xattr -cr /Applications/ChartHorizon.app</code>.</li>
-      <li><b>Windows</b> — on the SmartScreen prompt, click <b>More info</b>, then <b>Run anyway</b>.</li>
-      <li><b>Linux</b> — make it executable: <code>chmod +x ChartHorizon-*-x86_64.AppImage</code>, then run it. If it reports “AppImages require FUSE,” install <code>libfuse2</code> or run it with <code>--appimage-extract-and-run</code>.</li>
+      <li><b>macOS</b>: drag <b>ChartHorizon</b> onto <b>Applications</b>, then right-click (or Control-click) the app and choose <b>Open</b> → <b>Open</b>. If macOS still calls it “damaged,” clear the quarantine once: <code>xattr -cr /Applications/ChartHorizon.app</code>.</li>
+      <li><b>Windows</b>: on the SmartScreen prompt, click <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li><b>Linux</b>: make it executable: <code>chmod +x ChartHorizon-*-x86_64.AppImage</code>, then run it. If it reports “AppImages require FUSE,” install <code>libfuse2</code> or run it with <code>--appimage-extract-and-run</code>.</li>
     </ul>
   </details>
   {%- assign sums = page.dl_sha256 -%}

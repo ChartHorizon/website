@@ -4,7 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-The **blog** for ChartHorizon — "The Weekly Tape" — served at **chart-horizon.com**.
+The **blog** for ChartHorizon, a futures paper in four sections (Weekly Tape, The Wire,
+Explainers, Hedgers' Ledger), served at **chart-horizon.com**.
 A **Jekyll** site (the GitHub Pages default SSG). The custom domain is pinned by `CNAME`
 (`chart-horizon.com`); DNS lives at Cloudflare.
 
@@ -203,7 +204,7 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    leads (the newest Weekly Tape, the newest Wire report) plus four of each section in the four
    strands below — capped so no section's cadence can turn an uncapped `site.posts` loop into a
    hundred-row ladder within a year. (Ten until 2026-12-06, with the Ledger as second lead.)
-   Everything older is on the archive page, grouped by year.
+   Everything older is on the archive page, grouped by year and month.
 
 > **Bump `css_version` in `_config.yml` whenever you touch `assets/css/blog.css`.** It is
 > the stylesheet's cache key. It used to be `site.time`, which made every daily FX push
@@ -214,7 +215,9 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
 - **`_layouts/default.html`** — the page shell for every page: `<head>` (self-hosted Newsreader
   `@font-face`/preload, favicon, cookieless Cloudflare Web Analytics beacon), the centred
   **broadsheet masthead** (inline horizon SVG mark + `CHARTHORIZON` wordmark + a
-  `The Weekly Tape · Futures Desk` sub-line, closed by a 3px double rule, then a dateline row —
+  `Futures Desk` sub-line from `site.tagline`, closed by a 3px double rule, then a dateline row —
+  the sub-line read "The Weekly Tape · Futures Desk" until 2026-12-06, which named one of the
+  four sections as the paper; `feed.xslt.xml` carries its own copy of it —
   nav **Front Page** (home; "The Tape" until 2026-09-13, a name that belongs to one of the two
   editions; active on the cover only) / **FX Map** (`/fx/`) / **Dashboard** (`/dashboard/`) /
   **Resources** (`/resources/`) / **About** (`/about/`) + edition date + Support pill; the date
@@ -229,6 +232,8 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   narrow paper while the cover steps out from under them.
 - **`_layouts/post.html`** — wraps `default`, renders a `.post-head` (the headline, the
   `subtitle` dek, a `.post-meta` dateline of edition · date, then the `sources` line), the
+  section name in that dateline **links its hub** since 2026-12-06 (underlined, because the same
+  gold label is plain text in every list dateline), the
   content and the per-post disclaimer. The dateline sits **under the dek, not over the
   headline**: until 2026-09-13 an article showed no date anywhere on the page, and a label
   above the heading is the eyebrow pattern the rest of the site moved away from the same day.
@@ -271,7 +276,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   The still is set in **grey** and takes its colour back on hover or focus (`.video-shot img` in
   `blog.css`, since 2026-09-14): a thumbnail made for a YouTube feed was the loudest thing on the
   cover, neon type on a paper whose one accent is gold. Grey rather than a gold duotone, because
-  gold is the slot the desk's own signal sits in. The rail's FX block prints the currency scale
+  gold is the slot the desk's own signal sits in. **Since 2026-12-06 the still is the cover's
+  chart without its lettering** (the video run's `thumbchart.png`, cropped the way
+  `Thumbnail.tsx` frames it; recipe in `videos.yml`): grey or not, "FUTURES CURVE SECRETS" in
+  neon caps was a voice the paper never uses. The rail's FX block prints the currency scale
   in its meta line ("Currency strength −5…+5"), because "AUD +3" means nothing without it.
   The standfirst under the masthead dropped its closing "Data: ChartHorizon." the same day and
   steps down to 16.5px on phones, where it ran four lines above the lead.
@@ -325,6 +333,17 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   before "midpoint" there: auto layout had squeezed `Turned` to one word per line (~196px rows).
   A week with **no** turn keeps the section and says so in a line — the whole-board counts are
   there anyway, and a half that vanishes without visible cause reads as a bug.
+  **The extremes table, since 2026-12-06** (generator `assemble._cot_overview`): Market · Side ·
+  Percentile · **Net** (contracts, U+2212 minus, right-aligned). The fourth column was "New" and
+  was empty in 11 of 12 rows; a market new to the list now carries a `.row-new` mark behind its
+  name, which `publish._extremes` strips before the title and dek read the names. The table
+  carries `{: #extremes}` and every market section ends in a "↑ Back to the table" line
+  (`.to-table`); the turns table is `#program-board`, with "↑ Back to the turns" under each turn.
+  Card alts lead with the reading (cohort, percentile, net, date, record) instead of twelve
+  copies of "<market>: commercials net positioning", and the first one is the post's
+  `image_alt`. Below 360px table cells tighten to 5px/12.5px: at 320px the Net column made the
+  table 301px wide in a 276px column. The 2026-12-05 issue was brought to this form by hand;
+  older issues keep the table they shipped with.
   The turn cards are **not** the extremes cards: they are shot at `range=6m` with the hedging
   overlay ON, because that overlay is range-relative and only at 6M is its midpoint the one the
   verdict comes from. Hence `prog_<key>.webp` alongside `<key>.webp` — a market can be an extreme
@@ -443,7 +462,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   **All content comes from `_data/resources.yml`** — sections in file order, items in file
   order — so adding a resource is a YAML entry and no template change; that file's header
   comment documents every field. Two are optional and the template is written for their
-  absence: `signal` (which of the desk's own lights the piece speaks to — Positioning,
+  absence (and a title is a **citation**, printed as published however much it oversells:
+  where it says something the desk would not, the `take` says so in its first clause, as on
+  the ICT "Secrets & Smart Money" video and Williams' "$1,000,000" book since 2026-12-06):
+  `signal` (which of the desk's own lights the piece speaks to — Positioning,
   Hedging program, Term structure, Rate bias — rendered in the gold slot of the same
   `.post-dateline` furniture the index and `/archive/` use, so an off-site link still reads
   as an entry in this paper) and `topics` (**omit it when the only topic would restate the
@@ -525,8 +547,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   as one long subtitle nobody finishes. It exists because both hubs were nearly contentless
   (the Ledger was 80 words, most of them post titles) and because it is the natural place for
   each hub's one prose link to `/about/`.
-- **`archive.html`** (`/archive/`) — every post grouped by year, with the same edition dateline as
-  the index. Indexed, in the sitemap. **`404.html`** — broadsheet not-found page (`noindex`,
+- **`archive.html`** (`/archive/`) — every post grouped by year and then by month (an italic
+  serif month head with its issue count; since 2026-12-06, when one year was a single column of
+  51 rows), with a month line under the dek that jumps to each (`#m-YYYY-MM`) and the same
+  edition dateline as the index. Indexed, in the sitemap. **`404.html`** — broadsheet not-found page (`noindex`,
   `sitemap: false`); without it GitHub Pages serves its own GitHub-branded 404, on a site whose
   standing constraint is that it never points at its own repository.
 - **`feed.xslt.xml`** — the human view of `/feed.xml`, added 2026-09-19. `jekyll-feed` looks for
