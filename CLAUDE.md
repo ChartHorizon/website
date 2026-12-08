@@ -290,6 +290,11 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   in its meta line ("Currency strength −5…+5"), because "AUD +3" means nothing without it.
   The standfirst under the masthead dropped its closing "Data: ChartHorizon." the same day and
   steps down to 16.5px on phones, where it ran four lines above the lead.
+  **The one exception is `cover_lead: true`** in a post's front matter (since 2026-12-08, first
+  used for the book review "Buying All the Way Down", operator: "ausnahmsweise … ganz oben"): that
+  post takes the first lead, picture and all, **only while it is newer than the newest Tape**. The
+  next Tape takes the lead back by itself, so the flag never needs removing and cannot pin a stale
+  story on top. The displaced Tape drops into the Tape strand, and the flagged post leaves its own.
   The lead is the newest *Tape*, not simply the newest
   post: the Tape is the paper's weekly fixture, and a cover whose top story changed with every
   Wire report would bury it by Tuesday — the same reason the generated Ledger lost the second

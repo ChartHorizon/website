@@ -12,6 +12,9 @@ description: "Larry Williams' COT book reviewed: why hedgers buy into falling pr
 image: /assets/posts/2026-12-08-buying-all-the-way-down/title.jpg
 image_alt: "Title card: a crowd of traders bidding in a pit, with the past year of gold's price drawn across it"
 markets: ["Gold", "Wheat"]
+# Cover lead by exception (operator, 2026-12-08), in place of "Hike Anyway". Holds only until
+# the next Weekly Tape is published; see the selection comment in index.html.
+cover_lead: true
 ---
 
 {% include affiliate-notice.html %}

@@ -33,19 +33,38 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
   The Ledger has no lead since 2026-12-06; it is a strand like the others and starts with its
   newest release. A post has exactly one key, so nothing appears in two strands, and each strand
   skips its own lead. 2 leads + 4 strands x 4 = 18 post links.
+
+  THE EXCEPTION, `cover_lead: true` (operator call, 2026-12-08, for the first book review): a
+  post carrying it takes the first lead instead of the Tape, but only while it is NEWER than the
+  newest Tape. The next Tape takes the lead back on its own, so an exception cannot outlive the
+  week it was made for, and nobody has to remember to remove the flag. The flagged post then
+  leaves its own strand (skip=lead.url), and the Tape it displaced moves into the Tape strand.
+  The second lead skips the first, so a flagged Wire report is not printed twice.
 {%- endcomment -%}
 {%- for p in site.posts -%}
   {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
   {%- if k == "tape" and lead_tape == nil -%}{%- assign lead_tape = p -%}{%- endif -%}
+  {%- if p.cover_lead and lead_pick == nil -%}{%- assign lead_pick = p -%}{%- endif -%}
+{%- endfor -%}
+{%- assign lead = lead_tape -%}
+{%- if lead_pick -%}
+  {%- assign pick_s = lead_pick.date | date: "%s" | plus: 0 -%}
+  {%- assign tape_s = 0 -%}
+  {%- if lead_tape -%}{%- assign tape_s = lead_tape.date | date: "%s" | plus: 0 -%}{%- endif -%}
+  {%- if pick_s > tape_s -%}{%- assign lead = lead_pick -%}{%- endif -%}
+{%- endif -%}
+{%- for p in site.posts -%}
+  {%- if lead and p.url == lead.url -%}{%- continue -%}{%- endif -%}
+  {%- capture k %}{% include edition.html post=p key=true %}{% endcapture -%}
   {%- if k == "wire" and lead_wire == nil -%}{%- assign lead_wire = p -%}{%- endif -%}
 {%- endfor -%}
 
 <div class="front-grid">
 <div class="front-main">
 
-  {%- if lead_tape %}
+  {%- if lead %}
   <article class="lead">
-    {%- capture lead_fig %}{% include lead-figure.html post=lead_tape %}{% endcapture %}
+    {%- capture lead_fig %}{% include lead-figure.html post=lead %}{% endcapture %}
     {{- lead_fig }}
     {%- comment -%}
       A LETTERED title card already prints the edition, the date and the headline into the
@@ -58,13 +77,13 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
     {%- assign lead_is_lettered = false -%}
     {%- if lead_fig contains "/title.webp" -%}{%- assign lead_is_lettered = true -%}{%- endif %}
     <div class="post-dateline{% if lead_is_lettered %} visually-hidden{% endif %}">
-      <span class="post-edition">{% include edition.html post=lead_tape %}</span>
+      <span class="post-edition">{% include edition.html post=lead %}</span>
       <span class="sep" aria-hidden="true">&middot;</span>
-      <time class="post-date" datetime="{{ lead_tape.date | date: '%Y-%m-%d' }}">{{ lead_tape.date | date: "%B %-d, %Y" }}</time>
-      {%- include post-markets.html post=lead_tape %}
+      <time class="post-date" datetime="{{ lead.date | date: '%Y-%m-%d' }}">{{ lead.date | date: "%B %-d, %Y" }}</time>
+      {%- include post-markets.html post=lead %}
     </div>
-    <h2 class="lead-head"><a class="post-link" href="{{ lead_tape.url | relative_url }}">{{ lead_tape.title }}</a></h2>
-    {%- if lead_tape.subtitle %}<p class="lead-dek">{{ lead_tape.subtitle }}</p>{% endif %}
+    <h2 class="lead-head"><a class="post-link" href="{{ lead.url | relative_url }}">{{ lead.title }}</a></h2>
+    {%- if lead.subtitle %}<p class="lead-dek">{{ lead.subtitle }}</p>{% endif %}
   </article>
   {%- endif %}
 
@@ -99,9 +118,9 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
 
   <div class="strands">
     {%- include strand.html key="wire" title="The Wire" hub="/wire/" label="All Wire reports" skip=lead_wire.url %}
-    {%- include strand.html key="ledger" title="Hedgers&rsquo; Ledger" hub="/ledger/" label="All Ledger releases" %}
-    {%- include strand.html key="explainer" title="Explainers" hub="/explainers/" label="All explainers" %}
-    {%- include strand.html key="tape" title="The Weekly Tape" hub="/tape/" label="All Tape notes" skip=lead_tape.url %}
+    {%- include strand.html key="ledger" title="Hedgers&rsquo; Ledger" hub="/ledger/" label="All Ledger releases" skip=lead.url %}
+    {%- include strand.html key="explainer" title="Explainers" hub="/explainers/" label="All explainers" skip=lead.url %}
+    {%- include strand.html key="tape" title="The Weekly Tape" hub="/tape/" label="All Tape notes" skip=lead.url %}
   </div>
 
 </div>
