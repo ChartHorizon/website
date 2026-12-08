@@ -530,6 +530,21 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   (`link.amazon` → `amzlinks.in` → the local store) with a browser user agent, then apply the
   same anchored grep to the last hop. From here that hop lands on amazon.de, which is the
   geo-redirect doing its job, not a hardcoded marketplace.
+  **Book reviews carry the shelf's paid link into an article** (since 2026-12-08, first:
+  "Buying All the Way Down", Williams' COT book, an Explainer). Operator's aim: promote the
+  shelf's affiliate links with something a reader would want anyway. Two includes do the legal
+  part and must both be used: `_includes/affiliate-notice.html` at the top of the body (the
+  article itself is written with a commission attached, so it says so before the first
+  paragraph; an `<aside>`, because the drop cap is `.post-body>p:first-of-type`), and
+  `_includes/book-plate.html book="<exact title>"` wherever the buy box goes. The plate pulls
+  title, URL, byline and source from the **affiliate section of `resources.yml`**, so a review
+  never holds its own copy of a link and a checked tag stays checked; a title it cannot match
+  renders nothing, so look at the page. The shelf entry links back with `review:` (a
+  permalink, printed as "Read the desk's review →"; a different destination from the headline,
+  so the one-link rule is not broken). A review must say what has aged and where the book is
+  weak: a puff piece around a paid link is the thin-affiliate pattern this page's `take`
+  exists to avoid. Copyright: describe ideas in the desk's own words, quote a few words at
+  most, never reproduce the book's figures or its cover; the pictures are the desk's own cards.
   The two standing paragraphs at the top are load-bearing and were rewritten twice the same
   day: the first says none of it is the desk's work; the second says which links are paid and
   states outright that **the shelf leads the page because it pays**. The original single

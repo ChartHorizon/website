@@ -12,7 +12,7 @@ description: "Where to learn the mechanics behind ChartHorizon's three-signal re
 # jekyll-sitemap emits <lastmod> from this. A post gets one from its own date; a standing
 # page gets one only from this field, and this page says in print that it grows. Bump it
 # whenever _data/resources.yml changes.
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 {%- comment -%}
   The reading room. Everything on this page comes from _data/resources.yml — sections in
@@ -90,6 +90,15 @@ the standing rule: take the mechanics and check them against your own screen.</p
         part a reader actually came for.
       {%- endcomment -%}
       <p class="res-take">{{ item.take }}</p>
+      {%- endif %}
+      {%- if item.review %}
+      {%- comment -%}
+        The desk's long review of this entry, on this site. Not a second link to the same
+        place (the rule above is one link per destination): it goes to an article, the
+        headline goes to the shop. Set as the same link foot the hubs use, so it reads as
+        "more from the desk", never as a second button.
+      {%- endcomment -%}
+      <p class="res-review"><a href="{{ item.review | relative_url }}">Read the desk's review →</a></p>
       {%- endif %}
       {%- if item.topics %}
       <ul class="res-topics">

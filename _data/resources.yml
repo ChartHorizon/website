@@ -15,6 +15,11 @@
 #   take    The desk's own sentence or two on the piece: what this paper takes from it,
 #           and which of its own signals that feeds. Write one for EVERY entry — see the
 #           note below on why it is the only field here that is not optional in practice.
+#   review  OPTIONAL. The permalink of the desk's own review of the piece, if it has one
+#           (e.g. /2026/12/08/buying-all-the-way-down/). Prints a "Read the desk's review"
+#           line under the take. A different destination from the headline, so it does not
+#           break the one-link-per-destination rule; check the URL in the build, which
+#           flags a broken internal ref.
 #   topics  OPTIONAL. What to take from it, as bullets. OMIT when the only topic would
 #           restate the title; a bullet that repeats the headline above it reads as a bug.
 #           `take` covers such an entry on its own (Multi-Asset Analysis is the live case).
@@ -87,6 +92,7 @@
         argument is that the level tells you almost nothing and the percentile tells you
         most of it — which is why the Ledger reports a midpoint crossing every week and
         never a headline figure.
+      review: /2026/12/08/buying-all-the-way-down/
       topics:
         - The COT report read as the commercials' book
         - Where the commercial net sits inside its own range

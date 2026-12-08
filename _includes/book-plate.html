@@ -1,0 +1,39 @@
+{%- comment -%}
+  The buy box for a book the desk reviews: {% include book-plate.html book="<exact title>" %}.
+
+  Everything on it comes from the paid section of _data/resources.yml, matched on the
+  title, so a review never carries its own copy of the link. A link that changes (a new
+  short link, a corrected Associates tag) changes on /resources/ and in every review at
+  once, and a tag that was checked there is the tag the review sends readers through.
+
+  The obligations are the same as on /resources/ and for the same reasons, so read the
+  PAID LINKS note at the top of resources.yml before touching this:
+    · the "Affiliate link" chip sits AT the link (§ 5a Abs. 4 UWG), not only in a note
+      at the top of the article;
+    · rel="sponsored nofollow" is Google's requirement for a paid link;
+    · the Amazon Associates sentence is quoted verbatim, never paraphrased.
+  A post that uses this include must ALSO say at its top that it carries affiliate links,
+  because the whole article, not just the link, is written with a commission attached.
+
+  Renders nothing for a title it cannot find in an affiliate section: a review must not
+  print a paid link that /resources/ does not vouch for, and a typo in the title fails
+  quietly here, so check the rendered page.
+{%- endcomment -%}
+{%- assign bp_item = nil -%}
+{%- for section in site.data.resources -%}
+  {%- if section.affiliate -%}
+    {%- for it in section.items -%}
+      {%- if it.title == include.book -%}{%- assign bp_item = it -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if bp_item -%}
+<aside class="book-plate" aria-label="The book">
+  <p class="post-dateline"><span class="post-date">{{ bp_item.source }}</span><span class="res-ad">Affiliate link</span></p>
+  <p class="book-plate-title"><a href="{{ bp_item.url }}" target="_blank" rel="sponsored nofollow noopener">{{ bp_item.title }}<span class="res-ext" aria-hidden="true">↗</span></a></p>
+  {%- if bp_item.byline %}
+  <p class="res-byline">{{ bp_item.byline }}</p>
+  {%- endif %}
+  <p class="book-plate-note">Opens on Amazon. Buy through this link and the desk earns a commission, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+</aside>
+{%- endif -%}

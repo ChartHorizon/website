@@ -408,6 +408,12 @@ blockquote p{margin:.3em 0}
    the one that should read as body text rather than as furniture. Sits above the topic
    bullets because it is the argument and they are the index to it. */
 .res-take{max-width:var(--measure); font:17px/1.62 var(--serif); color:var(--ink); margin:8px 0 0}
+/* The desk's own review of an entry: the link-foot voice of .more-issues ("All Tape notes →"),
+   because it is more from this paper, not a second way to the shop. Padding keeps the target
+   at 24px+ without moving the line. */
+.res-review{margin:8px 0 0; font:600 13.5px/1.2 var(--sans)}
+.res-review a{display:inline-block; color:var(--gold-ink); border:none; padding:6px 0}
+.res-review a:hover{color:var(--ink)}
 .res-topics{list-style:none; padding:0; margin:9px 0 0}
 /* Marker is the h2 opener's gold tick, shrunk — the page's one repeated ornament. */
 .res-topics li{position:relative; padding-left:19px; margin:4px 0; max-width:var(--measure);
@@ -416,6 +422,31 @@ blockquote p{margin:.3em 0}
 .res-close{margin:36px 0 0; padding-top:16px; border-top:2px solid var(--rule-strong)}
 .res-close p{max-width:var(--measure); margin:0; font-style:italic; color:var(--muted)}
 .res-close a{color:var(--gold-ink)}
+
+/* ---- The buy box under a book review (_includes/book-plate.html) ----
+   The /resources/ shelf entry, lifted into an article: same plate as the featured section,
+   same dateline furniture, same muted chip AT the link, same ↗. A review is the one place an
+   article carries a paid link, and it should read as the shelf it came from rather than as an
+   advert set into the copy. The note is sans and muted because it is a notice about the link,
+   not part of the review. */
+.post-body .book-plate{margin:1.6em 0; padding:16px 22px 18px; border:1px solid var(--rule);
+  border-radius:12px; background:var(--card)}
+.post-body .book-plate p{margin:0}
+.post-body .book-plate .post-date{margin-right:9px}
+.post-body .book-plate p.book-plate-title{font:600 21px/1.28 var(--serif); letter-spacing:-.15px;
+  margin:5px 0 0; text-wrap:balance}
+.post-body .book-plate-title a{color:var(--ink); border:none}
+.post-body .book-plate-title a:hover{color:var(--gold-ink)}
+.post-body .book-plate-title a:hover .res-ext{color:var(--gold-ink)}
+.post-body .book-plate p.res-byline{margin:3px 0 0}
+.post-body .book-plate p.book-plate-note{max-width:34em; font:14px/1.55 var(--sans); color:var(--muted);
+  margin:10px 0 0}
+@media (max-width:560px){ .post-body .book-plate{padding:14px 16px 16px} }
+/* The notice above a review (_includes/affiliate-notice.html): a notice about the article,
+   so it speaks in the shelf note's voice (sans, muted, small) and leaves the drop cap to the
+   first paragraph of the story. */
+.post-body .post-disclosure{margin:0 0 1.5em; padding:2px 0 2px 12px; border-left:2px solid var(--rule)}
+.post-body .post-disclosure p{max-width:34em; margin:0; font:14px/1.55 var(--sans); color:var(--muted)}
 
 /* ---- "Elsewhere in the paper": the links between editions, under every post ----
    Same dateline furniture as the index and /archive/ (see _includes/post-teaser.html),

@@ -1,0 +1,11 @@
+{%- comment -%}
+  The notice at the top of an article that carries a paid link (a book review with
+  book-plate.html). The chip at each link covers the link; this covers the article, which is
+  written with a commission attached, and says so before the first paragraph rather than after
+  the last (§ 5a Abs. 4 UWG: the commercial purpose has to be recognisable, not discoverable).
+
+  An <aside>, not a <p>, on purpose: the drop cap is `.post-body>p:first-of-type`, and a
+  notice in a <p> took the article's gold initial for itself. The Amazon sentence is quoted
+  verbatim, as the Operating Agreement prescribes; do not paraphrase it.
+{%- endcomment -%}
+<aside class="post-disclosure" aria-label="Affiliate notice"><p>This article contains affiliate links. Buy through one and the desk earns a commission, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p></aside>
