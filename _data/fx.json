@@ -1,6 +1,6 @@
 {
-  "as_of": "Dec 11, 2026",
-  "generated": "2026-12-12",
+  "as_of": "Dec 16, 2026",
+  "generated": "2026-12-17",
   "max_score": 5,
   "pair_max": 10,
   "pair_threshold": 6,
@@ -13,8 +13,8 @@
     },
     {
       "cur": "USD",
-      "score": 3.2,
-      "label": "+3.2"
+      "score": 3.4,
+      "label": "+3.4"
     },
     {
       "cur": "NZD",
@@ -63,13 +63,13 @@
     },
     {
       "pair": "USD/CHF",
-      "spread": 6.2,
-      "label": "Bull +6.2/10"
+      "spread": 6.4,
+      "label": "Bull +6.4/10"
     },
     {
       "pair": "USD/JPY",
-      "spread": 6.2,
-      "label": "Bull +6.2/10"
+      "spread": 6.4,
+      "label": "Bull +6.4/10"
     },
     {
       "pair": "AUD/CAD",
@@ -78,8 +78,8 @@
     },
     {
       "pair": "USD/CAD",
-      "spread": 5.1,
-      "label": "Bull +5.1/10"
+      "spread": 5.3,
+      "label": "Bull +5.3/10"
     }
   ],
   "bearish_pairs": [
@@ -90,8 +90,8 @@
     },
     {
       "pair": "GBP/USD",
-      "spread": 3.9,
-      "label": "Bear -3.9/10"
+      "spread": 4.1,
+      "label": "Bear -4.1/10"
     },
     {
       "pair": "EUR/AUD",
@@ -100,13 +100,13 @@
     },
     {
       "pair": "EUR/USD",
-      "spread": 3.1,
-      "label": "Bear -3.1/10"
+      "spread": 3.3,
+      "label": "Bear -3.3/10"
     },
     {
       "pair": "NZD/USD",
-      "spread": 2.9,
-      "label": "Bear -2.9/10"
+      "spread": 3.1,
+      "label": "Bear -3.1/10"
     },
     {
       "pair": "GBP/NZD",
@@ -126,6 +126,16 @@
       "as_of": "2026-11-04"
     },
     {
+      "cur": "USD",
+      "policy": "4.00-4.25%",
+      "bank": "Federal Reserve",
+      "instrument": "Fed Funds Target Midpoint",
+      "bias": 1.4,
+      "bias_label": "+1.4",
+      "tone": "bull",
+      "as_of": "2026-12-10"
+    },
+    {
       "cur": "GBP",
       "policy": "4.00%",
       "bank": "Bank of England",
@@ -134,16 +144,6 @@
       "bias_label": "+1.3",
       "tone": "bull",
       "as_of": "2026-11-05"
-    },
-    {
-      "cur": "USD",
-      "policy": "3.75-4.00%",
-      "bank": "Federal Reserve",
-      "instrument": "Fed Funds Target Midpoint",
-      "bias": 1.2,
-      "bias_label": "+1.2",
-      "tone": "bull",
-      "as_of": "2026-09-17"
     },
     {
       "cur": "NZD",
