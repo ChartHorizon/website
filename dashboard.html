@@ -10,11 +10,17 @@ seo_title: "ChartHorizon — Free COT Dashboard & Futures Charting Software"
 # NOT on /, /archive/, /tape/, /ledger/ or /fx/: those redraw from posts or from the daily
 # _data/fx.json, so a hand-typed date there is wrong by the next build, and an inaccurate
 # lastmod is ignored outright rather than merely being old. Bump when you edit this page.
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 # NOTE THE PLATFORM LIST. It said "macOS, Windows and Linux" while dl_linux was "soon",
 # which promised a download that does not exist on the one page whose job is the download.
 # Keep it in step with the dl_* switches below.
 description: "A free, local-first futures dashboard for macOS, Windows and Linux: candlestick charts with CFTC positioning, seasonality and term structure. No account."
+# Share card (og:image / twitter:image). Until 2026-12-19 a link to this page carried the
+# site-wide logo card, which made the one page whose job is the product share as a masthead.
+# A real screenshot of the app now: the Charts tab, dark, 1200x630. ops/website-plates.sh
+# shoots it with the plates, so never hand-replace it; re-shoot instead.
+image: /assets/dashboard/og-dashboard.png
+image_alt: "The ChartHorizon dashboard's Charts view of the E-mini S&P 500: five years of daily candles over CFTC open interest and the commercials' net position."
 # ─────────────────────────────────────────────────────────────────────────────
 #  TO GO LIVE: set dl_version to the release number (e.g. "1.0.0") and publish.
 #  That is the ONLY step here. The three platform download URLs are derived

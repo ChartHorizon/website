@@ -455,6 +455,12 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   shoots both editions from one session at one viewport and refuses to finish if the pair comes
   out at different pixel sizes, because the page swaps between them on a click and any drift in
   data or framing reads as a jump. Never hand-replace one edition on its own.
+  **The page's share card is a screenshot too** (since 2026-12-19): `image:` points at
+  `assets/dashboard/og-dashboard.png`, which the same script shoots: the Charts tab, dark
+  edition only, at 1440×756 CSS (exactly 1200×630's shape, so nothing is cropped), PNG for
+  the crawlers. Before it, a link to `/dashboard/` on X showed the site-wide logo card. The
+  Charts tab because it fills the window's height; the Futures tab's chart keeps its aspect,
+  and a 1.91:1 frame cut its COT pane off.
 - **`version.json`** (`/version.json`, since 2026-11-08) — what the dashboard app's update check
   reads (`dashboard/app/update_check.py`). **Never edit it**: it is rendered from the `dl_*`
   switches in `dashboard.html`, so it changes in the very publish that bumps `dl_version`, after
