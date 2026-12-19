@@ -88,7 +88,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
      promised "short reports" over that run was a label the paper's own archive contradicted.
    - **Explainer** (`explainer`, `/explainers/`) — `edition: "Explainer"` + `category: explainer`.
      How a piece of the market works (collateral, funding, FX turnover …); holds for months.
-   - **Hedgers' Ledger** (`ledger`, `/ledger/`) — the generator, unchanged.
+   - **Hedgers' Ledger** (`ledger`, `/ledger/`) — the generator, **one issue per CFTC release**:
+     twice a week since 2026-12-19 (operator call), because the CFTC went semiweekly on
+     2026-12-16 (Monday positions out Wednesday, Wednesday positions out Friday). Each issue's
+     changes are against the report before it; the 2026-12-19 issue, the last weekly one, says so.
    The key comes off `category:` with `edition:` as a fallback, so a post carrying only one of
    the two still lands on the hub its dateline names; set both anyway, because only `category:`
    reaches the feed. Nothing about the section is in the URL (permalink has no `:categories`),

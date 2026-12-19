@@ -2,23 +2,25 @@
 layout: default
 permalink: /ledger/
 title: The Hedgers' Ledger
-seo_title: "Hedgers' Ledger: Weekly COT Positioning Extremes"
+seo_title: "Hedgers' Ledger: COT Positioning Extremes, Twice a Week"
 description: "Every Hedgers' Ledger release: where commercial hedgers sit against their own three-year range, read from the CFTC Commitments of Traders report."
 ---
 <h1>The Hedgers&rsquo; Ledger</h1>
-<p class="dek">The weekly release, in two parts: the markets where the commercial book sits
-   at the edge of its own three-year range, and then the hedging program &mdash; the markets
-   whose net crossed the midpoint of its own trailing six-month range that week. Both straight
-   from the CFTC report. The written notes run in
+<p class="dek">Twice a week, after each CFTC release, in two parts: the markets where the
+   commercial book sits at the edge of its own three-year range, and then the hedging program,
+   the markets whose net crossed the midpoint of its own trailing six-month range since the
+   report before. Both straight from the CFTC report. The written notes run in
    <a href="{{ '/tape/' | relative_url }}">The Weekly Tape</a>,
    <a href="{{ '/wire/' | relative_url }}">The Wire</a> and the
    <a href="{{ '/explainers/' | relative_url }}">Explainers</a>.</p>
 <p class="hub-intro">The second half reports the change, not the state. A commercial book
    that has sat at one extreme for months is usually a producer with a crop to sell rather
-   than news, so only the crossings are listed &mdash; which makes a quiet week a short
+   than news, so only the crossings are listed, which makes a quiet report a short
    issue that says so, instead of a long one padded with unchanged rows. The measure behind
    both halves, a net read against its own range, is described in
-   <a href="{{ '/about/' | relative_url }}">the three-signal read</a>.</p>
+   <a href="{{ '/about/' | relative_url }}">the three-signal read</a>. Since December 2026
+   the CFTC publishes the report twice a week, Monday positions on Wednesday and Wednesday
+   positions on Friday, and the Ledger follows each one.</p>
 
 {%- assign run = "" | split: "" -%}
 {%- for post in site.posts -%}
