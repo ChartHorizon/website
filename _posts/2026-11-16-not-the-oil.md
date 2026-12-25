@@ -2,6 +2,7 @@
 layout: post
 title: "Not the Oil"
 date: 2026-11-16 06:00:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "The Wire"
 category: wire
 subtitle: "Brent fell below $90 in the week October's consumer prices showed inflation spreading well beyond oil, and the two-year Treasury yield had its biggest weekly rise since 2024 as the market priced a Fed that may have to do more."
@@ -174,10 +175,14 @@ in a currency usually do, and the hedging light for the euro is bullish. In the 
 it is bearish.
 
 Gold producers were net short 8,912 contracts, the fewest in six months. They were not selling the
-metal forward before this week's fall, and the gold light is bullish. The calendar is friendlier to
-shares than to anything else: the dashboard's seasonal light is bullish for the S&P 500, the Nasdaq
-100, the Dow and the thirty-year bond, and neutral for gold, the dollar and the
-two-year note.
+metal forward before this week's fall, and the gold light is bullish. The calendar is friendly to
+the S&P 500 and to bonds: the dashboard's seasonal light is bullish for the S&P 500 and the ten-year
+note, the thirty-year bond has a bullish season too weak to count, and the light is neutral for the
+Nasdaq 100, the Dow, gold, the dollar and the two-year note.
+
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. This note first had the light bullish for the Nasdaq 100, the
+Dow and the thirty-year bond as well.*
 
 ---
 

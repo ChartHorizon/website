@@ -2,7 +2,7 @@
 layout: post
 title: "Everything but the Bonds"
 date: 2026-11-22 07:00:00 +0100
-last_modified_at: 2026-12-25 20:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 subtitle: "The Nasdaq 100 had its worst week since March 2020, and gold, silver and bitcoin fell with it even as real yields dropped: the metals were sold to raise cash, and only Treasuries and the yen held."
 sources: "Prices through the 20 November settlement · COT through the 17 November report · Data: ChartHorizon, CFTC, CME Group, US Treasury, FRED, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-22-everything-but-the-bonds/cards
@@ -150,19 +150,20 @@ cent first. What the position says with confidence is narrower. The selling this
 from the people who produce gold. It came from the people who own it on margin.
 
 Silver tells the same story at a smaller size. The money managers' net long had shrunk to 1,280
-contracts on 17 November, from 7,614 at the end of September, and their short position, 14,974,
-was the largest since at least the start of August. The dashboard's seasonal light for silver turns bullish on 28
-November.
+contracts on 17 November, from 7,614 at the end of September, and their short position, 14,974, was
+the largest since at least the start of August. The dashboard's seasonal light for silver turns
+bullish on 26 November.
 
-The index hedgers moved the other way. In the S&P 500 contract the commercial traders went from
-net long 14,694 contracts to net short 33,512 in the week to Tuesday, which turned the dashboard's
+The index hedgers moved the other way. In the S&P 500 contract the commercial traders went from net
+long 14,694 contracts to net short 33,512 in the week to Tuesday, which turned the dashboard's
 hedging light there from bullish to bearish. In the Nasdaq 100 they were net short 30,867, less
-short than the week before. The seasonal light for both indices is bullish until 8 December.
-It has not helped.
+short than the week before. The seasonal light for the S&P 500 is bullish until 2 December. The
+Nasdaq 100's season, bullish until 8 December, is too weak to count. It has not helped either of
+them.
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. For the S&P 500 and the Nasdaq 100 that is 8 December, where this note first gave the 7th and
-the 8th.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. This note first had the light bullish for both indices, until 7
+and 8 December, and silver's turning on 28 November.*
 
 ---
 

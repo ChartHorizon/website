@@ -2,6 +2,7 @@
 layout: post
 title: "Hawkish on Paper"
 date: 2026-12-09 22:00:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "The Wire"
 category: wire
 subtitle: "The Fed raised rates again and seventeen of its eighteen forecasters pencilled in more for 2027, but the chair, who submits no forecast of his own, used his press conference to say inflation was not getting worse, and gold took back everything the projections had cost it."
@@ -103,16 +104,19 @@ officials at three, which Gennadiy Goldberg of TD Securities called "what the ma
 focused on". By 4 p.m. the December 2027 contract implied 4.65 per cent, a shade below where it
 started the afternoon. The market took the two and gave back the third.
 
-Gold's day followed the rates more than the shares. It fell with the S&P 500 on the projections,
-but it was back above its pre-decision price by 3 p.m., while the index was still lower, as yields
-and the dollar came down. Both dipped once more around 3:20, and then both rallied into the close:
-gold futures added $64 in the last 20 minutes before 4 p.m. No news to explain that last leg had
-been reported when this was written. On the desk's board gold
-scores zero. The hedging program reads bullish: in the report of 1 December producers and
-merchants were the least short of gold since January 2014, at the top of their six-month range. The
-term structure reads bearish, as it does whenever the front contract trades below the next, which
-for gold is the normal cost of carry. The season is neutral until late March. None of those
-positions has seen Wednesday yet.
+Gold's day followed the rates more than the shares. It fell with the S&P 500 on the projections, but
+it was back above its pre-decision price by 3 p.m., while the index was still lower, as yields and
+the dollar came down. Both dipped once more around 3:20, and then both rallied into the close: gold
+futures added $64 in the last 20 minutes before 4 p.m. No news to explain that last leg had been
+reported when this was written. On the desk's board gold scores zero. The hedging program reads
+bullish: in the report of 1 December producers and merchants were the least short of gold since
+January 2014, at the top of their six-month range. The term structure reads bearish, as it does
+whenever the front contract trades below the next, which for gold is the normal cost of carry. The
+season is neutral until 17 December, when a bullish window opens. None of those positions has seen
+Wednesday yet.
+
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. This note first had gold's season neutral until late March.*
 
 ## What comes next
 

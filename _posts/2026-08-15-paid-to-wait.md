@@ -2,7 +2,7 @@
 layout: post
 title: "Paid to Wait"
 date: 2026-08-15
-last_modified_at: 2026-12-25 21:00:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 subtitle: "Tuesday the grain producers sat near the short end of their three-year range. Wednesday the USDA cut the corn yield. By Friday wheat had added 3.3 per cent."
 sources: "COT through the 11 August report · prices through 14 August 2026 · a positioning note · Data: ChartHorizon, CFTC & USDA"
 cards: /assets/posts/2026-08-15-paid-to-wait/cards
@@ -135,10 +135,11 @@ tracks — wheat's bullish onset falls on 26 August, corn's on 10 September. A r
 just before a seasonally supportive stretch is harder to dismiss as noise than one that arrives
 against it, and neither of those windows had opened when the producers filed on Tuesday.
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to their
-top, or from top to low where it is bearish, and by that reading the third point no longer stands. Wheat
-was in a bearish season until 28 August, not a neutral one, and has no bullish season at any time of the
-year; corn's opens on 30 September, more than six weeks after this note. The text above is as published.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. By that reading the third point no longer stands. Wheat was in
+a bearish season until 25 August, though one too weak to count, and has no bullish season that
+counts at any time of the year. Corn's bearish season had ended on 10 August, and its next bullish
+one opens on 14 January, five months after this note. The text above is as published.*
 
 ---
 
