@@ -2,7 +2,7 @@
 layout: post
 title: "Scarce Now, Plenty Later"
 date: 2026-11-20 07:00:00 +0100
-last_modified_at: 2026-12-25 17:00:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Full Hand"
 category: full-hand
 subtitle: "Arabica is the one market where the season, the hedging program and the term structure all point up, and the futures curve shows why: deliverable stocks at their lowest since 1999, against a Brazilian supply the later months already price."
@@ -11,13 +11,20 @@ cards: /assets/posts/2026-11-20-scarce-now-plenty-later/cards
 image: /assets/posts/2026-11-20-scarce-now-plenty-later/title.jpg
 image_alt: "Title card: a commodity warehouse stacked high with bales, with the March 2027 arabica coffee contract's price action since September drawn across it"
 seo_title: "Arabica Coffee: ICE Stocks at a 1999 Low, Brazil Supply Ahead"
-description: "Arabica is the only futures market with all three ChartHorizon signals bullish. ICE stocks sit at a 1999 low while the curve prices a big Brazil supply."
+description: "On 19 November arabica was the only futures market with all three ChartHorizon signals bullish: ICE stocks at a 1999 low, a big Brazil supply on the curve."
 markets: ["Coffee"]
 ---
 
 Coffee is the only market on the ChartHorizon board where all three lights agree. The season,
 the hedging program and the term structure have read bullish on arabica since the first week of
 November, and on Thursday it was still the one futures market the dashboard listed at 3/3.
+
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. By that reading coffee has no season in November, because it
+rose over those weeks in only 15 of 27 years, and this year it fell. With two lights bullish and one
+neutral, the setup of this report is a 2/3. The season section, its chart and the line on the season
+under "What would switch it off" have been redone. The rest, the card below included, reads the
+board as it stood on 20 November.*
 
 That is not the same as saying coffee went up. The March contract, now the most active, settled
 at 274.60 cents a pound on 3 November. It fell to 262.15 on 11 November, a six-week low, and
@@ -30,38 +37,34 @@ from a Brazilian harvest that shipped a record volume in October and a flowering
 well, is plentiful. The futures curve prices both at once. On Thursday the March 2027 contract
 stood 28.65 cents above March 2028, almost twice the 14.70 of ten days earlier.
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. Coffee's runs from 2 to 28 November, where this report first gave 4 to 29. The season
-section and its chart have been redrawn. The card below is as published, with the old end date in
-its footer. The paragraph on the average year's high is new.*
-
 <figure class="board">
   <img src="{{ page.cards }}/coffee_33.webp" width="1200" height="1067" loading="lazy"
        alt="Daily candles of the March 2027 arabica coffee contract from late May to 19 November 2026, with three panels beneath. The price peaks near 335 cents in early July and near 330 in late August, falls to about 263 in late September, rallies to about 303 in mid-October and falls again to a low near 262 on 11 November before closing at 276.00. A green band shades the run from early November in which all three signals agree. Open interest falls to about 154,000 contracts in the last report. The producer and merchant net, drawn against the midpoint of its six-month range at minus 22,000 contracts, sits above that line in the last two reports. The March-May spread rises from 4.05 to 7.80 cents. A footer says the seasonal window supports the setup about ten more days, until 30 November.">
-  <figcaption>Arabica coffee, March 2027 contract · daily · six months to 19 November 2026 · shaded: the 3/3 run · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; March–May spread · ICE Futures U.S. via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
+  <figcaption>Arabica coffee, March 2027 contract · daily · six months to 19 November 2026 · shaded: the 3/3 run, as the dashboard read the season then · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; March–May spread · ICE Futures U.S. via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 ## The season
 
-The dashboard's season for coffee runs from 2 to 28 November. It is the one light that can be
-read in advance, and it says its support ends in nine days.
+The dashboard no longer counts a season for coffee in November. When this report was published it
+did, from 4 to 29 November.
 
-Arabica's average path rises through November on every look-back the dashboard uses: by 13.0 per
-cent from 1 to 28 November over the last five years, 8.0 over ten, 5.5 over fifteen and 4.3 over
-all 26 years since 2000. The averages flatter it. Year by year, the front-month contract rose
-between those dates in 17 of the 26 years. The five-year figure leans on 2024, when it gained 34
-per cent, and in 2022 it fell. The season says November has more often been a rising month for
-coffee than a falling one, and no more than that.
+Arabica's average path does rise through November on every look-back the dashboard uses: by 13.0 per
+cent from 1 to 28 November over the last five years, 8.0 over ten, 5.5 over fifteen and 4.3 over all
+26 years from 2000 to 2025. The averages flatter it. Year by year, the front-month contract rose
+between those dates in 17 of the 26 years. The five-year figure leans on 2024, when it gained 34 per
+cent, and in 2022 it fell. Measured from the averages' low on 30 October, and with this November's
+fall of 2.2 per cent in the count, it rose in 15 of 27 years. The dashboard asks for about three
+years in five.
 
-The end of the season is also about the high of coffee's average year. The ten- and fifteen-year
-averages top out on 28 and 27 November, the five-year average on 6 December and the average of all
-26 years on 21 December, the last two after little further gain. On these averages there is no
-later high worth sitting through a neutral stretch for.
+The end of November is also about the high of coffee's average year. To 2025, the ten- and
+fifteen-year averages top out on 28 and 27 November, the five-year average on 6 December and the
+average of all 26 years on 21 December, the last two after little further gain. On these averages
+there is no later high worth sitting through a neutral stretch for.
 
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing arabica's average path from September to December, each rebased to 100 on 1 November: the averages of the last 5, 10 and 15 years and of all 26 years since 2000. All four move sideways through September and October and rise through November, to about 113, 108, 105 and 104 respectively at the start of December, then level off. The bullish season from 2 to 28 November is shaded, with a dotted line at 20 November.">
-  <figcaption>Arabica coffee, roll-adjusted continuous front month · average year over 5, 10, 15 and 26 years, rebased to 100 on 1 November · shaded: the dashboard's bullish season, 2–28 November · ChartHorizon</figcaption>
+       alt="Four lines showing arabica's average path from September to December, each rebased to 100 on 1 November: the averages of the last 5, 10 and 15 years and of all 26 years since 2000. All four move sideways through September and October and rise through November, to about 113, 108, 105 and 104 respectively at the start of December, then level off. The weeks from 31 October to 28 November, in which all four rise, are shaded, with a dotted line at 20 November.">
+  <figcaption>Arabica coffee, roll-adjusted continuous front month · average year over 5, 10, 15 and 26 years, rebased to 100 on 1 November · shaded: 31 October to 28 November, where all four averages rise · ChartHorizon</figcaption>
 </figure>
 
 ## The hedging program
@@ -117,8 +120,8 @@ coffee now and plenty of coffee next year, and the term-structure light reads on
 
 ## What would switch it off
 
-The season's last day is 28 November, whatever the market does. By the dashboard's rule coffee then
-drops to 2/3 at best: two lights for, one neutral.
+The season was to end by itself in the last days of November. As the dashboard now counts, there is
+none to end: two lights for, one neutral.
 
 The term structure is the light most exposed to the news. If the Brazilian coffee waiting in the
 warehouses is graded and certified, the shortage at the front of the curve eases, and the March

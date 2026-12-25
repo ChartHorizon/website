@@ -2,7 +2,7 @@
 layout: post
 title: "Dealt on the Way Down"
 date: 2026-12-13 10:00:00 +0100
-last_modified_at: 2026-12-25 17:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Full Hand"
 category: full-hand
 subtitle: "WTI lost 7 per cent in a week, and all three lights lean on the same thing: a premium for oil delivered now that has shrunk by almost two thirds since October."
@@ -13,7 +13,7 @@ image_w: 1200
 image_h: 1067
 image_alt: "WTI crude at 3/3 bullish: the January 2027 contract fell from about $102 at the end of October to $77.20 on 11 December, while the producer and merchant net stayed above the midpoint of its six-month range and January held a 65-cent premium over February. The seasonal window supports the setup until 8 January."
 seo_title: "WTI Crude: All Three Signals Bullish After a 7% Weekly Fall"
-description: "WTI is the only futures market with all three ChartHorizon signals bullish, a week after a 7% fall: the season, the hedgers and a thinning curve premium."
+description: "WTI has all three ChartHorizon signals bullish, a week after a 7% fall: the season, the hedgers and a curve premium that has shrunk by almost two thirds."
 markets: ["Crude oil"]
 ---
 
@@ -22,14 +22,13 @@ bullish seasonal window opened on Sunday, 13 December, and the hedging program a
 structure already read bullish, so the dashboard goes into Monday's session listing WTI at 3/3. It is
 the first full hand on the board since coffee's ended on 30 November.
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to their
-top. By that reading WTI's bullish season opened on 10 December, not on the 13th, and ends on 14
-January, not on the 7th, so WTI reached 3/3 on Thursday 10 December, three days before this report. A
-first version of this note, earlier the same day, had the season open on the 19th, because one of the
-four average paths falls until then; the dashboard now goes by the other three. The season section and
-its chart have been redrawn, and the dates under "What would switch it off" corrected; the paragraph
-on the average year's high is new. The rest, the card below included, stands as published on 13
-December.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. WTI's bullish season opens on 13 December, as this report first
+said, and runs to 7 March, not to 7 January. Earlier versions of this note, the same day, had it
+open on the 19th and on the 10th. Brent's season now opens on 13 December too, which put it at 3/3
+beside WTI until the CFTC report of 21 December. The season section and its chart have been redrawn,
+and the dates under "What would switch it off" corrected. The rest, the card below included, stands
+as published on 13 December.*
 
 It comes after a week in which oil went the other way. January WTI settled at $77.20 a barrel on
 Friday, 7.2 per cent lower on the week, 24.5 per cent below its close of 30 October and at its
@@ -53,39 +52,36 @@ the narrowest since 28 August.
 
 ## The season
 
-The dashboard's bullish season for WTI runs from 10 December to 14 January. On 15 January the
-setup falls to 2/3 whatever the market does. It is the one light that can be read in advance.
+The dashboard's bullish season for WTI runs from 13 December to 7 March. On 8 March the setup falls
+to 2/3 whatever the market does. It is the one light that can be read in advance.
 
-Measured from the close on 9 December to the close on 14 January, the continuous front-month
-contract rose in 17 of the 26 years since 2000, by a median 6.0 per cent over all of them. The average
-gain was 10.5 per cent over the last five years, 7.9 over ten, 2.8 over fifteen and 3.6 over all
-twenty-six. The switch from the January to the February contract falls inside the window, but taking the
-overnight gap at each switch out of the count turns no year from a rise into a fall.
+Measured from the close on or before 12 December to the close on or before 7 March, the continuous
+front-month contract rose in 21 of the 26 years since 2000, by a median 7.8 per cent over all of
+them. The average gain was 28.3 per cent over the last five years, 17.2 over ten, 12.2 over fifteen
+and 13.0 over all twenty-six. Two winters carry the averages: 2021–22, with a gain of 67 per cent,
+and 2025–26, with 58. The count takes the front month as it trades, with the changes of contract
+that fall inside the window.
 
-The season's end is not the high of WTI's average year. That comes on 3 July on the ten- and
-fifteen-year averages and the one over all 25 complete years, and on 21 June on the five-year one. Between the two the dashboard shows 24
-neutral days, a second bullish window from 8 February to 7 March, and then another 118 neutral days.
-Holding from the close on 9 December to the close on 3 July would have paid in 19 of the 26 years,
-by a median 16 per cent before the monthly switches from one contract to the next. In 10 of the 26
-the price closed more than 10 per cent below its starting level on the way, and in 2020 it went below
-zero. For 142 of those 206 days the season offers no support at all.
+Past the season there is no single date to hold on for. The averages do not agree on when WTI's year
+is at its high: 4 April over five years, 18 May over fifteen, 25 October over ten and 16 October
+over all of them. The dashboard shows two more bullish windows on the way, from 17 March to 3 April
+and from 4 to 18 May.
 
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing WTI's average path from 1 November to 30 January, each year rebased to 100 on 9 December: the averages of the last 5, 10, 15 and 26 years. All four fall through November, from about 112, 104, 106 and 107 on 1 November, to about 100 on 9 December. In the shaded season from 10 December to 14 January three of them rise from there, while the 15-year line first slips to about 99 on 18 December. On 14 January they stand at about 110, 108, 103 and 104, and a little higher at the end of the month.">
-  <figcaption>WTI crude, continuous front month · average path over 5, 10, 15 and 26 years, each year rebased to 100 on 9 December and followed into the next January · shaded: the dashboard's bullish season, 10 December to 14 January · ChartHorizon</figcaption>
+       alt="Four lines showing WTI's average path from 1 November to 22 March, each year rebased to 100 on 12 December: the averages of the last 5, 10, 15 and 26 years. All four fall through November, from about 112, 104, 107 and 107 on 1 November, to 100 on 12 December. In the shaded season from 13 December to 7 March they rise, the 15-year line after slipping to about 99 on 18 December. On 14 January they stand at about 110, 108, 103 and 103, move sideways until February and climb to about 128, 117, 112 and 113 on 7 March. By 22 March the 10-, 15- and 26-year lines have given back between two and five points.">
+  <figcaption>WTI crude, continuous front month · average path over 5, 10, 15 and 26 years, each year rebased to 100 on 12 December and followed into the next March · shaded: the dashboard's bullish season, 13 December to 7 March · ChartHorizon</figcaption>
 </figure>
 
-The averages describe a turn. On every look-back WTI has tended to fall through November into
-December and rise from there. The five- and ten-year averages and the one over all the years have their
-low behind them by 10 December; only the fifteen-year one falls on, to the 18th. This year did the first
-half with some force: from the front month's close on 30 October to its close on 9 December WTI fell 21.2
-per cent, and the first two sessions of the season took off another 5.9. That is the part of the record
-worth holding next to the season. In the four years with the steepest falls over the same weeks, 2008,
-2014, 2015 and 2018, by between 20 and 36 per cent, the season brought a further fall each time, of
-between 4.0 and 24.0 per cent. After the next three, 2022, 2004 and 2021, by between 15 and 19 per cent,
-it brought gains of 12.4, 13.8 and 18.2. Four years are too few to prove anything, and too consistent to
-leave out.
+The averages describe a turn. On every look-back WTI has tended to fall through November into the
+middle of December and rise from there. This year did the first half with some force: from the front
+month's close on 30 October to its close on 11 December WTI fell 25.9 per cent. That is the part of
+the record worth holding next to the season. In the four years with the steepest falls over the same
+weeks, 2008, 2014, 2015 and 2018, by between 22 and 30 per cent, the season split them down the
+middle: further falls of 1.6 per cent after 2008's and 14.2 after 2014's, gains of 6.4 after 2015's
+and 10.8 after 2018's. After each of the next five, by between 14 and 21 per cent, it brought a
+gain. Four years are too few to prove anything, and after falls like this one the season has been no
+better than even.
 
 ## The hedging program
 
@@ -144,7 +140,7 @@ against demand of 104.4 million.
 
 ## What would switch it off
 
-The season's last day is 14 January. By the dashboard's rule WTI then drops to 2/3 at best.
+The season's last day is 7 March. By the dashboard's rule WTI then drops to 2/3 at best.
 
 The term structure is the light closest to switching. If the front month settles below the one
 behind it, January until it expires on 21 December and February after that, the light turns
@@ -161,10 +157,11 @@ incoming congressional majority to cut off money for the war soon, MarketWatch r
 Spartan Capital's Peter Cardillo said new leadership in Israel was signalling a greater
 willingness to pursue diplomacy with Iran.
 
-The hedging program is read again on Friday 18 December, from positions on Tuesday 15 December,
-the first report to include last Thursday's and Friday's fall. The net would have to fall by about
-34,000 contracts to cross the midpoint of its range, near 351,100. Brent's own bullish window opens the day
-after, and if its hedging program and its premium hold, Brent joins WTI at 3/3.
+The hedging program is read again on Friday 18 December, from positions on Tuesday 15 December, the
+first report to include last Thursday's and Friday's fall. The net would have to fall by about
+34,000 contracts to cross the midpoint of its range, near 351,100. Brent's own bullish window opens
+on 13 December as well, and its hedging program and its premium are bullish, so Brent stands beside
+WTI at 3/3.
 
 Further out, OPEC+ put off its production targets for 2027 at its meeting on 29 November, to the
 next ministerial meeting on 6 June, Oil & Gas Journal reported. And from early 2027 the Energy

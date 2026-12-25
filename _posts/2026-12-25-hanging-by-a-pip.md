@@ -2,18 +2,18 @@
 layout: post
 title: "Hanging by a Pip"
 date: 2026-12-25 09:10:00 +0100
-last_modified_at: 2026-12-25 17:00:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Full Hand"
 category: full-hand
-subtitle: "The Australian dollar turned 3/3 on Wednesday, a week after its lowest close since May 2025. Its season had opened four days earlier, and the hedging program came back that day. The third light measures its interest-rate advantage over the US dollar, and that is down to one pip."
+subtitle: "The Australian dollar turned 3/3 on Wednesday, a week after its lowest close since May 2025. With 2026 in the averages its season no longer counts, which makes it a 2/3. The term structure measures its interest-rate advantage over the US dollar, and that is down to one pip."
 sources: "Prices through the 24 December close · COT through the 21 December report · seasonal window from the dashboard's data of 25 December · Data: ChartHorizon, CFTC, CME Group via Yahoo Finance, Reserve Bank of Australia, Reuters via Mining.com, FXStreet & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-25-hanging-by-a-pip/cards
 image: /assets/posts/2026-12-25-hanging-by-a-pip/cards/aud_fx_33.png
 image_w: 1200
 image_h: 1067
 image_alt: "Australian dollar at 3/3 bullish: the March 2027 contract fell from about 0.72 in early September to 0.6378 on 16 December and closed at 0.6513 on 24 December, while the commercial net crossed back above the midpoint of its six-month range and the March-June spread shrank to 0.0001. The seasonal window supports the setup until 13 January."
-seo_title: "Australian Dollar: All Three Signals Bullish, by One Pip"
-description: "The Australian dollar is at 3/3 on the ChartHorizon dashboard: a New Year season, commercials back above their midpoint and a curve one pip from turning."
+seo_title: "Australian Dollar: Hedgers Bullish, the Curve by One Pip"
+description: "The Australian dollar turned 3/3, then lost its season to a recount: commercials are back above their midpoint, and the curve is one pip from turning."
 markets: ["Australian dollar"]
 ---
 
@@ -22,6 +22,12 @@ published in the afternoon put the hedging program back on the bullish side. Its
 window had opened on Saturday, 19 December, and the term structure had been bullish all along. With
 WTI, the Australian dollar is now one of two markets at 3/3 on the dashboard, and the first currency to get a
 report in this series.
+
+*Updated 25 December 2026: this report was published in the morning with the Australian dollar at
+3/3. The dashboard has since taken 2026 into its seasonal averages and counts a season by how many
+years it came in, and by that reading the Australian dollar's is too weak to count: two lights are
+bullish and the setup is a 2/3. The season section, its chart and the dates under "What would switch
+it off" have been redone. The rest, the card below included, reads the board as it stood before.*
 
 It follows a hard two months. The March contract closed at 0.7013 US dollars on 30 October and at
 0.6378 on 16 December, a fall of 9 per cent. The front month had not closed lower since May 2025.
@@ -33,15 +39,10 @@ This hand needs reading more closely than most, because its three cards are not 
 term structure is bullish by the smallest margin of any hand in this series: March closed one pip above June,
 a hundredth of a US cent, or $10 on a contract of 100,000 Australian dollars.
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. The Australian dollar's runs from 19 December to 12 January, where this report first gave
-23 December to 10 January. The opening, the season section, its chart, the card below and the dates
-under "What would switch it off" have been redone, and the paragraph on the average year's high is new.*
-
 <figure class="board">
   <img src="{{ page.cards }}/aud_fx_33.webp" width="1200" height="1067" loading="lazy"
        alt="Daily candles of the March 2027 Australian dollar contract from late June to 24 December 2026, with three panels beneath. The price rises from about 0.686 to 0.72 in early September, falls to about 0.69 by early October, recovers to about 0.703 at the end of October, then falls through November and December to 0.6378 on 16 December and closes at 0.6513 on 24 December. Open interest peaks near 516,000 contracts in early December and drops to about 301,000 after the December contract expires. The commercial net, drawn against the midpoint of its six-month range near 90,000 contracts, is below that line until early October, far above it in November, slightly below it in two mid-December reports and above it again on 21 December. The March-June spread falls from 0.0009 in early November to 0.0001, where it has stayed since 14 December. A green band shades the sessions from 21 December. A footer says the seasonal window supports the setup about 19 more days, until 13 January 2027.">
-  <figcaption>Australian dollar, March 2027 contract · daily · six months to 24 December 2026 · panels: CFTC open interest; commercial net against the midpoint of its six-month range; March–June spread · shaded: the 3/3 run, from 21 December, the day of the positions in the CFTC report · CME via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
+  <figcaption>Australian dollar, March 2027 contract · daily · six months to 24 December 2026 · panels: CFTC open interest; commercial net against the midpoint of its six-month range; March–June spread · shaded: the 3/3 run, from 21 December, the day of the positions in the CFTC report · as the dashboard read the season before 2026 was in its averages · CME via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 ## The term structure
@@ -107,30 +108,34 @@ are. Asset managers were net short 79,864 contracts, while the leveraged funds w
 
 ## The season
 
-The dashboard's bullish season runs from 19 December to 12 January. From the close on or before 18
-December to the close on or before 12 January, the continuous front month rose in 22 of the 25 years since 2001,
-by a median 1.4 per cent. The average gain was 1.3 per cent over the last five years, 1.6 over ten, 1.3 over
-fifteen and 1.6 over all twenty-five.
+The dashboard draws a bullish season for the Australian dollar from 19 December to 26 January, but a
+weak one. From the close on or before 18 December to the close on or before 26 January, the
+continuous front month rose in 16 of the 25 years since 2001, by a median 1.2 per cent. The average
+gain was 2.0 per cent over the last five years, 2.1 over ten and 1.4 over fifteen and over all
+twenty-five. The dashboard counts a season as a light when the market made it at least 12 points
+more often than it goes that way over any stretch as long. Here the margin is about 7 points.
 
-The part that is left has been weaker of late. From the close on 24 December to 12 January the Australian
-dollar rose in 20 of the 25 years, by a median 1.8 per cent, but the average gain of the last five years is 0.4,
-and it fell in two of them, 2023–24 and 2024–25.
+Most of the regularity lies in the first weeks. To 12 January the front month rose in 22 of the 25
+years, by a median 1.4 per cent. Over the two weeks after that, to 26 January, it rose in only 11.
+
+The part that is left looks much like the whole. From the close on 24 December to 26 January the
+Australian dollar rose in 16 of the 25 years, by a median 1.4 per cent. The average gain of the last
+five years is 1.1, and it fell in two of them, 2021–22 and 2023–24.
 
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing the Australian dollar's average path from 21 November to 31 January, each year rebased to 100 on 18 December: the averages of the last 5, 10, 15 and 25 years. All four move between about 99.6 and 101 before 18 December and fall to 100 on that day. By 12 January the 10- and 25-year lines reach about 101.6 and the 5- and 15-year lines about 101.3.">
-  <figcaption>Australian dollar, continuous front month · average path over 5, 10, 15 and 25 years, each year rebased to 100 on 18 December and followed into the next January · shaded: the dashboard's bullish season, 19 December to 12 January · ChartHorizon</figcaption>
+       alt="Four lines showing the Australian dollar's average path from 21 November to 10 February, each year rebased to 100 on 18 December: the averages of the last 5, 10, 15 and 25 years. All four move between about 99.6 and 101 before 18 December and fall to 100 on that day. On 12 January the 10- and 25-year lines stand at about 101.6 and the 5- and 15-year lines at about 101.3. On 26 January the 5- and 10-year lines stand at about 102 and the 15- and 25-year lines at about 101.4. The weeks from 19 December to 26 January are hatched.">
+  <figcaption>Australian dollar, continuous front month · average path over 5, 10, 15 and 25 years, each year rebased to 100 on 18 December and followed into the next January · hatched: the dashboard's weak bullish season, 19 December to 26 January · ChartHorizon</figcaption>
 </figure>
 
-A steep fall beforehand has not spoiled the season so far. From 30 October to 18 December this
-year the March contract lost 7.8 per cent, more than in any year of the count. The closest was 2014, at 7.3,
-and the window that followed brought 0.3 per cent. After the five steepest falls in the count it rose four times.
+A steep fall beforehand has said little about what followed. From 30 October to 18 December this
+year the March contract lost 7.8 per cent, more than in any year of the count. The closest was 2014,
+at 7.3, and the window that followed brought a fall of 2.6 per cent. After the five steepest falls
+in the count it rose three times.
 
-Holding on past the season has less behind it. The averages do not agree on when the Australian dollar's
-year is at its high: the five- and ten-year ones say 26 January, the fifteen-year one 29 April and the one
-over all twenty-five years 31 December. Even the nearest lies two neutral weeks beyond the end of the
-season, and over those two weeks, from the close on 12 January to the close on 26 January, the front month
-rose in only 11 of 25 years.
+The averages do not agree on when the Australian dollar's year is at its high. The ten-year one says
+26 January, the day the window closes, the one over all the years 31 December, the fifteen-year one
+16 April and the five-year one 6 May.
 
 ## The news behind it
 
@@ -153,24 +158,25 @@ July. The Australian dollar rose this week in spite of its ore.
 
 ## What would switch it off
 
-The term structure comes first. By the dashboard's rule a single close with March at or below June turns
-the light bearish, and the score falls from 3 to 1. The last report in this series is the
-precedent: [platinum's](/2026/12/22/cheap-to-buy-dear-to-borrow/) January contract was $1.40 above April when
-all three lights came on, and that light has gone out twice in the three sessions since. One pip can go
-on any day when the market takes a little more off Australian rates or adds a little to American ones.
+The term structure comes first. By the dashboard's rule a single close with March at or below June
+turns the light bearish, and the score falls from 2 to 0. The last report in this series is the
+precedent: [platinum's](/2026/12/22/cheap-to-buy-dear-to-borrow/) January contract was $1.40 above
+April when that report was written, and the light has gone out twice in the three sessions since.
+One pip can go on any day when the market takes a little more off Australian rates or adds a little
+to American ones.
 
 The dates that could do it are close together. The Fed publishes the minutes of its December meeting on
 30 December. Australia's inflation figures for November are listed for 6 January, and a high number would
 help the light, not hurt it. The US employment report follows on 8 January.
 
-The hedging program will be read four more times before the season ends, on 30 December and on 4, 6 and 8
-January. The net would have to fall by about 15,000 contracts to cross the midpoint. In the first week of
-December it fell by 71,000.
+The hedging program is read next on 30 December and on 4, 6 and 8 January. The net would have to
+fall by about 15,000 contracts to cross the midpoint. In the first week of December it fell by
+71,000.
 
-The season ends by itself. On 13 January the setup drops to 2/3 whatever the market does. The two
-decisions that matter most for the rate gap, the Fed's on 27 January and the RBA's on 9 February, both come after
-that. What the hand describes is a season at the turn of the year, in a currency whose main
-attraction, its interest rate, the market has almost stopped paying for.
+The season, which does not count for the score, ends on 26 January. The two decisions that matter
+most for the rate gap, the Fed's on 27 January and the RBA's on 9 February, both come after that.
+What is left of the hand is a hedging program and one pip, in a currency whose main attraction, its
+interest rate, the market has almost stopped paying for.
 
 *Full Hand is an occasional report. It runs when a market's three lights, the season, the hedging
 program and the term structure, come into line on the ChartHorizon dashboard, and it reads each
