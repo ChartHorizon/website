@@ -2,7 +2,7 @@
 layout: post
 title: "Wet Cane, Dry Beet"
 date: 2026-12-21 09:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "The world's sugar stocks will fall by 5.3 million tonnes this season, the most since 2008/09, after rain lowered the sugar in Brazil's cane and drought shrank crops from Europe to Thailand. Since mid-October the March contract has given back half its rally."
@@ -159,13 +159,15 @@ much less than in October.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
-paths to their low. Sugar's bearish window ran from 17 November to 18 December, where this report first gave 21
-November to 17 December.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Sugar's bearish window ran from 29 November to 18 December and
+is too weak to count as a light, where this report first gave 21 November to 17 December and a score
+of −1/3 while it was open.*
 
-The dashboard reads sugar at 2/3: two lights bullish and one neutral, up from −1/3 on 14
-December. Two lights changed in the same week. The **season** turned neutral when its bearish
-window, 17 November to 18 December, closed; the next window opens, bullish, on 11 September 2027.
+The dashboard reads sugar at 2/3: two lights bullish and one neutral, up from 0/3 on 14 December,
+when the hedging program still read bearish. The **season** is the neutral one: a bearish window
+from 29 November to 18 December was too weak to count, and the next one that does opens, bearish as
+well, on 24 February.
 
 The **hedging program** turned bullish with the CFTC's report for Wednesday 16 December. Producers
 and merchants held a net short of 238,584 contracts, above the midpoint of their range of the last

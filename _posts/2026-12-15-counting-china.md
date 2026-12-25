@@ -2,7 +2,7 @@
 layout: post
 title: "Counting China"
 date: 2026-12-15 06:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "The world will end this season with 27.9 million tonnes less corn than it began with, the largest draw since 1993/94. A third of it comes from a Chinese reserve whose size Beijing does not publish; outside China, stocks will cover more of a year's use than in any of the five seasons before last year's record crop."
@@ -135,16 +135,16 @@ same as in 2024/25: ordinary, not comfortable.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. Corn's bullish season runs from 9 December to 1 February, where this report first gave 13 December
-to 30 January, and the year counts have been redone. The shaded days in the card are as the dashboard
-read them in July and August.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Corn's bullish season opens on 14 January and runs to 8
+February, where this report first gave 13 December to 30 January and counted two lights for. The
+shaded days in the card are as the dashboard read them in July and August.*
 
-Corn reads two lights for and one against.
+Corn reads one light for and one against, with the season neutral.
 
-The **season** is for, and has been since last Wednesday. The desk's seasonal curves for corn point up
-from 9 December to 1 February. It is an uneven season: since 2000 the price rose over that stretch in 16
-of 26 years, by 4.6 per cent on average but 1.9 per cent at the median, and in six of the last ten.
+The **season** is neutral until the middle of January. The desk's next window for corn runs from 14
+January to 8 February, bullish: since 2002 the price rose over that stretch in 18 of 25 years, by
+1.9 per cent on average, and in seven of the last ten.
 
 The **hedging program** is for. The CFTC's producer and merchant category, which carries the hedges
 of farmers, elevators and processors, was net short 311,822 contracts in the report of 8 December,

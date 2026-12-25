@@ -2,7 +2,7 @@
 layout: post
 title: "The Larger Half"
 date: 2026-12-07 18:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "For the first time, the US Department of Agriculture expects more of America's soybean oil to go into fuel than into food and every other use at home combined, and the futures price is down almost a fifth since June all the same."
@@ -110,12 +110,13 @@ meal, and meal demand is a reason to keep crushing whatever the oil fetches.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
-paths to their low. Soybean oil's bearish season runs from 29 November to 18 December, where this report first gave 28
-November to 15 December, and the year counts have been redone. The shaded days in the card are as the
-dashboard read them in September.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Soybean oil's bearish season runs from 24 November to 11
+December and is too weak to count as a light, where this report first gave 28 November to 15
+December and two lights against. The year counts have been redone. The shaded days in the card are
+as the dashboard read them in September.*
 
-Soybean oil reads one light for and two against.
+Soybean oil reads one light for and one against, with a season that leans down but does not count.
 
 The **hedging program** is the light for. Producers and merchants in soybean oil, mostly crushers
 and refiners selling oil they will make, were net short 108,848 contracts in the CFTC report of
@@ -128,12 +129,12 @@ The **term structure** is against. January settled at 59.38 cents on Friday, Mar
 May at 60.32, a discount: the market pays less for oil now than for oil in spring, which is how
 a market with enough on hand prices itself, and fits the stocks NOPA has been reporting.
 
-The **season** is against too, briefly. The desk's seasonal curves for soybean oil point down
-from 29 November to 18 December. Measured on the roll-adjusted front month, soybean oil fell over
-that window in 18 of the last 25 years, by 1.7 per cent on average, and in 7 of the last 10. Nearly all
-of that average comes from the last five years, each of which brought a fall, by 7.9 per cent on
-average; over the twenty before them it was 0.1 per cent. From 19 December the season reads neutral,
-and the read is one light for and one against.
+The **season** is bearish, but weak. The desk's seasonal curves for soybean oil point down from 24
+November to 11 December. Measured on the roll-adjusted front month, soybean oil fell over that
+window in 15 of the 26 years from 2000 to 2025, by 0.8 per cent on average, and in 5 of the last 10.
+All of that average comes from two years, 2021 and 2022, with falls of 10.9 and 17.0 per cent. The
+dashboard counts a season as a light when it came at least 12 points more often than the market goes
+that way over any stretch as long, and this one misses that by about a point.
 
 <figure class="board">
   <img src="{{ page.cards }}/soyoil_6m.webp" width="1200" height="1036" loading="lazy"
@@ -141,10 +142,9 @@ and the read is one light for and one against.
   <figcaption>Soybean oil, January 2027 contract · daily · six months to 4 December 2026 · shaded: the two spells in September when all three of the desk's lights read bearish · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; January–March spread · CBOT via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
-The card shows how the desk read the fall as it began. Twice in September, from 2 to 8 and from
-15 to 22 September, all three lights read bearish: the season pointed down, the hedgers were
-adding to their shorts and the curve was at a discount. The hedgers have since turned, and
-neither of the other two has.
+The card shows how the desk read the fall as it began. Twice in September, from 2 to 8 and from 15
+to 22 September, all three lights read bearish: the season pointed down, the hedgers were adding to
+their shorts and the curve was at a discount. The hedgers have since turned; the curve has not.
 
 ## What could move it next
 
@@ -155,9 +155,9 @@ answer is not due before January, and the 2028 volumes, with the promised cut fo
 feedstock, are still to come.
 
 Before then, the department's next supply and demand report is due on 10 December and NOPA's
-November crush on 15 December, three days before the bearish season ends. Diesel matters as much as either:
-a gap of 99 cents leaves biofuel plants less room than the 35 cents of October did, and the
-plants are the buyer the whole table is now built around.
+November crush on 15 December. Diesel matters as much as either: a gap of 99 cents leaves biofuel
+plants less room than the 35 cents of October did, and the plants are the buyer the whole table is
+now built around.
 
 *Small Print starts from a public statistic that has moved further than it has in years, rather
 than from the week's headlines, and comes back to the desk's own markets where one of them is

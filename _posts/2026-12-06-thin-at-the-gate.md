@@ -2,7 +2,7 @@
 layout: post
 title: "Thin at the Gate"
 date: 2026-12-06 11:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "American feedlots took in fewer cattle this October than in any October since the count began in 1996, from a herd at its smallest since 1951 and with the Mexican border barely open."
@@ -110,17 +110,18 @@ Argentine beef, four times the old one, opened in February.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. Live cattle's runs from 10 December to 1 January, where this report first gave 12 December to 6
-January. The paragraphs on its season, the year counts and the season chart have been redone.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Live cattle's runs from 10 December to 1 January, where this
+report first gave 12 December to 6 January. The paragraphs on its season, the year counts and the
+season chart have been redone.*
 
-**Feeder cattle** reads 2 of 3. Its hedging program turned bullish with the CFTC report of
-1 December, crossing the midpoint of its six-month range a week after it had crossed the other
-way, as [the latest Hedgers' Ledger](/2026/12/05/hedgers-ledger/) recorded. At 0.56 of the range it
-sits only just above the line. Its curve is at a premium: January settled at 323.90 cents a pound
-on 4 December, March at 320.15 and May at 317.40, so the market pays more for feeder cattle now
-than for delivery in spring, which is how a shortage in the present is priced. The season reads
-neutral, and the desk's next seasonal window for feeders opens on 21 May.
+**Feeder cattle** reads 2 of 3. Its hedging program turned bullish with the CFTC report of 1
+December, crossing the midpoint of its six-month range a week after it had crossed the other way, as
+[the latest Hedgers' Ledger](/2026/12/05/hedgers-ledger/) recorded. At 0.56 of the range it sits
+only just above the line. Its curve is at a premium: January settled at 323.90 cents a pound on 4
+December, March at 320.15 and May at 317.40, so the market pays more for feeder cattle now than for
+delivery in spring, which is how a shortage in the present is priced. The season reads neutral, and
+the next seasonal window for feeders that counts opens on 23 May.
 
 The prices have come off the top. January feeders are 10 per cent below their April high of 361.35
 and 8 per cent above the 301.03 they touched on 2 September. They fell 7 per cent between 29
@@ -151,11 +152,13 @@ cent on average. Over all 25 years in the data it rose in 24, and the one fall, 
   <figcaption>Live cattle, roll-adjusted continuous front month · average year over 5, 10, 15 and 25 years, rebased to 100 on 9 December · shaded: the dashboard's bullish season, 10 December to 1 January · CME via Yahoo Finance · ChartHorizon</figcaption>
 </figure>
 
-Until this week the season would not have counted on the board at all: the rise is about a fifth of the curves' range over a whole year,
-and the desk asked for a quarter. It now asks for a fifth, a change made for all 39 markets on the
-board, not for this one. With the season on, live cattle reads 1 of 3 from 10 December, with the
-hedgers and the season for it and the curve against. A tendency this regular is a permission, not
-a promise, and 2003 is the reminder.
+When this report was first published, the season had only just begun to count. The desk asked how
+far a season moved, live cattle's covers about a fifth of its curves' range over a whole year, and
+the bar had come down from a quarter to a fifth that week, for all 39 markets on the board, not for
+this one. The dashboard now asks in how many years a season came, and by that count this is the most
+regular one it shows. With the season on, live cattle reads 1 of 3 from 10 December, with the
+hedgers and the season for it and the curve against. A tendency this regular is a permission, not a
+promise, and 2003 is the reminder.
 
 ## What could move it next
 

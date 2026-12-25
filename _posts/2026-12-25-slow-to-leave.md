@@ -2,7 +2,7 @@
 layout: post
 title: "Slow to Leave"
 date: 2026-12-25 09:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "America has not held this much natural gas in mid-December since 2015, because a mild start to winter left it in the ground. Set against what the country now burns and ships, the same gas lasts thirty days; in 2015 it was forty-eight."
@@ -119,11 +119,12 @@ was 2 cents, the least this year.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
-paths to their low. Natural gas's bearish window runs to 3 January, where this report first gave the 2nd.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Natural gas's bearish season runs to 1 January and is too weak
+to count as a light, where this report first gave the 2nd and a score of +1/3.*
 
-The dashboard reads natural gas at +1/3, with its lights in disagreement. The **season** is bearish,
-in a window that runs to 3 January.
+The dashboard reads natural gas at 2/3: two lights bullish and none against. The **season** is
+bearish until 1 January, but it is a weak one, which the dashboard draws and does not count.
 
 The **hedging program** is bullish. Producers and merchants, who are usually net short because they
 sell their output forward, have been net long in every report since 10 November. On 21 December

@@ -2,7 +2,7 @@
 layout: post
 title: "Landed Early"
 date: 2026-12-17 06:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "World coffee stocks will rise by 3.1 million bags this season, the most since 2018/19, on a record crop. They will still cover less of a year's drinking than in any season but the last two, and more than half of the rise is in the EU, days before its deforestation rule reaches coffee."
@@ -143,13 +143,14 @@ the curve.
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. Coffee's November window closed on the 28th, where this report first gave the 30th, and the next
-opens on 22 January, not on the 24th.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. By that reading coffee has no season in November, where this
+report first had a bullish window that closed on the 30th, and none in January, where it first had
+the next one open on the 24th. The shaded days in the card are as the dashboard read them in
+November.*
 
-The dashboard reads coffee at 2/3: two lights bullish and one neutral. The **season** turned
-neutral when its November window closed on 28 November; the next bullish window opens on 22
-January.
+The dashboard reads coffee at 2/3: two lights bullish and one neutral. The **season** is the neutral
+one; the next window that counts opens on 7 June, bearish, and the next bullish one on 18 August.
 
 The **hedging program** is bullish. Producers and merchants held a net short of 15,438 contracts
 on 8 December, three-quarters of the way up the range of the last six months and above its

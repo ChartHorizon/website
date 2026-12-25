@@ -2,7 +2,7 @@
 layout: post
 title: "The Cows That Stayed"
 date: 2026-12-09 06:00:00 +0100
-last_modified_at: 2026-12-25 19:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "America produced more milk this October than in any October on record, from a dairy herd at its largest since the early 1990s that grew without new heifers, the fewest since 1978, because farms kept the cows they would once have culled."
@@ -110,12 +110,13 @@ and production of 240.7 billion pounds, up from 237.7 billion this year, with Cl
 
 ## The desk's read
 
-*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
-paths to their low. Class III milk has no season left by that rule, where this report first gave a bearish one from 21
-November to 14 December and counted two lights against. The shaded days in the card are as the
-dashboard read them in July.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Class III milk's bearish season runs from 29 November to 19
+December, where this report first gave 21 November to 14 December. A version of this note earlier
+the same day had it down as neutral. The shaded days in the card are as the dashboard read them in
+July.*
 
-Class III milk reads one light for and one against, with the season neutral.
+Class III milk reads one light for and two against.
 
 The **hedging program** is the light for. In milk, the CFTC's producer and merchant category holds
 both sides of the physical trade: the farms and co-operatives that sell milk forward, and the
@@ -130,9 +131,11 @@ at $16.96 and May at $17.49, a discount: the market pays less for milk now than 
 spring. Further out the strip rises to $17.99 for September 2027, and the twelve 2027 contracts
 average $17.53, about 70 cents above the department's forecast for the year.
 
-The **season** is neutral. The desk's average paths for Class III do fall at this time of year, but
-almost all of the fall comes within six days around the start of December, and the dashboard asks for
-two weeks before it counts a season.
+The **season** is against too, briefly. The desk's seasonal curves for Class III point down from 29
+November to 19 December. The front month fell over that window in 12 of the 20 years from 2006 to
+2025 and in each of the last four. The average fall of 2.6 per cent comes from two years, 2014 and
+2020, with falls of 19 and 32 per cent; the median is 0.3. From 20 December the season reads
+neutral, and the read becomes one light for and one against.
 
 <figure class="board">
   <img src="{{ page.cards }}/class3_6m.webp" width="1200" height="1036" loading="lazy"
