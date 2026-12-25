@@ -2,6 +2,7 @@
 layout: post
 title: "The Larger Half"
 date: 2026-12-07 18:00:00 +0100
+last_modified_at: 2026-12-25 19:30:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "For the first time, the US Department of Agriculture expects more of America's soybean oil to go into fuel than into food and every other use at home combined, and the futures price is down almost a fifth since June all the same."
@@ -109,6 +110,11 @@ meal, and meal demand is a reason to keep crushing whatever the oil fetches.
 
 ## The desk's read
 
+*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
+paths to their low. Soybean oil's bearish season runs from 29 November to 18 December, where this report first gave 28
+November to 15 December, and the year counts have been redone. The shaded days in the card are as the
+dashboard read them in September.*
+
 Soybean oil reads one light for and two against.
 
 The **hedging program** is the light for. Producers and merchants in soybean oil, mostly crushers
@@ -123,10 +129,11 @@ May at 60.32, a discount: the market pays less for oil now than for oil in sprin
 a market with enough on hand prices itself, and fits the stocks NOPA has been reporting.
 
 The **season** is against too, briefly. The desk's seasonal curves for soybean oil point down
-from 28 November to 15 December. It is a short and shallow tendency: measured on the
-roll-adjusted front month, soybean oil fell over that window in 17 of the last 25 years, by 0.7
-per cent on average, and in 6 of the last 10. From 16 December the season reads neutral, and the
-read is one light for and one against.
+from 29 November to 18 December. Measured on the roll-adjusted front month, soybean oil fell over
+that window in 18 of the last 25 years, by 1.7 per cent on average, and in 7 of the last 10. Nearly all
+of that average comes from the last five years, each of which brought a fall, by 7.9 per cent on
+average; over the twenty before them it was 0.1 per cent. From 19 December the season reads neutral,
+and the read is one light for and one against.
 
 <figure class="board">
   <img src="{{ page.cards }}/soyoil_6m.webp" width="1200" height="1036" loading="lazy"
@@ -148,7 +155,7 @@ answer is not due before January, and the 2028 volumes, with the promised cut fo
 feedstock, are still to come.
 
 Before then, the department's next supply and demand report is due on 10 December and NOPA's
-November crush on 15 December, the day the bearish season ends. Diesel matters as much as either:
+November crush on 15 December, three days before the bearish season ends. Diesel matters as much as either:
 a gap of 99 cents leaves biofuel plants less room than the 35 cents of October did, and the
 plants are the buyer the whole table is now built around.
 

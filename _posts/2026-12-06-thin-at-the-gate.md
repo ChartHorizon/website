@@ -2,6 +2,7 @@
 layout: post
 title: "Thin at the Gate"
 date: 2026-12-06 11:00:00 +0100
+last_modified_at: 2026-12-25 19:30:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "American feedlots took in fewer cattle this October than in any October since the count began in 1996, from a herd at its smallest since 1951 and with the Mexican border barely open."
@@ -109,13 +110,17 @@ Argentine beef, four times the old one, opened in February.
 
 ## The desk's read
 
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. Live cattle's runs from 10 December to 1 January, where this report first gave 12 December to 6
+January. The paragraphs on its season, the year counts and the season chart have been redone.*
+
 **Feeder cattle** reads 2 of 3. Its hedging program turned bullish with the CFTC report of
 1 December, crossing the midpoint of its six-month range a week after it had crossed the other
 way, as [the latest Hedgers' Ledger](/2026/12/05/hedgers-ledger/) recorded. At 0.56 of the range it
 sits only just above the line. Its curve is at a premium: January settled at 323.90 cents a pound
 on 4 December, March at 320.15 and May at 317.40, so the market pays more for feeder cattle now
 than for delivery in spring, which is how a shortage in the present is priced. The season reads
-neutral, and the desk's next seasonal window for feeders opens on 13 May.
+neutral, and the desk's next seasonal window for feeders opens on 21 May.
 
 The prices have come off the top. January feeders are 10 per cent below their April high of 361.35
 and 8 per cent above the 301.03 they touched on 2 September. They fell 7 per cent between 29
@@ -133,24 +138,22 @@ February at 221.18 and April at 224.08.
   <figcaption>Live cattle, February 2027 contract · daily · six months to 4 December 2026 · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; February–April spread · CME via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
-The season is the third light, and it turns on next Saturday. From 12 December to 3 January the
-dashboard's seasonal curves for live cattle point up: three of the four from the first day, all
-four from about 18 December. Measured on the roll-adjusted front month, live cattle rose over that
-window in 14 of the last 15 years, by 4.1 per cent on average; the exception, 2022, was flat. Over
-all 25 years in the data it rose in 23, and the one sharp fall came in 2003, when the first
-American case of mad cow disease was announced on 23 December.
+The season is the third light, and it turns on Thursday. From 10 December to 1 January the
+dashboard's seasonal curves for live cattle point up: the averages of the last 15 and 25 years have
+their low on 9 December, those of the last 5 and 10 had theirs in November. Measured on the
+roll-adjusted front month, live cattle rose over that window in each of the last 15 years, by 4.5 per
+cent on average. Over all 25 years in the data it rose in 24, and the one fall, of 19 per cent, came in
+2003, when the first American case of mad cow disease was announced on 23 December.
 
 <figure class="board">
   <img src="{{ page.cards }}/live_cattle_season.webp" width="1200" height="760" loading="lazy"
-       alt="Line chart of four seasonal curves for live cattle futures from 1 November to 31 January, averaging the last 5, 10, 15 and 25 years, each set to 100 on 12 December. In November the curves drift between about 98 and 101.5. From 12 December to 3 January, shaded, all four rise, to between about 101.7 and 103.6 by 3 January, and they keep rising into late January, ending between 103.2 and 104.8.">
-  <figcaption>Live cattle, roll-adjusted continuous front month · average year over 5, 10, 15 and 25 years, rebased to 100 on 12 December · shaded: 12 December to 3 January, where at least three of the four curves rise · CME via Yahoo Finance · ChartHorizon</figcaption>
+       alt="Line chart of four seasonal curves for live cattle futures from 1 November to 31 January, averaging the last 5, 10, 15 and 25 years, each set to 100 on 9 December. In November the curves drift between about 98.5 and 102.5. From 10 December to 1 January, shaded, all four rise, to between about 102.6 and 104.5 by 1 January. They move sideways in the first half of January and rise again after it, ending the month between 103.7 and 105.4.">
+  <figcaption>Live cattle, roll-adjusted continuous front month · average year over 5, 10, 15 and 25 years, rebased to 100 on 9 December · shaded: the dashboard's bullish season, 10 December to 1 January · CME via Yahoo Finance · ChartHorizon</figcaption>
 </figure>
 
-On the board the season reads bullish from 12 December to 6 January, the last days carried by the
-desk's rule that a season stays on briefly after its curves stop agreeing. Until this week it
-would not have counted at all: the rise is about a fifth of the curves' range over a whole year,
+Until this week the season would not have counted on the board at all: the rise is about a fifth of the curves' range over a whole year,
 and the desk asked for a quarter. It now asks for a fifth, a change made for all 39 markets on the
-board, not for this one. With the season on, live cattle reads 1 of 3 from 12 December, with the
+board, not for this one. With the season on, live cattle reads 1 of 3 from 10 December, with the
 hedgers and the season for it and the curve against. A tendency this regular is a permission, not
 a promise, and 2003 is the reminder.
 
@@ -164,8 +167,8 @@ which is the hint that it may have.
 At the border, each port that reopens adds a stream of feeder cattle, and an infested animal found
 at any of them would close it under the department's import rules. The screwworm is a pest of warm
 weather, so winter slows it; spring will show whether the sterile flies released against it have
-held the line. On the desk, live cattle's season reads bullish from 12 December to 6 January, and
-the seasonal window for feeders opens in mid-May.
+held the line. On the desk, live cattle's season reads bullish from 10 December to 1 January, and
+the seasonal window for feeders opens in the second half of May.
 
 *Small Print starts from a public statistic that has moved further than it has in years, rather
 than from the week's headlines, and comes back to the desk's own markets where one of them is

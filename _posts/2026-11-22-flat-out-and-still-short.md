@@ -2,6 +2,7 @@
 layout: post
 title: "Flat Out and Still Short"
 date: 2026-11-22 08:00:00 +0100
+last_modified_at: 2026-12-25 19:30:00 +0100
 edition: "Small Print"
 category: small-print
 subtitle: "American refineries are running harder than in any November since 1998, yet the country holds less diesel for the time of year than in any November on record, and the reserve behind it is at its lowest since 1982."
@@ -127,6 +128,10 @@ time the IEA expects a surplus.
 
 ## The desk's read
 
+*Updated 25 December 2026: the dashboard now dates a bearish season from the top of its average
+paths to their low. The bearish windows for the three oil contracts below follow the new dates; WTI's ends on 27
+November, where this report first had it run into the second week of December.*
+
 The desk does not carry the heating oil contract, so its read is on the markets around it.
 **WTI crude** is the one where the hedgers moved: in the CFTC report of 17 November its
 producers and merchants were net long 385,227 contracts, a three-year high and a new entry in
@@ -137,8 +142,8 @@ curve at a premium too, but its hedging program reads bearish.
 
 All three curves price prompt barrels above later ones, which is what a market short of supply
 now, rather than later, looks like. None of the three is a full hand, though. The season, the one
-light that can be read in advance, points down on all three until the second week of December
-(8 December for WTI, 9 for RBOB, 10 for Brent).
+light that can be read in advance, points down on all three: until 27 November for WTI, 7 December
+for RBOB and 9 December for Brent.
 
 ## What could move it next
 
@@ -153,8 +158,8 @@ Abroad, the two things to watch are whether Europe releases its emergency diesel
 quickly Russian refineries come back after the drone attacks. Both bear on how hard the export
 market keeps pulling on Gulf Coast refineries, and on whether Washington adds cargoes of its own.
 At home, the last of the reserve's exchange deliveries run through December, and the 216 million
-barrels owed back begin in early 2027. The desk's seasonal windows for crude and gasoline turn in
-the second week of December.
+barrels owed back begin in early 2027. The desk's seasonal windows turn bullish in December:
+gasoline's on the 8th, WTI's on the 10th and Brent's on the 19th.
 
 *Small Print is a new, occasional report. It starts from a public statistic that has moved
 further than it has in years, rather than from the week's headlines, and comes back to the
