@@ -2,8 +2,9 @@
 layout: post
 title: "Two Good Days"
 date: 2026-12-19 06:30:00 +0100
+last_modified_at: 2026-12-25 18:30:00 +0100
 subtitle: "The S&P 500 closed in a correction on Tuesday and won it back in two days, as chip stocks had their best two days since 2002; oil returned to $90 on attacks in the Gulf, while bond yields and the dollar rose and gold fell."
-sources: "Prices through the 18 December settlement · Treasury par yields through 18 December · COT through the 16 December report · seasonal windows from the dashboard's data of 18 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
+sources: "Prices through the 18 December settlement · Treasury par yields through 18 December · COT through the 16 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-19-two-good-days/cards
 image: /assets/posts/2026-12-19-two-good-days/title.jpg
 image_alt: "Title card: a trading floor, with the PHLX Semiconductor index since October drawn across it, falling into late November and jumping at the end"
@@ -155,15 +156,15 @@ US naval blockade cuts its oil revenue.
 A week ago Brent fell 7.5 per cent after Israel's parliament voted in a new prime minister, and
 what came out of the price was the expectation of escalation. The government in Jerusalem changed;
 the attacks in the Gulf did not stop. The desk's three lights now read bullish for both crude
-contracts: for WTI since Monday 14 December, after the fall that [Dealt on the Way
-Down](/2026/12/13/dealt-on-the-way-down/) described, and for Brent since Friday, when its seasonal
-window opened beside a bullish hedging light and a curve at a premium. The WTI window runs to 7
-January, Brent's to 5 January.
+contracts: for WTI since Thursday 10 December, the day before the worst of the fall that [Dealt on
+the Way Down](/2026/12/13/dealt-on-the-way-down/) described, and for Brent from today, Saturday, when
+its seasonal window opens beside a bullish hedging light and a curve at a premium. The WTI window runs
+to 14 January, Brent's to 7 March.
 
 Natural gas went the other way. January gas lost 10.1 per cent, to $3.571, 7.4 per cent of it on
 Thursday, on near-record output, storage above its five-year average and forecasts that turned
 milder for the rest of December and into January, as Reuters and Bloomberg reported. Its seasonal
-light is bearish until 2 January. Heating oil and gasoline rose about 4 per cent each.
+light is bearish until 3 January. Heating oil and gasoline rose about 4 per cent each.
 
 ---
 
@@ -188,14 +189,24 @@ stand at their highest in about two and three-quarter years. March coffee rose 4
 
 ## What comes next
 
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. The windows in this section, its chart and the lines on the oil and gas seasons further up
+follow the new dates. The largest changes: Brent's bullish window opens on 19 December, not on the
+18th, and runs to 7 March, not to 5 January; WTI's runs from 10 December to 14 January, not from the
+13th to the 7th; platinum's ends on 26 December, not on 1 January; and the pound's opens on 23
+December, not on 1 January.*
+
 <figure class="board">
   <img src="{{ page.cards }}/seasons.webp" width="1200" height="1040" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 30 November 2026 to 24 January 2027, with the week of 21 to 25 December shaded. Bullish windows: WTI crude from 13 December to 7 January, Brent crude from 18 December to 5 January, live cattle to 6 January, corn to 30 January, cotton to 27 January, copper to 19 January. Cocoa's bullish window ends on 20 December, silver's on 26 December, the Swiss franc's on 30 December and platinum's on 1 January. Bullish windows open for the Australian dollar on 23 December, the Canadian dollar on 24 December, soybeans on 25 December and the British pound on 1 January. Natural gas is in a bearish window until 2 January.">
-  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · computed on the data of 18 December 2026 · ChartHorizon</figcaption>
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 30 November 2026 to 24 January 2027, with the week of 21 to 25 December shaded. Bullish windows: WTI crude from 10 December to 14 January, Brent crude from 19 December to 7 March, live cattle from 10 December to 1 January, corn to 1 February, cotton and copper to 20 January. Cocoa's bullish window ends on 18 December and reopens on 30 December. Platinum's ends on 26 December, silver's on 27 December and the Swiss franc's on 30 December. Bullish windows open for the Australian dollar on 19 December, the Canadian dollar and soybeans on 20 December and the British pound on 23 December. Natural gas is in a bearish window until 3 January.">
+  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree, dated from the low of the curves to their top, bearish ones from top to low · recomputed on 25 December 2026 · ChartHorizon</figcaption>
 </figure>
 
 **Monday 21 December.** The Bank of Japan's new rate takes effect, and China sets its loan prime
-rates. Cocoa's bullish seasonal window closed on Sunday.
+rates. Four bullish seasonal windows opened over the weekend: Brent's and the Australian dollar's on
+Saturday, the Canadian dollar's and the one for soybeans on Sunday. The Australian dollar's hedging
+light turned bearish in the report of 16 December, and its curve trades at a premium; the Canadian
+dollar's hedging light turned bullish this week. Cocoa's bullish window closed on Friday.
 
 **Tuesday 22 December.** The Conference Board's index of consumer confidence, final UK figures for
 growth in the third quarter, and the minutes of the Reserve Bank of Australia's December meeting.
@@ -204,21 +215,19 @@ growth in the third quarter, and the minutes of the Reserve Bank of Australia's 
 estimate of growth in the third quarter, durable goods orders, and personal income and spending for
 November, with the PCE price index, the Fed's preferred measure of inflation, forecast to rise 0.1
 per cent on the month after 0.3. The ECB's increase takes effect. The CFTC, which began publishing
-twice a week this week, is due to report positions as of Monday. The Australian dollar's bullish
-seasonal window opens; its hedging light turned bearish in the report of 16 December, and its curve
-trades at a premium.
+twice a week this week, is due to report positions as of Monday. The pound's bullish seasonal window
+opens.
 
 **Thursday 24 December.** Christmas Eve: US stock markets close early, and most futures markets
-with them. The Canadian dollar's bullish window opens, beside a hedging light that turned bullish
-this week.
+with them.
 
 **Friday 25 December.** Christmas Day. US and most European markets are closed, and the CFTC lists
-no release. The soybean window opens, and silver's bullish window closes after Saturday.
+no release. Platinum's bullish window closes after Saturday, silver's after Sunday.
 
-Over the turn of the year the Swiss franc's bullish window ends on 30 December and platinum's on 1
-January, when the pound's opens; gas's bearish window ends on 2 January, Brent's bullish one on 5
-January and WTI's on 7 January. The US–China tariff truce runs out on 10 January, and the Fed meets
-on 26 and 27 January.
+Over the turn of the year the Swiss franc's bullish window ends on 30 December, when cocoa's opens
+again, and live cattle's on 1 January; gas's bearish window ends on 3 January and WTI's bullish one on
+14 January, while Brent's runs to 7 March. The US–China tariff truce runs out on 10 January, and the
+Fed meets on 26 and 27 January.
 
 ---
 

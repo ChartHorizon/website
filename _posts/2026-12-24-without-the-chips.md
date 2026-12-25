@@ -2,8 +2,9 @@
 layout: post
 title: "Without the Chips"
 date: 2026-12-24 07:30:00 +0100
+last_modified_at: 2026-12-25 18:30:00 +0100
 subtitle: "The S&P 500 rose 1.1 per cent in three days before Christmas while chip stocks lost 3.6 per cent to a new export bill; oil jumped and fell back, gold slipped, and core inflation reached 3.4 per cent."
-sources: "Prices through the 23 December settlement, so without Thursday's short session · Treasury par yields through 23 December · COT through the 21 December report · seasonal windows from the dashboard's data of 23 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, BEA, Census Bureau, EIA, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
+sources: "Prices through the 23 December settlement, so without Thursday's short session · Treasury par yields through 23 December · COT through the 21 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, BEA, Census Bureau, EIA, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-24-without-the-chips/cards
 image: /assets/posts/2026-12-24-without-the-chips/title.jpg
 image_alt: "Title card: the facade of an exchange, with the S&P 500 since October drawn across it, falling into November and mid-December and recovering part of the way"
@@ -102,8 +103,8 @@ barrels in the week to 18 December, where analysts polled by Reuters had expecte
 the three days Brent and WTI each gained 0.7 per cent, to $90.65 and $81.29.
 
 One of the desk's lights changed. In the CFTC report of 21 December the hedging light for Brent
-turned bearish, so Brent, which had all three lights bullish on Friday, no longer has. WTI
-keeps all three. February natural gas rose 2.2 per cent; storage fell by 101 billion cubic feet in the
+turned bearish, so Brent, which had all three lights bullish from Saturday, when its season
+opened, no longer has. WTI keeps all three. February natural gas rose 2.2 per cent; storage fell by 101 billion cubic feet in the
 week to 18 December and is still 227 billion above its five-year average.
 
 ---
@@ -127,34 +128,40 @@ $5,730 a tonne, with the outlook for Ecuador's crop worsening, but its hedging l
 
 ## What comes next
 
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. The windows in this section, its chart and the sentence on Brent's three lights further up
+follow the new dates. The largest changes: Brent's bullish window runs to 7 March, not to 5 January;
+WTI's ends on 14 January, not on the 7th; platinum's ends on 26 December, not on 1 January.*
+
 <figure class="board">
   <img src="{{ page.cards }}/seasons.webp" width="1200" height="1040" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude from 13 December to 7 January, Brent crude from 18 December to 5 January and again from 16 January, gasoline from 12 December to 3 March, live cattle to 6 January, corn to 30 January, cotton to 27 January, copper to 19 January. Silver's window ends on 26 December and reopens on 19 January, the Swiss franc's ends on 30 December, platinum's on 1 January, reopening on 23 January. The Australian dollar's opened on 23 December, the Canadian dollar's opens on 24 December, soybeans' on 25 December, the British pound's on 1 January and cocoa's on 5 January. Natural gas is in a bearish window until 2 January.">
-  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · computed on the data of 23 December 2026 · ChartHorizon</figcaption>
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude from 10 December to 14 January, Brent crude from 19 December to 7 March, gasoline from 8 December to 4 March, live cattle from 10 December to 1 January, corn to 1 February, cotton and copper to 20 January. Platinum's window ends on 26 December and reopens on 17 January, silver's ends on 27 December and reopens on 10 January, the Swiss franc's ends on 30 December, the day cocoa's opens. The Australian dollar's opened on 19 December and runs to 12 January, the Canadian dollar's and soybeans' on 20 December, to 7 and 14 January, and the British pound's on 23 December, to 1 February. Natural gas is in a bearish window until 3 January.">
+  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree, dated from the low of the curves to their top, bearish ones from top to low · recomputed on 25 December 2026 · ChartHorizon</figcaption>
 </figure>
 
 **Thursday 24 December.** US stocks close at 1 p.m. in New York, and Brent settles an hour early.
-The Canadian dollar's bullish seasonal window opens, beside a bullish hedging light. US markets are
-closed on Friday, when the window for soybeans opens; silver's closes after Saturday.
+US markets are closed on Friday. Platinum's bullish seasonal window ends on Saturday, which takes away
+one of platinum's three lights, and silver's ends on Sunday. Three others have just opened: the Canadian
+dollar's, beside a bullish hedging light, and the one for soybeans last Sunday, and the pound's on
+Wednesday.
 
 **Monday 28 December.** US markets reopen. London stays closed for the Boxing Day holiday.
 
 **Wednesday 30 December.** The Fed publishes the minutes of its meeting of 8 and 9 December, when it raised
 rates to a range of 4 to 4.25 per cent. They should show how much support there is for moving again in January.
 The CFTC's next positioning report and the EIA's weekly oil figures are due the same day. The Swiss
-franc's bullish window ends.
+franc's bullish window ends and cocoa's opens.
 
 **Thursday 31 December.** China's official purchasing managers' indices for December, and US gas
 storage. US stock markets keep normal hours.
 
 **Friday 1 January.** Markets are closed. By StockAnalysis's count it is also the last day
 for a veto of the chip bill. A veto may only delay it: Democrats, who take control of Congress on 3
-January, have said they would pass it again. The pound's bullish window opens and platinum's
-ends, which would take away one of platinum's three lights.
+January, have said they would pass it again. Live cattle's bullish window ends.
 
-In the days after, gas's bearish window ends on 2 January, cocoa's bullish one opens on 5 January,
-the day Brent's ends, and WTI's ends on 7 January. The December employment report is due on 8
-January and consumer prices on the 13th.
+In the days after, gas's bearish window ends on 3 January, and the bullish ones for the Canadian dollar
+on 7 January, the Australian dollar on 12 January and WTI on 14 January. Brent's runs to 7 March. The
+December employment report is due on 8 January and consumer prices on the 13th.
 
 ---
 
