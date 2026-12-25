@@ -60,8 +60,8 @@ per cent over the last five years, 7.4 over ten, 4.0 over fifteen and 3.4 over a
 The switch from the January to the February contract falls inside the window, but taking the
 overnight gap at each switch out of the count turns only one year, 2000, from a rise into a fall.
 
-The season's end is not the high of WTI's average year. That comes on 3 July on the ten-, fifteen-
-and 26-year averages and on 21 June on the five-year one. Between the two the dashboard shows 24
+The season's end is not the high of WTI's average year. That comes on 3 July on the ten- and
+fifteen-year averages and the one over all 25 complete years, and on 21 June on the five-year one. Between the two the dashboard shows 24
 neutral days, a second bullish window from 8 February to 7 March, and then another 118 neutral days.
 Holding from the close on 18 December to the close on 3 July would have paid in 18 of the 26 years,
 by a median 15 per cent before the monthly switches from one contract to the next. In 11 of the 26

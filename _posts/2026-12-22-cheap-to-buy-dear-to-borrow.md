@@ -76,7 +76,7 @@ the five-year line stands at 103.2 on 26 December, not at 112.4. The end of the 
 year too. Leave it out, and the averages keep rising into January.
 
 As the averages stand, the season ends at the high of platinum's average calendar year: 26 December
-over five, ten and fifteen years and 28 December over all twenty-four. There is no later high in the
+over five, ten and fifteen years and 28 December over all twenty with a complete record. There is no later high in the
 year to hold on for. The higher levels the chart shows in late January belong to the next bullish
 window, which opens on 17 January, after 21 neutral days.
 
