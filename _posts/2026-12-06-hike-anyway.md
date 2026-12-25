@@ -2,7 +2,7 @@
 layout: post
 title: "Hike Anyway"
 date: 2026-12-06 15:30:00 +0100
-last_modified_at: 2026-12-25 18:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 subtitle: "Payrolls fell for the first time since July and the futures market still gives Wednesday's Fed increase better than nine chances in ten; the S&P 500 ended the week where it began, and gold stopped trading with the shares."
 sources: "Prices through the 4 December settlement · Treasury par yields through 3 December, Friday's from press reports · COT through the 1 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, US Treasury, CFTC, Bureau of Labor Statistics, EIA, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-06-hike-anyway/cards
@@ -115,13 +115,13 @@ to its worst week since June 2022 and on Saturday touched $40,782 on Bitstamp, i
 January 2024, before recovering to about $46,000 by Sunday afternoon. March silver rose 5.5 per cent, to $46.12. Measured from their November highs to
 their lows of 25 November, gold has now won back 45 per cent of its fall and silver 48.
 
-The CFTC's report of 1 December found the producers and merchants who hedge gold net short only
-545 contracts, the least since January 2014, and their gross short of 13,231 contracts the
-smallest since this breakdown of the data began in 2006. The money managers were net long 92,294,
-down from 101,411 a week earlier. Those positions date from Tuesday, gold's worst day of the week, so the
+The CFTC's report of 1 December found the producers and merchants who hedge gold net short only 545
+contracts, the least since January 2014, and their gross short of 13,231 contracts the smallest
+since this breakdown of the data began in 2006. The money managers were net long 92,294, down from
+101,411 a week earlier. Those positions date from Tuesday, gold's worst day of the week, so the
 report due on Friday is the first to show who bought Wednesday's and Thursday's rise. The
-dashboard's hedging light for gold is bullish, and silver's seasonal window, open since 28
-November, runs until 27 December.
+dashboard's hedging light for gold is bullish, and silver's seasonal window, open since 26 November,
+runs until 26 January.
 
 ---
 
@@ -161,50 +161,51 @@ behind that market, and the thinnest October feedlot placements since 1996.
 
 ## What comes next
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. The windows in this section, its chart and the end of silver's window further up follow the
-new dates. The largest changes: WTI's bullish window opens on 10 December, not on the 13th, and runs to
-14 January; the S&P 500's closes after 8 December, not after the 6th; cotton's opens on 7 December, not
-on the 16th; and the euro and the pound no longer have a window that ends this week.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Seasons that came only a little more often than usual are weak:
+the chart hatches them, and they do not count as a light. The windows in this section, its chart and
+the dates of silver's window further up follow the new reading. The largest changes: WTI, Brent and
+gasoline all turn bullish on 13 December, and WTI's window runs to 7 March, not to 7 January; the
+S&P 500's closed on 2 December, not on the 6th; cotton's has been open since 22 November; and corn
+has no window before January.*
 
 <figure class="board">
-  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1000" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 16 November 2026 to 10 January 2027, with the week of 7 to 11 December shaded. Bullish windows end: 30-year bond on 7 December, S&amp;P 500 and Nasdaq 100 on 8 December (open since 12 and 4 October), Dow and New Zealand dollar on 13 December. Bearish windows end: WTI crude on 27 November, gasoline on 7 December, Brent on 9 December. Bullish windows then open: cotton on 7 December, gasoline on 8 December, corn on 9 December, platinum on 9 December to 26 December, WTI on 10 December to 14 January, live cattle on 10 December to 1 January, Brent on 19 December to 7 March. Silver's bullish window runs from 28 November to 27 December.">
-  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree, dated from the low of the curves to their top, bearish ones from top to low · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1060" loading="lazy"
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 16 November 2026 to 10 January 2027, with the week of 7 to 11 December shaded. Bearish windows end for WTI crude and gasoline on 11 December and for Brent on 12 December, and bullish ones open for all three on 13 December, to 7 or 8 March. Other bullish windows: live cattle from 10 December to 1 January, cotton from 22 November to 20 January, gold from 17 December to 24 February, silver from 26 November to 26 January, the S&amp;P 500 to 2 December, the British pound from 23 November to 14 December and the New Zealand dollar from 23 November to 13 December and again from 23 December. The Canadian dollar has a bearish window from 6 to 19 December, the pound one from 15 to 23 December. Hatched as weak: Nasdaq 100 from 21 November to 8 December, Dow from 21 November to 2 December, 30-year bond from 14 November to 15 December.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
 </figure>
 
-**Monday 7 December.** The dashboard's bullish seasonal window for cotton opens. The one for the
-30-year bond closes after Monday, as does the bearish window for gasoline.
+**Monday 7 December.** The dashboard's bullish seasonal window for the S&P 500, open since 3
+October, closed last Wednesday; the Nasdaq 100's, until Tuesday, is a weak one. Without the season,
+both stock index contracts are left with two lights, both bearish: commercial traders added to their
+net short in the S&P 500 contract, to 83,684 contracts in the report of 1 December, and both futures
+curves trade at a discount. A bearish window for the Canadian dollar opened on Sunday.
 
-**Tuesday 8 December.** The Reserve Bank of Australia decides, the Treasury auctions ten-year
-notes, and gasoline's bullish window opens. The seasonal windows for the S&P 500 and the Nasdaq 100,
-open since 12 and 4 October, close after Tuesday. Without the season, both stock index contracts are
-left with two lights, both bearish: commercial traders added to their net short in the S&P 500
-contract, to 83,684 contracts in the report of 1 December, and both futures curves trade at a
-discount.
+**Tuesday 8 December.** The Reserve Bank of Australia decides, and the Treasury auctions ten-year
+notes.
 
 **Wednesday 9 December.** The Bank of Canada at 9:45 in New York, where most economists polled
 expect an increase from 2.50 per cent; then the Fed at 2 p.m., with new projections and Kevin
-Warsh's press conference. The quarter point is priced. What is not is how many more the
-projections show for 2027, and whether a committee that raises rates into a falling payroll count
-says what would make it stop. The same day Nvidia's extra five days run out, and Broadcom and
-Adobe report after the close. The bullish seasonal windows for corn and platinum open, and Brent's
-bearish one closes after Wednesday.
+Warsh's press conference. The quarter point is priced. What is not is how many more the projections
+show for 2027, and whether a committee that raises rates into a falling payroll count says what
+would make it stop. The same day Nvidia's extra five days run out, and Broadcom and Adobe report
+after the close.
 
-**Thursday 10 December.** November's consumer prices, the first since October's hot report.
-The Swiss National Bank decides, with its rate at zero, and the US Department of Agriculture
-publishes its monthly supply and demand estimates, the next word on cotton and corn. The Treasury
-auctions thirty-year bonds. The bullish seasonal windows for WTI and live cattle open. WTI's hedging
-light is already bullish and its curve trades at a premium, so if both hold, the season gives it all
-three lights from Thursday.
+**Thursday 10 December.** November's consumer prices, the first since October's hot report. The
+Swiss National Bank decides, with its rate at zero, and the US Department of Agriculture publishes
+its monthly supply and demand estimates, the next word on cotton and corn. The Treasury auctions
+thirty-year bonds. The bullish seasonal window for live cattle opens.
 
 **Friday 11 December.** The CFTC's report of positions on 8 December, the first to cover gold's
-rise, payroll day and bitcoin's fall.
+rise, payroll day and bitcoin's fall. The bearish seasonal windows for WTI and gasoline close after
+Friday.
 
-**The weekend after.** The bullish windows for the Dow and the New Zealand dollar close after Sunday 13
-December. Brent is the last of the three oil contracts to turn: its bullish window opens on 19 December,
-after gasoline's and WTI's. The Bank of Japan meets on 17 and 18 December, with an
-increase about 80 per cent priced, Bloomberg reported.
+**The weekend after.** Brent's bearish window closes after Saturday, and on Sunday 13 December
+bullish ones open for WTI, Brent and gasoline. WTI's hedging light is already bullish and its curve
+trades at a premium, so if both hold, the season would give it all three lights from Monday 14
+December. The bullish windows for the New Zealand dollar and the pound close after Sunday and
+Monday. The Bank of Japan meets on 17 and 18 December, with an increase about 80 per cent priced,
+Bloomberg reported.
 
 ---
 

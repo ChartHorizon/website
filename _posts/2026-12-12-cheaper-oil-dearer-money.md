@@ -2,7 +2,7 @@
 layout: post
 title: "Cheaper Oil, Dearer Money"
 date: 2026-12-12 22:00:00 +0100
-last_modified_at: 2026-12-25 18:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 subtitle: "Oil lost 7 per cent after Israel changed prime minister, inflation came in as forecast and long Treasury yields fell, yet the S&P 500 dropped 3.2 per cent; the Fed raised rates, and three more central banks are expected to follow next week."
 sources: "Prices through the 11 December settlement · Treasury par yields through 11 December · COT through the 8 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, US Treasury, CFTC, Bureau of Labor Statistics, IEA, EIA, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-12-cheaper-oil-dearer-money/cards
@@ -133,8 +133,8 @@ week and 12.4 per cent in two, to $3.22 a gallon, and January gasoline 4.4 per c
 rose between 8 and 15 per cent on Friday, Yahoo Finance reported. Natural gas went the other way:
 the January contract rose 10.8 per cent, to $3.97, after Thursday's close at its highest since 13
 October, on forecasts of colder weather across the country from 18 to 22 December from Commodity
-Weather Group, as FXEmpire reported them. The dashboard's seasonal light for gas is bearish until 3
-January.
+Weather Group, as FXEmpire reported them. The dashboard shows a bearish season for gas until 1
+January, but a weak one that does not count as a light.
 
 The CFTC's report of 8 December, which records positions on Tuesday, before most of the fall,
 found commercial traders in WTI net long 385,449 contracts, near the top of their three-year
@@ -167,50 +167,51 @@ September, and February lean hogs 3.0 per cent. March cocoa fell 5.6 per cent an
 
 ## What comes next
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. The windows in this section, its chart, the line on gas further up and the one on WTI in
-the closing section follow the new dates. The largest changes: the bullish windows for cotton,
-gasoline, corn, WTI and live cattle opened between 7 and 10 December, not between the 12th and the 16th;
-WTI's runs to 14 January, not to the 7th; Brent's opens on 19 December, not on the 18th; and Class III
-milk no longer has a bearish window.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Seasons that came only a little more often than usual are weak:
+the chart hatches them, and they do not count as a light. The windows in this section, its chart and
+the line on gas further up follow the new reading. The largest changes: Brent turns bullish on 13
+December together with WTI, not on the 18th, and both windows run to 7 March; cotton's has been open
+since 22 November, corn's opens on 14 January; Class III milk's bearish window runs to 19 December,
+not to the 14th; and gold and copper have bullish windows that open this week.*
 
 <figure class="board">
-  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1100" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 23 November 2026 to 17 January 2027, with the week of 14 to 18 December shaded. Bullish windows opened in the week before: cotton on 7 December, gasoline on 8 December, corn and platinum on 9 December, WTI crude and live cattle on 10 December. Windows that close after 18 December: the bearish ones for soybean oil and sugar and the bullish one for cocoa. Bullish windows open for Brent crude and the Australian dollar on 19 December and for the Canadian dollar and soybeans on 20 December. Natural gas is in a bearish window from 29 November to 3 January. Platinum's bullish window runs to 26 December, silver's to 27 December, the Swiss franc's to 30 December, live cattle's to 1 January, WTI's to 14 January and copper's to 20 January.">
-  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree, dated from the low of the curves to their top, bearish ones from top to low · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1240" loading="lazy"
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 23 November 2026 to 17 January 2027, with the week of 14 to 18 December shaded. Bullish windows open on 13 December for WTI crude, Brent crude and gasoline, to 7 or 8 March, on 16 December for copper, to 13 January, on 17 December for gold, to 24 February, on 20 December for soybeans, to 8 March, and on 14 January for corn. Already open are live cattle to 1 January, cotton to 20 January, silver to 26 January, the Swiss franc to 30 December, cocoa to 18 December and the British pound to 14 December. Bearish windows: Class III milk and the Canadian dollar to 19 December, the pound from 15 to 23 December, the dollar index from 20 December to 1 January. Hatched as weak: natural gas, bearish to 1 January, soybean oil to 11 December, sugar to 18 December, platinum, bullish to 26 December, and the Australian dollar, bullish from 19 December.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
 </figure>
 
-**Monday 14 December.** Six bullish seasonal windows are new since a week ago: cotton's opened last
-Monday, gasoline's on Tuesday, corn's and platinum's on Wednesday, WTI's and live cattle's on Thursday.
-For WTI it is the third light. Its hedging light is bullish and its curve trades at a premium, January
-over February, so all three of the desk's lights for WTI have read bullish since Thursday, in a week in
-which it lost 7 per cent. Canada publishes November consumer prices, Oracle reports after the close, and the G20
-leaders meet in Miami on Monday and Tuesday, where President Trump is due to see Xi Jinping with
-their tariff truce set to run out on 10 January.
+**Monday 14 December.** Bullish seasonal windows open on Sunday for WTI, Brent and gasoline. For WTI
+and Brent it is the third light. WTI's hedging light is bullish and its curve trades at a premium,
+January over February, and Brent's hedging light turned bullish in the report of 8 December beside a
+premium of its own. If they hold, all three of the desk's lights read bullish for both crude
+contracts from Monday, after a week in which WTI lost 7 per cent. Canada publishes November consumer
+prices, Oracle reports after the close, and the G20 leaders meet in Miami on Monday and Tuesday,
+where President Trump is due to see Xi Jinping with their tariff truce set to run out on 10 January.
+The pound's bullish window closes after Monday, and a bearish one follows until 23 December.
 
 **Tuesday 15 December.** US producer prices for November, forecast to fall 0.1 per cent with the
 core up 0.2; the New York Fed's manufacturing survey; China's November activity data; UK labour
 figures.
 
-**Wednesday 16 December.** US retail sales for November, forecast flat, and industrial
-production; the first flash purchasing managers' surveys for December; UK consumer prices, which
-forecasts put between 3.7 and 3.9 per cent.
+**Wednesday 16 December.** US retail sales for November, forecast flat, and industrial production;
+the first flash purchasing managers' surveys for December; UK consumer prices, which forecasts put
+between 3.7 and 3.9 per cent. Copper's bullish seasonal window opens.
 
-**Thursday 17 December.** Three central banks before New York opens. The Bank of England is
-expected to raise Bank Rate from 4 to 4.25 per cent, and the European Central Bank its deposit rate
-from 2.5 to 2.75 per cent, its third increase this year; Norges Bank is expected to hold. In the
-afternoon, US housing starts and the Philadelphia Fed's survey.
+**Thursday 17 December.** Three central banks before New York opens. The Bank of England is expected
+to raise Bank Rate from 4 to 4.25 per cent, and the European Central Bank its deposit rate from 2.5
+to 2.75 per cent, its third increase this year; Norges Bank is expected to hold. In the afternoon,
+US housing starts and the Philadelphia Fed's survey. Gold's bullish seasonal window opens, beside a
+bullish hedging light and a curve at a discount.
 
-**Friday 18 December.** The Bank of Japan, after Japan's November consumer prices: all 70
-economists in a Reuters poll expect an increase from 1.25 to 1.5 per cent. The December stock
-index futures and options expire. The CFTC's report of positions on 15 December is the first to
-include this Thursday and Friday. The bearish seasonal windows for soybean oil and sugar close after
-Friday, as does cocoa's bullish one.
+**Friday 18 December.** The Bank of Japan, after Japan's November consumer prices: all 70 economists
+in a Reuters poll expect an increase from 1.25 to 1.5 per cent. The December stock index futures and
+options expire. The CFTC's report of positions on 15 December is the first to include this Thursday
+and Friday. Cocoa's bullish seasonal window closes after Friday.
 
-**The weekend after.** Brent's bullish seasonal window opens on Saturday 19 December, and with its
-hedging light bullish and its curve at a premium, Brent too would have three bullish lights. The
-Australian dollar's opens the same day, those for the Canadian dollar and soybeans on Sunday.
-November's PCE inflation figures follow on 23 December.
+**The weekend after.** The bearish seasonal windows for the Canadian dollar and Class III milk close
+after Saturday 19 December. On Sunday a bullish one opens for soybeans and a bearish one for the
+dollar index. November's PCE inflation figures follow on 23 December.
 
 ---
 
@@ -225,8 +226,8 @@ the gap between them is the narrowest of the year. Shares fell anyway, and broad
 small companies as well as the chip makers.
 
 Next week the Bank of England, the European Central Bank and the Bank of Japan are expected to
-tighten as well, the Bank of Japan with the yen at 161 to the dollar. In oil, the desk's own
-lights point the other way from the week's tape: WTI's seasonal window opened on Thursday, beside a
-hedging light and a curve that stayed bullish through the fall. Whether the risk that came out of
-the price stays out is a question for Israel's new government and for the strait, not for the
-season.
+tighten as well, the Bank of Japan with the yen at 161 to the dollar. In oil, the desk's own lights
+point the other way from the week's tape: the seasonal windows for WTI and Brent open on Sunday, for
+WTI beside a hedging light and a curve that stayed bullish through the fall. Whether the risk that
+came out of the price stays out is a question for Israel's new government and for the strait, not
+for the season.

@@ -2,7 +2,7 @@
 layout: post
 title: "Without the Chips"
 date: 2026-12-24 07:30:00 +0100
-last_modified_at: 2026-12-25 18:30:00 +0100
+last_modified_at: 2026-12-25 21:39:00 +0100
 subtitle: "The S&P 500 rose 1.1 per cent in three days before Christmas while chip stocks lost 3.6 per cent to a new export bill; oil jumped and fell back, gold slipped, and core inflation reached 3.4 per cent."
 sources: "Prices through the 23 December settlement, so without Thursday's short session · Treasury par yields through 23 December · COT through the 21 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, BEA, Census Bureau, EIA, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-24-without-the-chips/cards
@@ -103,22 +103,23 @@ barrels in the week to 18 December, where analysts polled by Reuters had expecte
 the three days Brent and WTI each gained 0.7 per cent, to $90.65 and $81.29.
 
 One of the desk's lights changed. In the CFTC report of 21 December the hedging light for Brent
-turned bearish, so Brent, which had all three lights bullish from Saturday, when its season
-opened, no longer has. WTI keeps all three. February natural gas rose 2.2 per cent; storage fell by 101 billion cubic feet in the
-week to 18 December and is still 227 billion above its five-year average.
+turned bearish, so Brent, which had all three lights bullish since Monday 14 December, no longer
+has. WTI keeps all three. February natural gas rose 2.2 per cent; storage fell by 101 billion cubic
+feet in the week to 18 December and is still 227 billion above its five-year average.
 
 ---
 
 ## Gold down, platinum up
 
 February gold settled on Tuesday at $3,607.30, its lowest since 25 November, and ended Wednesday at
-$3,618.60. Silver lost 3.1 per cent. Both reacted to higher yields, Kitco reported. Platinum went its own
-way: it rose 3.1 per cent on Wednesday, to $1,343.40, and 1.7 over the three days. Its curve, the light
-that has been switching, went from a small premium on Monday to a discount on Tuesday and back to a premium of 50 cents
-on Wednesday, which gives platinum all three lights again, as described in [Cheap to Buy, Dear to
-Borrow](/2026/12/22/cheap-to-buy-dear-to-borrow/). Producers and merchants in platinum, silver and
-live cattle set new positioning records for the past three years in the same CFTC report; [today's
-Ledger](/2026/12/24/hedgers-ledger/) has the list.
+$3,618.60. Silver lost 3.1 per cent. Both reacted to higher yields, Kitco reported. Platinum went
+its own way: it rose 3.1 per cent on Wednesday, to $1,343.40, and 1.7 over the three days. Its
+curve, the light that has been switching, went from a small premium on Monday to a discount on
+Tuesday and back to a premium of 50 cents on Wednesday, which gives platinum two bullish lights
+again; its season, as the dashboard now counts it, is just too weak to be the third. [Cheap to Buy,
+Dear to Borrow](/2026/12/22/cheap-to-buy-dear-to-borrow/) describes that curve. Producers and
+merchants in platinum, silver and live cattle set new positioning records for the past three years
+in the same CFTC report; [today's Ledger](/2026/12/24/hedgers-ledger/) has the list.
 
 March coffee rose 5.4 per cent on Wednesday, to 295.45 cents a pound, its highest settlement
 since 22 October, on forecasts of dry, hot weather in Brazil. March cocoa gained 2.8 per cent, to
@@ -128,40 +129,43 @@ $5,730 a tonne, with the outlook for Ecuador's crop worsening, but its hedging l
 
 ## What comes next
 
-*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
-their top. The windows in this section, its chart and the sentence on Brent's three lights further up
-follow the new dates. The largest changes: Brent's bullish window runs to 7 March, not to 5 January;
-WTI's ends on 14 January, not on the 7th; platinum's ends on 26 December, not on 1 January.*
+*Updated 25 December 2026: the dashboard has taken 2026 into its seasonal averages and counts a
+season by how many years it came in. Seasons that came only a little more often than usual are weak:
+the chart hatches them, and they do not count as a light. The windows in this section, its chart and
+the sentences on Brent and platinum further up follow the new reading. The largest changes: the
+windows for WTI and Brent run to 7 March, not into the first week of January; gold has a bullish one
+to 24 February; silver's runs on to 26 January; corn's opens on 14 January; and those for platinum,
+the pound and the Australian and Canadian dollars are weak.*
 
 <figure class="board">
-  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1040" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude from 10 December to 14 January, Brent crude from 19 December to 7 March, gasoline from 8 December to 4 March, live cattle from 10 December to 1 January, corn to 1 February, cotton and copper to 20 January. Platinum's window ends on 26 December and reopens on 17 January, silver's ends on 27 December and reopens on 10 January, the Swiss franc's ends on 30 December, the day cocoa's opens. The Australian dollar's opened on 19 December and runs to 12 January, the Canadian dollar's and soybeans' on 20 December, to 7 and 14 January, and the British pound's on 23 December, to 1 February. Natural gas is in a bearish window until 3 January.">
-  <figcaption>The dashboard's seasonal light by market: windows in which at least three of the four seasonal curves (5, 10 and 15 years and full history) agree, dated from the low of the curves to their top, bearish ones from top to low · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+  <img src="{{ page.cards }}/seasons.webp" width="1200" height="1180" loading="lazy"
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude, Brent crude and gasoline from 13 December to 7 or 8 March, live cattle from 10 December to 1 January, corn from 14 January to 8 February, soybeans from 20 December to 8 March, cotton to 20 January, cocoa to 18 December, gold from 17 December to 24 February, silver to 26 January, copper from 16 December to 13 January, the Swiss franc to 30 December and the New Zealand dollar from 23 December to 24 January. Bearish windows: the dollar index from 20 December to 1 January, the Canadian dollar to 19 December and the British pound from 15 to 23 December. Hatched as weak: natural gas, bearish to 1 January, platinum, bullish to 26 December, cocoa from 30 December to 17 January, the Australian dollar to 26 January, the Canadian dollar to 7 January and the pound to 1 February.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
 </figure>
 
-**Thursday 24 December.** US stocks close at 1 p.m. in New York, and Brent settles an hour early.
-US markets are closed on Friday. Platinum's bullish seasonal window ends on Saturday, which takes away
-one of platinum's three lights, and silver's ends on Sunday. Three others have just opened: the Canadian
-dollar's, beside a bullish hedging light, and the one for soybeans last Sunday, and the pound's on
-Wednesday.
+**Thursday 24 December.** US stocks close at 1 p.m. in New York, and Brent settles an hour early. US
+markets are closed on Friday. Three seasonal windows opened in the days before: a bullish one for
+soybeans and a bearish one for the dollar index on Sunday, and a bullish one for the New Zealand
+dollar, beside a bullish hedging light, on Wednesday.
 
 **Monday 28 December.** US markets reopen. London stays closed for the Boxing Day holiday.
 
-**Wednesday 30 December.** The Fed publishes the minutes of its meeting of 8 and 9 December, when it raised
-rates to a range of 4 to 4.25 per cent. They should show how much support there is for moving again in January.
-The CFTC's next positioning report and the EIA's weekly oil figures are due the same day. The Swiss
-franc's bullish window ends and cocoa's opens.
+**Wednesday 30 December.** The Fed publishes the minutes of its meeting of 8 and 9 December, when it
+raised rates to a range of 4 to 4.25 per cent. They should show how much support there is for moving
+again in January. The CFTC's next positioning report and the EIA's weekly oil figures are due the
+same day. The Swiss franc's bullish window ends.
 
 **Thursday 31 December.** China's official purchasing managers' indices for December, and US gas
 storage. US stock markets keep normal hours.
 
-**Friday 1 January.** Markets are closed. By StockAnalysis's count it is also the last day
-for a veto of the chip bill. A veto may only delay it: Democrats, who take control of Congress on 3
-January, have said they would pass it again. Live cattle's bullish window ends.
+**Friday 1 January.** Markets are closed. By StockAnalysis's count it is also the last day for a
+veto of the chip bill. A veto may only delay it: Democrats, who take control of Congress on 3
+January, have said they would pass it again. Live cattle's bullish window and the dollar index's
+bearish one end.
 
-In the days after, gas's bearish window ends on 3 January, and the bullish ones for the Canadian dollar
-on 7 January, the Australian dollar on 12 January and WTI on 14 January. Brent's runs to 7 March. The
-December employment report is due on 8 January and consumer prices on the 13th.
+In the weeks after, copper's bullish window ends on 13 January, corn's opens on the 14th, and those
+for cotton, the New Zealand dollar and silver end on 20, 24 and 26 January. WTI's and Brent's run to
+7 March. The December employment report is due on 8 January and consumer prices on the 13th.
 
 ---
 
