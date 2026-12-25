@@ -2,6 +2,7 @@
 layout: post
 title: "Everything but the Bonds"
 date: 2026-11-22 07:00:00 +0100
+last_modified_at: 2026-12-25 20:30:00 +0100
 subtitle: "The Nasdaq 100 had its worst week since March 2020, and gold, silver and bitcoin fell with it even as real yields dropped: the metals were sold to raise cash, and only Treasuries and the yen held."
 sources: "Prices through the 20 November settlement · COT through the 17 November report · Data: ChartHorizon, CFTC, CME Group, US Treasury, FRED, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-22-everything-but-the-bonds/cards
@@ -156,8 +157,12 @@ November.
 The index hedgers moved the other way. In the S&P 500 contract the commercial traders went from
 net long 14,694 contracts to net short 33,512 in the week to Tuesday, which turned the dashboard's
 hedging light there from bullish to bearish. In the Nasdaq 100 they were net short 30,867, less
-short than the week before. The seasonal light for both indices is bullish until 7 and 8 December.
+short than the week before. The seasonal light for both indices is bullish until 8 December.
 It has not helped.
+
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. For the S&P 500 and the Nasdaq 100 that is 8 December, where this note first gave the 7th and
+the 8th.*
 
 ---
 

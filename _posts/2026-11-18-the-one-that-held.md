@@ -2,6 +2,7 @@
 layout: post
 title: "The One That Held"
 date: 2026-11-18 08:00:00 +0100
+last_modified_at: 2026-12-25 20:30:00 +0100
 edition: "The Wire"
 category: wire
 subtitle: "The S&P 500, Dow and Russell 2000 contracts fell through their early-November lows as Fed officials talked of more rate rises, while the Nasdaq 100, which had led the fall, held above its own and gold went below $3,800."
@@ -170,9 +171,13 @@ The Russell 2000 is where the hedgers moved most. On 6 October the commercial tr
 range. The contract that broke its low on Tuesday and closed near the bottom of its range is the one
 where the people who hedge the index had been selling all along.
 
-The calendar is kinder. The dashboard's seasonal light is bullish for the S&P 500, the Nasdaq 100
-and the Dow until the last days of November, and neutral for the Russell 2000. For gold it is
-neutral; for silver it is bullish until mid-December.
+The calendar is kinder. The dashboard's seasonal light is bullish for the S&P 500 and the Nasdaq 100
+until 8 December and for the Dow until 13 December, and neutral for the Russell 2000. For gold it is
+neutral, and for silver too until 28 November, when a bullish window opens that runs to 27 December.
+
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. This note first had the three index seasons end with Thanksgiving, and silver's season already
+open and running to mid-December.*
 
 ---
 
@@ -193,11 +198,11 @@ higher rates.
 report to include this week's breaks and gold's fall below $3,800.
 
 **25 November.** The October index of personal consumption expenditure prices, the Fed's preferred
-gauge. The next day is Thanksgiving, with markets closed, and the seasonal window for the three large
-indices closes with it.
+gauge. The next day is Thanksgiving, with markets closed.
 
 **4 and 9 December.** The November payroll report, and then the decision. A quarter-point increase
-is priced. What is not settled is January and beyond, which is the part Musalem spoke to.
+is priced. What is not settled is January and beyond, which is the part Musalem spoke to. The seasonal
+windows for the S&P 500 and the Nasdaq 100 close on 8 December, the day before the decision.
 
 Nvidia's board has begun looking for a chief executive. Until it names one, the results that lifted
 the shares overnight answer the question of demand but not the question of who runs the company,

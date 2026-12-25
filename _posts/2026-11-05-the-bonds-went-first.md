@@ -2,6 +2,7 @@
 layout: post
 title: "The Bonds Went First"
 date: 2026-11-05 20:00:00 +0100
+last_modified_at: 2026-12-25 20:30:00 +0100
 edition: "The Wire"
 category: wire
 subtitle: "The Nasdaq fell through its summer low on Thursday as the market sold the AI build-out; the S&P 500 and the Dow were still above theirs. The two-year Treasury made its low five weeks ago, held it on a hot inflation report, and has risen since."
@@ -97,12 +98,16 @@ hedging program reads as bullish. In the Dow they crossed it on 20 October. In t
 are net short 62,092, at 7 per cent of their range, close to its bearish end. The people who hedge the index are behind the broad market and not behind the AI trade.
 
 The calendar is the third reading, and it is the friendliest. The dashboard's seasonal light is
-bullish for all three contracts until late November. The S&P 500 has also been higher twelve months
+bullish for all three contracts, until 8 December for the S&P 500 and the Nasdaq 100 and until 13
+December for the Dow. The S&P 500 has also been higher twelve months
 after every one of the 19 midterm elections since 1950, by this desk's count, with a median gain of
 14.5 per cent; the smallest was 1.1 per cent, in 1986. The weeks right after the vote are less
 reliable. In 6 of the 19 the index was lower by the end of the year, and 2018 is the one to
 remember: the Fed was raising rates, the index fell 9 per cent from election day to the end of
 December, with its low on Christmas Eve, and was 11.7 per cent higher a year after the vote.
+
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. This note first had the three index seasons end in late November.*
 
 ---
 
