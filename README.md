@@ -15,7 +15,6 @@ Explainers, Hedgers' Ledger), served at **chart-horizon.com** — a
 - `_data/fx.json` — the daily FX strength snapshot rendered by `/fx/`.
 - `impressum.html`, `privacy.html` — legal pages.
 - `CNAME` — pins the custom domain (do not delete).
-- `.github/workflows/deploy-pages.yml` — **dead**, kept only as a record of the old path.
 
 ## Local preview
 

@@ -24,7 +24,8 @@ A **Jekyll** site (the GitHub Pages default SSG). The custom domain is pinned by
 > that — so do not read the account's return as the cue to move back, do not offer the GitHub
 > path as the "real" one restored at last, and do not put the DNS back.
 > `git push` to GitHub still works and is still worth doing **as a backup**; it just is not a
-> deployment. `.github/workflows/deploy-pages.yml` is dead weight kept only as a record.
+> deployment. The old Pages workflow (`deploy-pages.yml`) was deleted on 2026-12-25: since the
+> reinstatement it had been running again on every push. Do not restore it.
 > Apex and `www` are **proxied** CNAMEs to `charthorizon.pages.dev` (the zone used to be
 > DNS-only); the old GitHub A records (185.199.108-111.153) are gone and stay gone.
 
