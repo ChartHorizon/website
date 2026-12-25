@@ -110,7 +110,7 @@
 {%- comment -%} Structured data (JSON-LD) — inline metadata only, no network/tracking; lets search engines model the article and the brand. {%- endcomment -%}
 {%- if page.layout == 'post' %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ meta_desc | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.date | date_to_xmlschema }}","url":{{ page.url | absolute_url | jsonify }},"mainEntityOfPage":{{ page.url | absolute_url | jsonify }}{% if meta_image %},"image":{{ meta_image | absolute_url | jsonify }}{% endif %},"author":{"@type":"Organization","@id":"{{ site.url }}/#org","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","@id":"{{ site.url }}/#org","name":{{ site.title | jsonify }}}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ meta_desc | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","url":{{ page.url | absolute_url | jsonify }},"mainEntityOfPage":{{ page.url | absolute_url | jsonify }}{% if meta_image %},"image":{{ meta_image | absolute_url | jsonify }}{% endif %},"author":{"@type":"Organization","@id":"{{ site.url }}/#org","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","@id":"{{ site.url }}/#org","name":{{ site.title | jsonify }}}}
 </script>
 {%- elsif page.url == '/' %}
 {%- comment -%}

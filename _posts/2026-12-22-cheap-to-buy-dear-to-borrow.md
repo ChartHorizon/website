@@ -2,6 +2,7 @@
 layout: post
 title: "Cheap to Buy, Dear to Borrow"
 date: 2026-12-22 08:00:00 +0100
+last_modified_at: 2026-12-25 17:00:00 +0100
 edition: "Full Hand"
 category: full-hand
 subtitle: "Platinum turned 3/3 on Monday at less than half its January price, after the cost of borrowing the metal rose to its highest since March and January futures moved above April."
@@ -10,14 +11,14 @@ cards: /assets/posts/2026-12-22-cheap-to-buy-dear-to-borrow/cards
 image: /assets/posts/2026-12-22-cheap-to-buy-dear-to-borrow/cards/platinum_33.png
 image_w: 1200
 image_h: 1067
-image_alt: "Platinum at 3/3 bullish: the January 2027 contract fell from $1,940.70 on 9 September to $1,242.40 on 25 November and closed at $1,315.70 on 21 December, while the producer and merchant net rose to the top of its six-month range and January moved $1.40 above April. The seasonal window supports the setup until 2 January."
+image_alt: "Platinum at 3/3 bullish: the January 2027 contract fell from $1,940.70 on 9 September to $1,242.40 on 25 November and closed at $1,315.70 on 21 December, while the producer and merchant net rose to the top of its six-month range and January moved $1.40 above April. The seasonal window supports the setup until 27 December."
 seo_title: "Platinum: All Three Signals Bullish as Lease Rates Climb"
-description: "Platinum is at 3/3 on the ChartHorizon dashboard: a year-end season, hedgers at their least short since 2006 and January futures now above April."
+description: "Platinum is at 3/3 on the ChartHorizon dashboard: a December season, hedgers at their least short since 2006 and January futures now above April."
 markets: ["Platinum"]
 ---
 
 Platinum joined WTI and Brent at 3/3 on Monday, 21 December. Its bullish seasonal window has
-been open since 2 December and the hedging program has read bullish since September, and on
+been open since 9 December and the hedging program has read bullish since September, and on
 Monday the third light turned: the January contract closed $1.40 an ounce above April.
 
 It arrives near the bottom of a long fall. January platinum closed at $1,315.70 on Monday, 32
@@ -36,41 +37,53 @@ one-month rate for platinum lent in London rose above 7 per cent in early Decemb
 since March, Bloomberg reported on 4 December. Two of the three lights read that tension, one
 on the futures curve and one through the trade that hedges on it.
 
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. Platinum's runs from 9 to 26 December, where this report first gave 2 December to 1
+January. The season section, its chart, the card below and the dates under "What would switch it
+off" have been redone, and the paragraph on the average year's high is new.*
+
 <figure class="board">
   <img src="{{ page.cards }}/platinum_33.webp" width="1200" height="1067" loading="lazy"
-       alt="Daily candles of the January 2027 platinum contract from late June to 21 December 2026, with three panels beneath. The price trades between about $1,580 and $1,700 into early August, rises to about $1,940 in early September, falls through October and November to a low near $1,242 on 25 November and trades between about $1,260 and $1,360 in December, closing at $1,315.70 on 21 December. Open interest rises from about 54,000 contracts in July to 115,000 in mid-December, then drops to about 103,000. The producer and merchant net, drawn against the midpoint of its six-month range near minus 6,600 contracts, is below that line from late June to mid-October and above it in every report since. The January-April spread falls from about minus $11 at the end of July to minus $21.20 in early October, recovers to about minus $12 in mid-November, falls back to about minus $16 in early December and rises to plus $1.40 on 21 December. A footer says the seasonal window supports the setup about 11 more days, until 2 January 2027.">
+       alt="Daily candles of the January 2027 platinum contract from late June to 21 December 2026, with three panels beneath. The price trades between about $1,580 and $1,700 into early August, rises to about $1,940 in early September, falls through October and November to a low near $1,242 on 25 November and trades between about $1,260 and $1,360 in December, closing at $1,315.70 on 21 December. Open interest rises from about 54,000 contracts in July to 115,000 in mid-December, then drops to about 103,000. The producer and merchant net, drawn against the midpoint of its six-month range near minus 6,600 contracts, is below that line from late June to mid-October and above it in every report since. The January-April spread falls from about minus $11 at the end of July to minus $21.20 in early October, recovers to about minus $12 in mid-November, falls back to about minus $16 in early December and rises to plus $1.40 on 21 December. A footer says the seasonal window supports the setup about 5 more days, until 27 December 2026.">
   <figcaption>Platinum, January 2027 contract · daily · six months to 21 December 2026 · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; January–April spread · the 3/3 run starts on 21 December · NYMEX via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 ## The season
 
-The dashboard's bullish season for platinum runs from 2 December to 1 January. On 2 January the
-setup falls to 2/3 whatever the market does, so this is a short hand: eleven days, most of them
-around Christmas. So far the season has done little. January platinum closed at $1,293.30 on 1
-December, $22.40 below Monday.
+The dashboard's bullish season for platinum runs from 9 to 26 December. On 27 December the setup
+falls to 2/3 whatever the market does, so this is a short hand: five days, with Christmas in them.
+So far the season has done nothing. January platinum closed at $1,328.90 on 8 December, $13.20 above
+Monday.
 
 The record for the part that is left is better than for the whole. Measured from the close on or
-before 21 December to the close on or before 2 January, the continuous front month rose in 20 of
-the 24 years in the count since 1997, by a median 2.7 per cent. The average gain was 2.9 per cent
-over the last five years, 3.0 over ten, 2.4 over fifteen and 2.6 over all twenty-four. Over the
-whole season, from 1 December, it rose in only 15 of the 24 years, by a median 1.3 per cent. The
+before 21 December to the close on or before 26 December, the continuous front month rose in 18 of
+the 24 years in the count since 1997, by a median 0.9 per cent. The average gain was 6.7 per cent
+over the last five years, 3.8 over ten, 2.8 over fifteen and 2.1 over all twenty-four. Over the
+whole season, from 8 December, it rose in 16 of the 24 years, by a median 1.1 per cent. The
 count leaves out 2003 and 2005 to 2008, when the history has too few December prices to measure.
 
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing platinum's average path from 1 November to 31 January, each year rebased to 100 on 1 December: the averages of the last 5, 10, 15 and 24 years. All four move sideways around 100 through November and the first half of December. The 15- and 24-year lines are still at about 100 on 21 December, then rise to about 103 and 102 by 2 January and keep rising into late January. The 5- and 10-year lines start rising in mid-December, the 5-year line most steeply, to about 106.5 and 105 by 2 January.">
-  <figcaption>Platinum, continuous front month · average path over 5, 10, 15 and 24 years, each year rebased to 100 on 1 December and followed into the next January · shaded: the dashboard's bullish season, 2 December to 1 January · dotted: the start of the 3/3 run · ChartHorizon</figcaption>
+       alt="Four lines showing platinum's average path from 1 November to 31 January, each year rebased to 100 on 8 December: the averages of the last 5, 10, 15 and 24 years. All four move between about 98.5 and 103 through November and the first half of December. The 5- and 10-year lines start rising in mid-December, the 5-year line most steeply, to about 112 and 107 on 26 December. The 15- and 24-year lines are still at about 101 and 100.5 on 21 December and reach about 104 and 103 on 26 December. All four dip in the last days of the year, the 5-year line by almost six points, and peak higher in late January.">
+  <figcaption>Platinum, continuous front month · average path over 5, 10, 15 and 24 years, each year rebased to 100 on 8 December and followed into the next January · shaded: the dashboard's bullish season, 9 to 26 December · dotted: the start of the 3/3 run · ChartHorizon</figcaption>
 </figure>
 
-The averages show where the season does its work. On the 24-year line the first three weeks of
-December go nowhere, 99.8 on 21 December against 100 on the 1st, and the whole gain comes after,
-to 102.4 by 2 January. The five-year line looks stronger mainly because of last year: from 1
-December 2025 to 2 January 2026 platinum rose 27 per cent. Without that year the five-year line
-stands at 101.3 on 2 January.
+The averages show where the season does its work. On the 24-year line the first two weeks of it go
+almost nowhere, 100.5 on 21 December against 100 on the 8th, and most of the gain comes after, to
+102.8 on 26 December. The five-year line looks stronger mainly because of last year: from 8 to 26
+December 2025 platinum rose 49 per cent, and by 2 January it had given back 14. Without that year
+the five-year line stands at 103.2 on 26 December, not at 112.4. The end of the season rests on last
+year too. Leave it out, and the averages keep rising into January.
+
+As the averages stand, the season ends at the high of platinum's average calendar year: 26 December
+over five, ten and fifteen years and 28 December over all twenty-four. There is no later high in the
+year to hold on for. The higher levels the chart shows in late January belong to the next bullish
+window, which opens on 17 January, after 21 neutral days.
 
 One part of the record is worth holding next to this year. In the three years with the steepest
 falls from their autumn high to 21 December, 2011, 2016 and 2014, by between 16 and 24 per cent,
-the last eleven days brought a fall of 2.2 per cent, a fall of 1.3 and a gain of 0.5. This year's
+the days to 26 December brought a fall of 0.1 per cent,
+a fall of 2.3 and a gain of 1.8. This year's
 fall from the September high is 32 per cent, deeper than any year in the count. Three years are
 too few to prove anything, and too pointed to leave out.
 
@@ -141,15 +154,15 @@ end, and that January's rates will be the test.
 
 ## What would switch it off
 
-The season ends on 2 January. By the dashboard's rule platinum then drops to 2/3 at best.
+The season's last day is 26 December. By the dashboard's rule platinum then drops to 2/3 at best.
 
 The term structure is the light closest to switching, by some distance. January's lead over April
 is $1.40, about a tenth of a per cent, and a single close with January at or below April turns
-the light bearish and the score falls to 1. A return of lenders to the market after the year end,
-the reading Crux Investor raised, would do it.
+the light bearish and the score falls to 1. A return of lenders to the market after the year end, the reading
+Crux Investor raised, would do it too, though by then the season is over.
 
 The hedging program is read again on Wednesday, 23 December, from positions on Monday, the day the
-hand began, and again on 30 December. The net would have to fall by about 5,800 contracts to cross
+hand began, and again on 30 December, after the season has closed. The net would have to fall by about 5,800 contracts to cross
 the midpoint of its range, near 6,600 contracts short. It took three months to move the other way.
 
 The forces that took the price down have not gone. The Federal Reserve [raised rates on 9

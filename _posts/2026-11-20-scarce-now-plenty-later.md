@@ -2,6 +2,7 @@
 layout: post
 title: "Scarce Now, Plenty Later"
 date: 2026-11-20 07:00:00 +0100
+last_modified_at: 2026-12-25 17:00:00 +0100
 edition: "Full Hand"
 category: full-hand
 subtitle: "Arabica is the one market where the season, the hedging program and the term structure all point up, and the futures curve shows why: deliverable stocks at their lowest since 1999, against a Brazilian supply the later months already price."
@@ -29,6 +30,11 @@ from a Brazilian harvest that shipped a record volume in October and a flowering
 well, is plentiful. The futures curve prices both at once. On Thursday the March 2027 contract
 stood 28.65 cents above March 2028, almost twice the 14.70 of ten days earlier.
 
+*Updated 25 December 2026: the dashboard now dates a season from the low of its average paths to
+their top. Coffee's runs from 2 to 28 November, where this report first gave 4 to 29. The season
+section and its chart have been redrawn. The card below is as published, with the old end date in
+its footer. The paragraph on the average year's high is new.*
+
 <figure class="board">
   <img src="{{ page.cards }}/coffee_33.webp" width="1200" height="1067" loading="lazy"
        alt="Daily candles of the March 2027 arabica coffee contract from late May to 19 November 2026, with three panels beneath. The price peaks near 335 cents in early July and near 330 in late August, falls to about 263 in late September, rallies to about 303 in mid-October and falls again to a low near 262 on 11 November before closing at 276.00. A green band shades the run from early November in which all three signals agree. Open interest falls to about 154,000 contracts in the last report. The producer and merchant net, drawn against the midpoint of its six-month range at minus 22,000 contracts, sits above that line in the last two reports. The March-May spread rises from 4.05 to 7.80 cents. A footer says the seasonal window supports the setup about ten more days, until 30 November.">
@@ -37,20 +43,25 @@ stood 28.65 cents above March 2028, almost twice the 14.70 of ten days earlier.
 
 ## The season
 
-The dashboard's season for coffee runs from 4 to 29 November. It is the one light that can be
-read in advance, and it says its support ends in ten days.
+The dashboard's season for coffee runs from 2 to 28 November. It is the one light that can be
+read in advance, and it says its support ends in nine days.
 
-Arabica's average path rises through November on every look-back the dashboard uses: by 12.0 per
-cent from 3 to 30 November over the last five years, 7.0 over ten, 4.9 over fifteen and 3.7 over
+Arabica's average path rises through November on every look-back the dashboard uses: by 13.0 per
+cent from 1 to 28 November over the last five years, 8.0 over ten, 5.5 over fifteen and 4.3 over
 all 26 years since 2000. The averages flatter it. Year by year, the front-month contract rose
-between those dates in 17 of the 26 years. The five-year figure leans on 2024, when it gained 32
+between those dates in 17 of the 26 years. The five-year figure leans on 2024, when it gained 34
 per cent, and in 2022 it fell. The season says November has more often been a rising month for
 coffee than a falling one, and no more than that.
 
+The end of the season is also about the high of coffee's average year. The ten- and fifteen-year
+averages top out on 28 and 27 November, the five-year average on 6 December and the average of all
+26 years on 21 December, the last two after little further gain. On these averages there is no
+later high worth sitting through a neutral stretch for.
+
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing arabica's average path from September to December, each rebased to 100 on 3 November: the averages of the last 5, 10 and 15 years and of all 26 years since 2000. All four move sideways through September and October and rise through November, to about 112, 107, 105 and 104 respectively at the start of December, then level off. The bullish season from 4 to 29 November is shaded, with a dotted line at 20 November.">
-  <figcaption>Arabica coffee, roll-adjusted continuous front month · average year over 5, 10, 15 and 26 years, rebased to 100 on 3 November · shaded: the dashboard's bullish season, 4–29 November · ChartHorizon</figcaption>
+       alt="Four lines showing arabica's average path from September to December, each rebased to 100 on 1 November: the averages of the last 5, 10 and 15 years and of all 26 years since 2000. All four move sideways through September and October and rise through November, to about 113, 108, 105 and 104 respectively at the start of December, then level off. The bullish season from 2 to 28 November is shaded, with a dotted line at 20 November.">
+  <figcaption>Arabica coffee, roll-adjusted continuous front month · average year over 5, 10, 15 and 26 years, rebased to 100 on 1 November · shaded: the dashboard's bullish season, 2–28 November · ChartHorizon</figcaption>
 </figure>
 
 ## The hedging program
@@ -106,7 +117,7 @@ coffee now and plenty of coffee next year, and the term-structure light reads on
 
 ## What would switch it off
 
-The season ends on 30 November whatever the market does. By the dashboard's rule coffee then
+The season's last day is 28 November, whatever the market does. By the dashboard's rule coffee then
 drops to 2/3 at best: two lights for, one neutral.
 
 The term structure is the light most exposed to the news. If the Brazilian coffee waiting in the
