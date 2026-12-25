@@ -74,9 +74,10 @@ the 24 years, by a median 0.9 per cent. The average gain was 6.7 per cent over t
 The averages show where the season does its work. On the 24-year line the first three and a half
 weeks of it go almost nowhere, 101.2 on 21 December against 100 on 27 November, and most of the gain
 comes after, to 103.5 on 26 December. The five-year line looks stronger mainly because of last year:
-from 27 November to 26 December 2025 platinum rose 56 per cent, and by 2 January it had given back
-14. Without that year the five-year line stands at 103.9 on 26 December, not at 114.4. The end of
-the season rests on last year too. Leave it out, and the averages are higher at the end of January.
+from 27 November to 26 December 2025 platinum rose 56 per cent, and by 2 January it had lost 14 per
+cent of its price again. Without that year the five-year line stands at 103.9 on 26 December, not at
+114.4. The end of the season rests on last year too. Leave it out, and the averages are higher at
+the end of January.
 
 As the averages stand, the season ends at the high of platinum's average calendar year: 26 December
 over five, ten and fifteen years and 28 December over all with a complete record. There is no later
