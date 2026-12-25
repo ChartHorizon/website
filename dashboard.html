@@ -127,7 +127,7 @@ image_alt: "The ChartHorizon dashboard's Charts view of the E-mini S&P 500: five
 #  three terse architecture lines are the point of that row.
 #  The stale 1.1.3 object is still on R2 and still reachable by direct URL. It stays
 #  unlinked: it carries the old spread pane and the four-signal score.
-dl_version: "1.3.8"   # release number WITHOUT the leading "v"
+dl_version: "1.3.9"   # release number WITHOUT the leading "v"
 dl_macos: ""            # derive from version
 dl_windows: ""          # derive from version
 dl_linux: ""            # derive from version
@@ -135,9 +135,9 @@ dl_linux: ""            # derive from version
 # click costs before making it. Decimal MB, as Finder shows them. They belong to dl_version:
 # bump them together (ops/website-installers.sh prints both lines once an upload verifies).
 # "" hides the line for that platform.
-dl_size_macos: "39.7 MB"
+dl_size_macos: "39.5 MB"
 dl_size_windows: "35.7 MB"
-dl_size_linux: "79.8 MB"
+dl_size_linux: "79.7 MB"
 # SHA-256 of each installer AS SERVED from R2, printed in the "Checking the download" card under
 # the buttons (since 2026-12-06: an unsigned build had no way to be checked at all). KEYED TO A
 # VERSION: the card renders only while dl_sha256.version equals dl_version, so a bump that
@@ -147,10 +147,10 @@ dl_size_linux: "79.8 MB"
 # download itself and checked against the file it uploaded. A platform without a line here
 # simply gets no row.
 dl_sha256:
-  version: "1.3.8"
-  macos: "0246907b694a29f10e66fc8717af141a190b55379d4347d83ad270f254dbd429"
-  windows: "0f6afad7eee16ed83a081f6d3748a4d7f0f81e1d5dde26bad8ea14c8fce5a429"
-  linux: "f292f118c0bf9dd8095d8af62ba91727e5f905214cbf2190e85d8659a2af162d"
+  version: "1.3.9"
+  macos: "e137111f2383840d7aa608b3eab52d2c56bd700e1e9073aa9b4a5e4a95851780"
+  windows: "151ba3657d537a323dc565ea86d7e067751696c7f4c9b44cea7a6a6a6d286b11"
+  linux: "0272c6e8cbb0c2caf60451ec0f91e46a9af65d8bfc8860b95f310904db1b9da4"
 ---
 {%- comment -%} Resolve each download URL: explicit URL wins · "soon" forces Coming-soon · else derive from dl_version. {%- endcomment -%}
 {%- assign dl_repo = "https://dl.chart-horizon.com" -%}
