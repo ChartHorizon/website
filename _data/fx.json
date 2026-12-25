@@ -1,6 +1,6 @@
 {
-  "as_of": "Dec 23, 2026",
-  "generated": "2026-12-24",
+  "as_of": "Dec 24, 2026",
+  "generated": "2026-12-25",
   "max_score": 5,
   "pair_max": 10,
   "pair_threshold": 6,
@@ -8,8 +8,8 @@
   "bullish": [
     {
       "cur": "AUD",
-      "score": 3,
-      "label": "+3"
+      "score": 5,
+      "label": "+5"
     },
     {
       "cur": "USD",
@@ -27,6 +27,11 @@
       "label": "+0.5"
     },
     {
+      "cur": "GBP",
+      "score": 0.3,
+      "label": "+0.3"
+    },
+    {
       "cur": "EUR",
       "score": 0.1,
       "label": "+0.1"
@@ -42,24 +47,24 @@
       "cur": "JPY",
       "score": -3,
       "label": "-3"
-    },
-    {
-      "cur": "GBP",
-      "score": -0.7,
-      "label": "-0.7"
     }
   ],
   "neutral": [],
   "bullish_pairs": [
     {
       "pair": "AUD/CHF",
-      "spread": 6,
-      "label": "Bull +6/10"
+      "spread": 8,
+      "label": "Bull +8/10"
     },
     {
       "pair": "AUD/JPY",
-      "spread": 6,
-      "label": "Bull +6/10"
+      "spread": 8,
+      "label": "Bull +8/10"
+    },
+    {
+      "pair": "AUD/NZD",
+      "spread": 4.5,
+      "label": "Bull +4.5/10"
     },
     {
       "pair": "USD/CHF",
@@ -75,33 +80,18 @@
       "pair": "CAD/CHF",
       "spread": 4.3,
       "label": "Bull +4.3/10"
-    },
-    {
-      "pair": "CAD/JPY",
-      "spread": 4.3,
-      "label": "Bull +4.3/10"
     }
   ],
   "bearish_pairs": [
     {
-      "pair": "GBP/AUD",
-      "spread": 3.7,
-      "label": "Bear -3.7/10"
-    },
-    {
       "pair": "EUR/AUD",
-      "spread": 2.9,
-      "label": "Bear -2.9/10"
+      "spread": 4.9,
+      "label": "Bear -4.9/10"
     },
     {
-      "pair": "GBP/USD",
-      "spread": 2.1,
-      "label": "Bear -2.1/10"
-    },
-    {
-      "pair": "GBP/CAD",
-      "spread": 2,
-      "label": "Bear -2/10"
+      "pair": "GBP/AUD",
+      "spread": 4.7,
+      "label": "Bear -4.7/10"
     },
     {
       "pair": "EUR/USD",
@@ -112,6 +102,16 @@
       "pair": "EUR/CAD",
       "spread": 1.2,
       "label": "Bear -1.2/10"
+    },
+    {
+      "pair": "GBP/USD",
+      "spread": 1.1,
+      "label": "Bear -1.1/10"
+    },
+    {
+      "pair": "GBP/CAD",
+      "spread": 1,
+      "label": "Bear -1/10"
     }
   ],
   "rate_table": [
