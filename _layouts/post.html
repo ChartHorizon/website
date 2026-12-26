@@ -51,6 +51,23 @@ layout: default
       if (mq.addEventListener) mq.addEventListener('change', fit);
     })();
     </script>{% endif %}
+    {%- comment -%} An older Ledger points at the newest one. The Ledger is a reading of one CFTC
+      report, and with two reports a week an issue is superseded within days, but a reader who
+      lands on it from a search or an old post on X had nothing on the page saying so. Derived
+      from the run, so no issue needs front matter and every published one moves on by itself with
+      the next build; the newest issue finds itself here and prints nothing. The other sections
+      carry none on purpose: a Tape or an Explainer is not replaced by the next one. {%- endcomment -%}
+    {%- if meta_key == "ledger" -%}
+      {%- assign newest = nil -%}
+      {%- for p in site.posts -%}
+        {%- capture p_key %}{% include edition.html post=p key=true %}{% endcapture -%}
+        {%- if p_key == "ledger" -%}{%- assign newest = p -%}{%- break -%}{%- endif -%}
+      {%- endfor -%}
+      {%- if newest and newest.url != page.url %}
+    <p class="post-newer">There is a newer Ledger, from <time datetime="{{ newest.date | date: '%Y-%m-%d' }}">{{ newest.date | date: "%B %-d, %Y" }}</time>:
+      <a href="{{ newest.url | relative_url }}">{{ newest.title }}</a></p>
+      {%- endif -%}
+    {%- endif %}
   </header>
 
   <div class="post-body">

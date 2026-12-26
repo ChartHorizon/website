@@ -265,6 +265,10 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   whose labels render at 4-5 CSS px on a phone. Both scripts are enhancements: without them the
   page is what it was before. Small print is capped in its own `em` (sources 36em, disclaimer
   and footer 31em, `.board figcaption` 34em), not in `--measure`, which is sized for 19px prose.
+  **An older Ledger points at the newest one** (`.post-newer`, the last line of the head, since
+  2026-12-26): "There is a newer Ledger, from <date>: <title>". Derived from `site.posts` at build
+  time, so the generator writes nothing and all issues move on with each new one; the newest issue
+  prints none. Ledger only: a Tape or an Explainer is not superseded by the next one.
   Then the **"Elsewhere in the paper"** block: 4-6 links to other editions, all
   derived, so no post needs front matter. It exists for crawling — before it, a post was
   reachable only from the home page (10 most recent) and `/archive/`, and Google left 15 of
