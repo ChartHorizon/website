@@ -80,9 +80,9 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
      front matter needed: a post without a section label is a Tape note. A week review written
      mid-week is a sign it is really a Wire piece.
    - **The Wire** (`wire`, `/wire/`) — `edition: "The Wire"` + `category: wire`. **Short, one
-     market**, one dashboard chart card shot with `&paper=1` as its `image:` (with
-     `image_w`/`image_h`, so the cover shows it whole), and always the researched news behind
-     the move. Longer multi-market pieces are a Tape or an Explainer.
+     market**, one dashboard chart card shot with `&paper=1` in the body, a
+     `docs/chart_card.py` card as its `image:` since 2026-12-26 (see below), and always the
+     researched news behind the move. Longer multi-market pieces are a Tape or an Explainer.
      **The format is what a report is since 2026-12-06, not what the archive is**: the 17 reports
      relabelled that day run 1,000-2,800 words, 16 lead with a title card and some cover several
      markets. `/wire/` and `/about/` say so in as many words (critique of 2026-12-06); copy that
@@ -185,6 +185,20 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    muted wordmark; `PAPER_CARD_COLORS` in `dashboard/app/web/core.js`). A card in the app's
    blue/salmon under an orange wordmark read here as a screenshot pasted onto the page. Issues
    published before keep the cards they shipped with.
+
+   **Wire and Full Hand posts get a chart card** (operator call, 2026-12-26): `docs/chart_card.py`
+   draws the market's own candles as the picture, name, price and change along the top, and the
+   headline on a slightly translucent plate at the bottom left. **Full Hand is always drawn from
+   the dashboard's data** (`--market`/`--contract`/`--last`/`--cot`: price, COT against its
+   six-month midpoint, calendar spread), **never from TradingView**. **The Wire takes a
+   TradingView snapshot** (`--snapshot`, shot with `tools/shoot_tv_intraday.py` in the content
+   repo **on the day of the move**, because the widget always ends at the latest bar); the logo
+   and "Chart: TradingView" are printed on that card and have no switch, since TradingView's
+   policy asks for visible attribution. It writes `chart.jpg` (the `image:`), `chart.webp` and
+   `chart-bare.webp`; the cover shows the last one, which has no headline, in either lead. No
+   `image_w`/`image_h`: always 1280×720. Use `--save` and keep the JSON with the release files,
+   because the dashboard empties a contract once it expires and the card could not be redrawn.
+   The dashboard chart card stays in the body as before.
 
    A Tape post **may point `image:` at one of its own chart cards instead** (2026-08-18
    "Funded in Euros" does, at `cards/jpy_cot.png`). The cover then renders that lead

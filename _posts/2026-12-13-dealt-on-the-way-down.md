@@ -8,10 +8,8 @@ category: full-hand
 subtitle: "WTI lost 7 per cent in a week, and all three lights lean on the same thing: a premium for oil delivered now that has shrunk by almost two thirds since October."
 sources: "Prices through the 11 December settlement · COT through the 8 December report · EIA weekly data through 4 December · seasonal window from the dashboard's data of 13 December · Data: ChartHorizon, CFTC, CME Group via Yahoo Finance, EIA, IEA & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-13-dealt-on-the-way-down/cards
-image: /assets/posts/2026-12-13-dealt-on-the-way-down/cards/wti_33.png
-image_w: 1200
-image_h: 1067
-image_alt: "WTI crude at 3/3 bullish: the January 2027 contract fell from about $102 at the end of October to $77.20 on 11 December, while the producer and merchant net stayed above the midpoint of its six-month range and January held a 65-cent premium over February. The seasonal window supports the setup until 8 January."
+image: /assets/posts/2026-12-13-dealt-on-the-way-down/chart.jpg
+image_alt: "WTI crude oil: the January 2027 contract fell from about $102 at the end of October to $77.20 on 11 December, while the producer and merchant net stayed above the midpoint of its six-month range and January held a 65-cent premium over February."
 seo_title: "WTI Crude: All Three Signals Bullish After a 7% Weekly Fall"
 description: "WTI has all three ChartHorizon signals bullish, a week after a 7% fall: the season, the hedgers and a curve premium that has shrunk by almost two thirds."
 markets: ["Crude oil"]

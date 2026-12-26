@@ -35,6 +35,12 @@
   that leads with a title card (most of the Wire's archive, relabelled from the Tape) shows
   as a headline and dek only. The Wire format itself leads with its dashboard chart card.
 
+  A THIRD KIND since 2026-12-26: <slug>/chart.jpg, a market's own candles with the headline on a
+  plate (docs/chart_card.py, for Wire and Full Hand). It counts as a chart card here, because its
+  unlettered twin <slug>/chart-bare.webp is drawn for exactly this size: market and change in
+  large type, no headline. Both leads show that twin and never the lettered card. It is 1280x720
+  like a title card, so it takes the plain 16:9 figure and needs no image_w/image_h.
+
   The first lead shows a title card's UNLETTERED twin, <slug>/title-bare.webp, when the post has
   one (docs/title_card.py writes it beside every card since 2026-12-06). The lettered card put
   the headline in caps right above the same headline in type, and the edition and date above
@@ -54,7 +60,7 @@
 {%- if lf_post.image and lf_post.image != site.og_image -%}
   {%- assign lf_show = true -%}
   {%- if include.plates_only -%}
-    {%- unless lf_post.image contains "/cards/" -%}{%- assign lf_show = false -%}{%- endunless -%}
+    {%- unless lf_post.image contains "/cards/" or lf_post.image contains "/chart." -%}{%- assign lf_show = false -%}{%- endunless -%}
   {%- endif -%}
 {%- endif -%}
 {%- if lf_show -%}
@@ -66,7 +72,7 @@
     {%- assign lf_class = "lead-figure lead-figure-plate" -%}
     {%- assign lf_w = lf_post.image_w -%}
     {%- assign lf_h = lf_post.image_h -%}
-  {%- elsif include.plates_only != true -%}
+  {%- else -%}
     {%- assign lf_bare = lf_post.image | split: "." | first | append: "-bare.webp" -%}
     {%- assign lf_bare_file = site.static_files | where: "path", lf_bare | first -%}
     {%- if lf_bare_file -%}{%- assign lf_img = lf_bare -%}{%- endif -%}

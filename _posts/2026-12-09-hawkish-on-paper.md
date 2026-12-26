@@ -8,9 +8,7 @@ category: wire
 subtitle: "The Fed raised rates again and seventeen of its eighteen forecasters pencilled in more for 2027, but the chair, who submits no forecast of his own, used his press conference to say inflation was not getting worse, and gold took back everything the projections had cost it."
 sources: "Prices through 4 p.m. New York time on 9 December · COT through the 1 December report · Data: Federal Reserve, CME Group, ICE, Yahoo Finance & press reports · Chart: TradingView (OANDA)"
 cards: /assets/posts/2026-12-09-hawkish-on-paper/cards
-image: /assets/posts/2026-12-09-hawkish-on-paper/cards/gold_5m_tv.png
-image_w: 1200
-image_h: 760
+image: /assets/posts/2026-12-09-hawkish-on-paper/chart.jpg
 image_alt: "Five-minute candles of gold spot against the dollar on 9 December 2026: near 3,785 dollars before the Fed's 2 p.m. decision, a drop to about 3,718 within ten minutes, then a climb through the chair's press conference and the last hour of trading to about 3,850, well above where it stood before the decision"
 seo_title: "Fed Hikes, Dots Show Two More in 2027, Gold Takes It Back"
 description: "The Fed raised rates to 4-4.25% and 17 of 18 officials see more hikes in 2027. Gold fell $70 on the projections and recovered it all while Warsh spoke."

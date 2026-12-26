@@ -8,10 +8,8 @@ category: full-hand
 subtitle: "Platinum turned 3/3 on Monday at less than half its January price, after the cost of borrowing the metal rose to its highest since March and January futures moved above April."
 sources: "Prices through the 21 December close · COT through the 16 December report · seasonal window from the dashboard's data of 21 December · Data: ChartHorizon, CFTC, CME Group via Yahoo Finance, World Platinum Investment Council, Bloomberg & Reuters via press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-22-cheap-to-buy-dear-to-borrow/cards
-image: /assets/posts/2026-12-22-cheap-to-buy-dear-to-borrow/cards/platinum_33.png
-image_w: 1200
-image_h: 1067
-image_alt: "Platinum at 3/3 bullish: the January 2027 contract fell from $1,940.70 on 9 September to $1,242.40 on 25 November and closed at $1,315.70 on 21 December, while the producer and merchant net rose to the top of its six-month range and January moved $1.40 above April. The seasonal window supports the setup until 27 December."
+image: /assets/posts/2026-12-22-cheap-to-buy-dear-to-borrow/chart.jpg
+image_alt: "Platinum: the January 2027 contract fell from $1,940.70 on 9 September to $1,242.40 on 25 November and closed at $1,315.70 on 21 December, while the producer and merchant net rose to the top of its six-month range and January moved $1.40 above April."
 seo_title: "Platinum: Hedgers Least Short Since 2006 as Lease Rates Climb"
 description: "Platinum turned 3/3 on the ChartHorizon dashboard on 21 December: hedgers at their least short since 2006 and January futures now above April."
 markets: ["Platinum"]

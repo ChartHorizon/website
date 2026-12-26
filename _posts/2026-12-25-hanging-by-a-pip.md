@@ -8,10 +8,8 @@ category: full-hand
 subtitle: "The Australian dollar turned 3/3 on Wednesday, a week after its lowest close since May 2025. With 2026 in the averages its season no longer counts, which makes it a 2/3. The term structure measures its interest-rate advantage over the US dollar, and that is down to one pip."
 sources: "Prices through the 24 December close · COT through the 21 December report · seasonal window from the dashboard's data of 25 December · Data: ChartHorizon, CFTC, CME Group via Yahoo Finance, Reserve Bank of Australia, Reuters via Mining.com, FXStreet & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-25-hanging-by-a-pip/cards
-image: /assets/posts/2026-12-25-hanging-by-a-pip/cards/aud_fx_33.png
-image_w: 1200
-image_h: 1067
-image_alt: "Australian dollar at 3/3 bullish: the March 2027 contract fell from about 0.72 in early September to 0.6378 on 16 December and closed at 0.6513 on 24 December, while the commercial net crossed back above the midpoint of its six-month range and the March-June spread shrank to 0.0001. The seasonal window supports the setup until 13 January."
+image: /assets/posts/2026-12-25-hanging-by-a-pip/chart.jpg
+image_alt: "Australian dollar: the March 2027 contract fell from about 0.72 in early September to 0.6378 on 16 December and closed at 0.6513 on 24 December, while the commercial net crossed back above the midpoint of its six-month range and the March-June spread shrank to 0.0001."
 seo_title: "Australian Dollar: Hedgers Bullish, the Curve by One Pip"
 description: "The Australian dollar turned 3/3, then lost its season to a recount: commercials are back above their midpoint, and the curve is one pip from turning."
 markets: ["Australian dollar"]
