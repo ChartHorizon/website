@@ -107,6 +107,20 @@ MOTIFS = {
     "frost":    "thumb-scene-23.jpg",                # smudge pots in an orchard
     "press":    "thumb-scene-24.jpg",                # rotary press, blank web
     "stockyard":"thumb-scene-25.jpg",                # cattle pens, steam in raking light
+    # Batch 5 (2026-12-26), blocks 26-35: subjects that had been borrowing another
+    # one's picture (natural gas on crude tanks, sugar on cotton bales, chips on the
+    # NYSE facade), plus three that belong to no single market and so suit a Tape:
+    # boardroom, switch, storm. Measurements are in the content repo's BRIEF.md.
+    "sugar":    "thumb-scene-26.png",                # a cone of raw sugar, one shoveller
+    "gasholder":"thumb-scene-27.png",                # gas holder against the sun
+    "tubes":    "thumb-scene-28.png",                # rows of glowing radio tubes
+    "boardroom":"thumb-scene-29.png",                # empty table under one lamp
+    "mint":     "thumb-scene-30.png",                # blank coin discs off a chute
+    "thresher": "thumb-scene-31.png",                # an arc of straw, storm sky
+    "coffee":   "thumb-scene-32.png",                # raked drying terrace
+    "strait":   "thumb-scene-33.png",                # a steamer (not a tanker) by moonlight
+    "switch":   "thumb-scene-34.png",                # wet rails dividing at night
+    "storm":    "thumb-scene-35.png",                # lighthouse in a breaking wave
 }
 
 SS = 2                                    # supersample, then downsample once at the end
