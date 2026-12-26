@@ -7,7 +7,7 @@ subtitle: "The S&P 500 rose 1.1 per cent in three days before Christmas while ch
 sources: "Prices through the 23 December settlement, so without Thursday's short session · Treasury par yields through 23 December · COT through the 21 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, BEA, Census Bureau, EIA, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-24-without-the-chips/cards
 image: /assets/posts/2026-12-24-without-the-chips/title.jpg
-image_alt: "Title card: the facade of an exchange, with the S&P 500 since October drawn across it, falling into November and mid-December and recovering part of the way"
+image_alt: "Title card: rows of glowing radio tubes in a factory, with the S&P 500 since October drawn across it, falling into November and mid-December and recovering part of the way"
 seo_title: "Stocks Rise Without the Chips; Core PCE at 3.4%"
 description: "The S&P 500 gained 1.1% before Christmas while chip stocks fell 3.6% on an export bill. Brent touched $94 and fell back; core PCE inflation hit 3.4%."
 markets: ["Stock indices", "Crude oil", "Gold"]

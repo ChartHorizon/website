@@ -9,7 +9,7 @@ subtitle: "America has not held this much natural gas in mid-December since 2015
 sources: "Storage through 18 December (EIA report of 23 December) · monthly consumption, output and exports through September · futures through the 24 December settlement · COT through the 21 December report · Data: EIA, NOAA, CFTC, NYMEX and ICE Endex via Yahoo Finance, ChartHorizon & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-25-slow-to-leave/cards
 image: /assets/posts/2026-12-25-slow-to-leave/title.jpg
-image_alt: "Title card: a tank farm, with the weekly volume of natural gas in US underground storage since October 2015 drawn across it, a sawtooth that fills every summer and empties every winter and ends at 3,655 billion cubic feet on 18 December 2026"
+image_alt: "Title card: a gas holder against a low sun, with the weekly volume of natural gas in US underground storage since October 2015 drawn across it, a sawtooth that fills every summer and empties every winter and ends at 3,655 billion cubic feet on 18 December 2026"
 seo_title: "US Natural Gas Storage: Fullest Mid-December Since 2015"
 description: "US gas storage is the fullest for mid-December since 2015 after a mild start to winter. Counted in days of use and exports, it is close to the thinnest."
 markets: ["Natural gas"]

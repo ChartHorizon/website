@@ -9,7 +9,7 @@ subtitle: "The world's sugar stocks will fall by 5.3 million tonnes this season,
 sources: "World supply and use through the USDA projections of November 2026 · futures through the 18 December settlement · COT through the 16 December report · India's output through 15 December · Data: USDA Foreign Agricultural Service, International Sugar Organization, Indian Sugar & Bio-Energy Manufacturers Association, NOAA, ICE Futures U.S. via Yahoo Finance, CFTC, ChartHorizon & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-21-wet-cane-dry-beet/cards
 image: /assets/posts/2026-12-21-wet-cane-dry-beet/title.jpg
-image_alt: "Title card: a warehouse stacked high with bales, with world sugar ending stocks since 1990/91 drawn across it, rising from about 22 million tonnes to a peak of 52 million in 2018/19 and falling to 39.8 million in the 2026/27 projection"
+image_alt: "Title card: a mountain of raw sugar in a dark warehouse, with world sugar ending stocks since 1990/91 drawn across it, rising from about 22 million tonnes to a peak of 52 million in 2018/19 and falling to 39.8 million in the 2026/27 projection"
 seo_title: "World Sugar Stocks Fall Most Since 2008/09 on El Niño"
 description: "USDA sees world sugar stocks down 5.3 million tonnes in 2026/27, the most since 2008/09, as rain hit Brazil's cane and drought India, Thailand and EU beet."
 markets: ["Sugar"]
