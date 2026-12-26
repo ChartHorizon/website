@@ -190,9 +190,13 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    draws the market's own candles as the picture, name, price and change along the top, and the
    headline on a slightly translucent plate at the bottom left. **Full Hand is always drawn from
    the dashboard's data** (`--market`/`--contract`/`--last`/`--cot`), as the Futures tab shows it
-   **at 6M with COT Hedging 6M on**: six months of candles, every COT report of the window as a bar
-   from the window's midpoint, the calendar spread; **never from TradingView**. **The Wire takes a
-   TradingView snapshot** (`--snapshot`, shot with `tools/shoot_tv_intraday.py` in the content
+   **at 6M with COT Hedging 6M and Spread on**: six months of candles, every COT report as a bar
+   from the midpoint of the six months up to itself, today's spread pair over the whole window with
+   the rolls marked, and since the evening of 2026-12-26 (operator call) the panes' own headings and
+   margin values in the dashboard's words. It is a second drawing of those panes, so a change to
+   them in `chart.js` has to be made here too. The cover twin carries the two names only. **Never
+   from TradingView.** For a pair that has rolled since, name the other leg with `--next`. **The
+   Wire takes a TradingView snapshot** (`--snapshot`, shot with `tools/shoot_tv_intraday.py` in the content
    repo **on the day of the move**, because the widget always ends at the latest bar); the logo
    and "Chart: TradingView" are printed on that card and have no switch, since TradingView's
    policy asks for visible attribution. It writes `chart.jpg` (the `image:`), `chart.webp` and
