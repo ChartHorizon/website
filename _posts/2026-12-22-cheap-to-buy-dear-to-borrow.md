@@ -27,7 +27,7 @@ card below included, reads the board as it stood before.*
 
 *Updated 26 December 2026: the dashboard's rules had passed over a second bullish season in
 platinum, from 3 to 26 January, which is strong enough to count. The season section, its chart and
-the last section now include it. Version 1.3.10 of the app does not draw it yet.*
+the last section now include it. The app draws it from version 1.3.11 on.*
 
 It arrives near the bottom of a long fall. January platinum closed at $1,315.70 on Monday, 32
 per cent below its high of 9 September and 5.9 per cent above its low of 25 November. The front
