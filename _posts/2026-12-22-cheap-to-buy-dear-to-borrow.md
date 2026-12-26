@@ -2,7 +2,7 @@
 layout: post
 title: "Cheap to Buy, Dear to Borrow"
 date: 2026-12-22 08:00:00 +0100
-last_modified_at: 2026-12-25 21:39:00 +0100
+last_modified_at: 2026-12-26 14:48:00 +0100
 edition: "Full Hand"
 category: full-hand
 subtitle: "Platinum turned 3/3 on Monday at less than half its January price, after the cost of borrowing the metal rose to its highest since March and January futures moved above April."
@@ -24,6 +24,10 @@ season by how many years it came in. By that reading platinum's bullish season, 
 26 December, is just too weak to count, and the setup of 21 December was a 2/3. The season section,
 its chart and what "What would switch it off" says about the season have been redone. The rest, the
 card below included, reads the board as it stood before.*
+
+*Updated 26 December 2026: the dashboard's rules had passed over a second bullish season in
+platinum, from 3 to 26 January, which is strong enough to count. The season section, its chart and
+the last section now include it. Version 1.3.10 of the app does not draw it yet.*
 
 It arrives near the bottom of a long fall. January platinum closed at $1,315.70 on Monday, 32
 per cent below its high of 9 September and 5.9 per cent above its low of 25 November. The front
@@ -65,8 +69,8 @@ the 24 years, by a median 0.9 per cent. The average gain was 6.7 per cent over t
 
 <figure class="board">
   <img src="{{ page.cards }}/season.webp" width="1200" height="760" loading="lazy"
-       alt="Four lines showing platinum's average path from 1 November to 31 January, each year rebased to 100 on 27 November: the averages of the last 5, 10, 15 and 24 years. All four move between about 100 and 103 through November and the first half of December. The 5- and 10-year lines start rising in mid-December, the 5-year line most steeply, to about 114 and 108 on 26 December. The 15- and 24-year lines are still at about 101 on 21 December and reach about 105 and 103.5 on 26 December. The 5-year line drops by almost six points in the last days of the year, and all four peak higher in late January. The weeks from 28 November to 26 December are hatched, with a dotted line at 21 December.">
-  <figcaption>Platinum, continuous front month · average path over 5, 10, 15 and 24 years, each year rebased to 100 on 27 November and followed into the next January · hatched: the dashboard's weak bullish season, 28 November to 26 December · dotted: 21 December · ChartHorizon</figcaption>
+       alt="Four lines showing platinum's average path from 1 November to 31 January, each year rebased to 100 on 27 November: the averages of the last 5, 10, 15 and 24 years. All four move between about 100 and 103 through November and the first half of December. The 5- and 10-year lines start rising in mid-December, the 5-year line most steeply, to about 114 and 108 on 26 December. The 15- and 24-year lines are still at about 101 on 21 December and reach about 105 and 103.5 on 26 December. The 5-year line drops by almost six points in the last days of the year, and all four peak higher in late January. The weeks from 28 November to 26 December are hatched and those from 3 to 26 January shaded, with a dotted line at 21 December.">
+  <figcaption>Platinum, continuous front month · average path over 5, 10, 15 and 24 years, each year rebased to 100 on 27 November and followed into the next January · hatched: the dashboard's weak bullish season, 28 November to 26 December · shaded: the one that counts, 3 to 26 January · dotted: 21 December · ChartHorizon</figcaption>
 </figure>
 
 The averages show where the season does its work. On the 24-year line the first three and a half
@@ -78,9 +82,12 @@ cent of its price again. Without that year the five-year line stands at 103.9 on
 the end of January.
 
 As the averages stand, the season ends at the high of platinum's average calendar year: 26 December
-over five, ten and fifteen years and 28 December over all with a complete record. There is no later
-high in the year to hold on for. The higher levels the chart shows in late January belong to no
-season: the next bullish window that counts opens on 30 March.
+over five, ten and fifteen years and 28 December over all with a complete record. The higher levels
+the chart shows in late January belong to a second bullish season, from 3 to 26 January, and that
+one counts as a light. From the close on or before 2 January to the close on or before 26 January,
+the continuous front month rose in 17 of the 21 years with a complete record, by a median 4.0 per
+cent. The largest gain is again the latest, 34 per cent in January 2026. In 2023 and 2024 it fell,
+by 5.6 and 7.5 per cent.
 
 One part of the record is worth holding next to this year. In the three years with the steepest
 falls from their autumn high to 21 December, 2011, 2016 and 2014, by between 16 and 24 per cent,
@@ -157,16 +164,19 @@ end, and that January's rates will be the test.
 ## What would switch it off
 
 The season's last day is 26 December. As the dashboard now counts it, it was never a light, and the
-setup stood at 2/3 from the start.
+setup stood at 2/3 from the start. The January season is one: if the hedging program and the term
+structure both read bullish between 3 and 26 January, the hand is full.
 
 The term structure is the light closest to switching, by some distance. January's lead over April is
 $1.40, about a tenth of a per cent, and a single close with January at or below April turns the
 light bearish and takes two points off the score. A return of lenders to the market after the year
-end, the reading Crux Investor raised, would do it too, though by then the season is over.
+end, the reading Crux Investor raised, would do it too, and it would come just as the January season
+opens.
 
 The hedging program is read again on Wednesday, 23 December, from positions on Monday, the day the
-hand began, and again on 30 December, after the season has closed. The net would have to fall by about 5,800 contracts to cross
-the midpoint of its range, near 6,600 contracts short. It took three months to move the other way.
+hand began, and again on 30 December, between the two seasons. The net would have to fall by about
+5,800 contracts to cross the midpoint of its range, near 6,600 contracts short. It took three months
+to move the other way.
 
 The forces that took the price down have not gone. The Federal Reserve [raised rates on 9
 December](/2026/12/09/hawkish-on-paper/), the dollar rose for an eighth straight week last week,

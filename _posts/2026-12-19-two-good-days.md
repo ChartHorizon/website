@@ -2,7 +2,7 @@
 layout: post
 title: "Two Good Days"
 date: 2026-12-19 06:30:00 +0100
-last_modified_at: 2026-12-25 21:39:00 +0100
+last_modified_at: 2026-12-26 14:48:00 +0100
 subtitle: "The S&P 500 closed in a correction on Tuesday and won it back in two days, as chip stocks had their best two days since 2002; oil returned to $90 on attacks in the Gulf, while bond yields and the dollar rose and gold fell."
 sources: "Prices through the 18 December settlement · Treasury par yields through 18 December · COT through the 16 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-19-two-good-days/cards
@@ -196,12 +196,13 @@ the lines on the oil and gas seasons further up follow the new reading. The larg
 windows for WTI and Brent both opened on 13 December and run to 7 March, not into the first week of
 January; gold has a bullish one from 17 December to 24 February; corn's opens on 14 January; and
 those for platinum, the Australian and the Canadian dollar and, from 24 December, the pound are
-weak.*
+weak. On 26 December platinum's window from 3 to 26 January was added, which the dashboard's rules
+had passed over.*
 
 <figure class="board">
   <img src="{{ page.cards }}/seasons.webp" width="1200" height="1160" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 30 November 2026 to 24 January 2027, with the week of 21 to 25 December shaded. Bullish windows: WTI and Brent crude from 13 December to 7 March, live cattle from 10 December to 1 January, corn from 14 January, soybeans from 20 December to 8 March, cotton to 20 January, cocoa to 18 December, gold from 17 December to 24 February, silver to 26 January, copper from 16 December to 13 January, the Swiss franc to 30 December and the New Zealand dollar to 13 December and again from 23 December to 24 January. Bearish windows: the dollar index from 20 December to 1 January, the Canadian dollar from 6 to 19 December and the British pound from 15 to 23 December. Hatched as weak: natural gas, bearish to 1 January, platinum, bullish to 26 December, the Australian dollar, bullish from 19 December to 26 January, the Canadian dollar from 20 December and the pound from 24 December.">
-  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 30 November 2026 to 24 January 2027, with the week of 21 to 25 December shaded. Bullish windows: WTI and Brent crude from 13 December to 7 March, live cattle from 10 December to 1 January, corn from 14 January, soybeans from 20 December to 8 March, cotton to 20 January, cocoa to 18 December, gold from 17 December to 24 February, silver to 26 January, platinum from 3 to 26 January, copper from 16 December to 13 January, the Swiss franc to 30 December and the New Zealand dollar to 13 December and again from 23 December to 24 January. Bearish windows: the dollar index from 20 December to 1 January, the Canadian dollar from 6 to 19 December and the British pound from 15 to 23 December. Hatched as weak: natural gas, bearish to 1 January, platinum, bullish to 26 December, the Australian dollar, bullish from 19 December to 26 January, the Canadian dollar from 20 December and the pound from 24 December.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 26 December 2026 · ChartHorizon</figcaption>
 </figure>
 
 **Monday 21 December.** The Bank of Japan's new rate takes effect, and China sets its loan prime
@@ -228,9 +229,9 @@ with them.
 no release.
 
 Over the turn of the year the Swiss franc's bullish window ends on 30 December and live cattle's on
-1 January, together with the dollar index's bearish one. Copper's bullish window ends on 13 January,
-the day before corn's opens. Those for WTI and Brent run to 7 March. The US–China tariff truce runs
-out on 10 January, and the Fed meets on 26 and 27 January.
+1 January, together with the dollar index's bearish one. Platinum has a bullish window from 3 to 26
+January. Copper's ends on 13 January, the day before corn's opens. Those for WTI and Brent run to 7
+March. The US–China tariff truce runs out on 10 January, and the Fed meets on 26 and 27 January.
 
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Without the Chips"
 date: 2026-12-24 07:30:00 +0100
-last_modified_at: 2026-12-25 21:39:00 +0100
+last_modified_at: 2026-12-26 14:48:00 +0100
 subtitle: "The S&P 500 rose 1.1 per cent in three days before Christmas while chip stocks lost 3.6 per cent to a new export bill; oil jumped and fell back, gold slipped, and core inflation reached 3.4 per cent."
 sources: "Prices through the 23 December settlement, so without Thursday's short session · Treasury par yields through 23 December · COT through the 21 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, Cboe, Nasdaq, US Treasury, BEA, Census Bureau, EIA, CFTC, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-24-without-the-chips/cards
@@ -135,12 +135,13 @@ the chart hatches them, and they do not count as a light. The windows in this se
 the sentences on Brent and platinum further up follow the new reading. The largest changes: the
 windows for WTI and Brent run to 7 March, not into the first week of January; gold has a bullish one
 to 24 February; silver's runs on to 26 January; corn's opens on 14 January; and those for platinum,
-the pound and the Australian and Canadian dollars are weak.*
+the pound and the Australian and Canadian dollars are weak. On 26 December platinum's window from 3
+to 26 January was added, which the dashboard's rules had passed over.*
 
 <figure class="board">
   <img src="{{ page.cards }}/seasons.webp" width="1200" height="1180" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude, Brent crude and gasoline from 13 December to 7 or 8 March, live cattle from 10 December to 1 January, corn from 14 January to 8 February, soybeans from 20 December to 8 March, cotton to 20 January, cocoa to 18 December, gold from 17 December to 24 February, silver to 26 January, copper from 16 December to 13 January, the Swiss franc to 30 December and the New Zealand dollar from 23 December to 24 January. Bearish windows: the dollar index from 20 December to 1 January, the Canadian dollar to 19 December and the British pound from 15 to 23 December. Hatched as weak: natural gas, bearish to 1 January, platinum, bullish to 26 December, cocoa from 30 December to 17 January, the Australian dollar to 26 January, the Canadian dollar to 7 January and the pound to 1 February.">
-  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 7 December 2026 to 31 January 2027, with the week of 28 December to 1 January shaded. Bullish windows: WTI crude, Brent crude and gasoline from 13 December to 7 or 8 March, live cattle from 10 December to 1 January, corn from 14 January to 8 February, soybeans from 20 December to 8 March, cotton to 20 January, cocoa to 18 December, gold from 17 December to 24 February, silver to 26 January, platinum from 3 to 26 January, copper from 16 December to 13 January, the Swiss franc to 30 December and the New Zealand dollar from 23 December to 24 January. Bearish windows: the dollar index from 20 December to 1 January, the Canadian dollar to 19 December and the British pound from 15 to 23 December. Hatched as weak: natural gas, bearish to 1 January, platinum, bullish to 26 December, cocoa from 30 December to 17 January, the Australian dollar to 26 January, the Canadian dollar to 7 January and the pound to 1 February.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 26 December 2026 · ChartHorizon</figcaption>
 </figure>
 
 **Thursday 24 December.** US stocks close at 1 p.m. in New York, and Brent settles an hour early. US
@@ -163,9 +164,10 @@ veto of the chip bill. A veto may only delay it: Democrats, who take control of 
 January, have said they would pass it again. Live cattle's bullish window and the dollar index's
 bearish one end.
 
-In the weeks after, copper's bullish window ends on 13 January, corn's opens on the 14th, and those
-for cotton, the New Zealand dollar and silver end on 20, 24 and 26 January. WTI's and Brent's run to
-7 March. The December employment report is due on 8 January and consumer prices on the 13th.
+In the weeks after, platinum has a bullish window that counts, from 3 to 26 January. Copper's ends
+on 13 January, corn's opens on the 14th, and those for cotton, the New Zealand dollar and silver end
+on 20, 24 and 26 January. WTI's and Brent's run to 7 March. The December employment report is due on
+8 January and consumer prices on the 13th.
 
 ---
 

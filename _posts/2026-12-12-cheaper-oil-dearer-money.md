@@ -2,7 +2,7 @@
 layout: post
 title: "Cheaper Oil, Dearer Money"
 date: 2026-12-12 22:00:00 +0100
-last_modified_at: 2026-12-25 21:39:00 +0100
+last_modified_at: 2026-12-26 14:48:00 +0100
 subtitle: "Oil lost 7 per cent after Israel changed prime minister, inflation came in as forecast and long Treasury yields fell, yet the S&P 500 dropped 3.2 per cent; the Fed raised rates, and three more central banks are expected to follow next week."
 sources: "Prices through the 11 December settlement · Treasury par yields through 11 December · COT through the 8 December report · seasonal windows from the dashboard, recomputed on 25 December · Data: ChartHorizon, CME Group, ICE, US Treasury, CFTC, Bureau of Labor Statistics, IEA, EIA, Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-12-12-cheaper-oil-dearer-money/cards
@@ -173,12 +173,13 @@ the chart hatches them, and they do not count as a light. The windows in this se
 the line on gas further up follow the new reading. The largest changes: Brent turns bullish on 13
 December together with WTI, not on the 18th, and both windows run to 7 March; cotton's has been open
 since 22 November, corn's opens on 14 January; Class III milk's bearish window runs to 19 December,
-not to the 14th; and gold and copper have bullish windows that open this week.*
+not to the 14th; and gold and copper have bullish windows that open this week. On 26 December
+platinum's window from 3 to 26 January was added, which the dashboard's rules had passed over.*
 
 <figure class="board">
   <img src="{{ page.cards }}/seasons.webp" width="1200" height="1240" loading="lazy"
-       alt="Horizontal timeline bars of the dashboard's seasonal windows from 23 November 2026 to 17 January 2027, with the week of 14 to 18 December shaded. Bullish windows open on 13 December for WTI crude, Brent crude and gasoline, to 7 or 8 March, on 16 December for copper, to 13 January, on 17 December for gold, to 24 February, on 20 December for soybeans, to 8 March, and on 14 January for corn. Already open are live cattle to 1 January, cotton to 20 January, silver to 26 January, the Swiss franc to 30 December, cocoa to 18 December and the British pound to 14 December. Bearish windows: Class III milk and the Canadian dollar to 19 December, the pound from 15 to 23 December, the dollar index from 20 December to 1 January. Hatched as weak: natural gas, bearish to 1 January, soybean oil to 11 December, sugar to 18 December, platinum, bullish to 26 December, and the Australian dollar, bullish from 19 December.">
-  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 25 December 2026 · ChartHorizon</figcaption>
+       alt="Horizontal timeline bars of the dashboard's seasonal windows from 23 November 2026 to 17 January 2027, with the week of 14 to 18 December shaded. Bullish windows open on 13 December for WTI crude, Brent crude and gasoline, to 7 or 8 March, on 16 December for copper, to 13 January, on 17 December for gold, to 24 February, on 20 December for soybeans, to 8 March, on 3 January for platinum, to 26 January, and on 14 January for corn. Already open are live cattle to 1 January, cotton to 20 January, silver to 26 January, the Swiss franc to 30 December, cocoa to 18 December and the British pound to 14 December. Bearish windows: Class III milk and the Canadian dollar to 19 December, the pound from 15 to 23 December, the dollar index from 20 December to 1 January. Hatched as weak: natural gas, bearish to 1 January, soybean oil to 11 December, sugar to 18 December, platinum, bullish to 26 December, and the Australian dollar, bullish from 19 December.">
+  <figcaption>The dashboard's seasonal windows by market: at least three of the four seasonal curves (5, 10 and 15 years and full history) agree · bullish ones run from the low of the curves to their top, bearish ones from top to low · hatched: weak, not counted as a light · recomputed on 26 December 2026 · ChartHorizon</figcaption>
 </figure>
 
 **Monday 14 December.** Bullish seasonal windows open on Sunday for WTI, Brent and gasoline. For WTI
