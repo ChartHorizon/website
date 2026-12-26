@@ -9,7 +9,7 @@ subtitle: "Arabica is the one market where the season, the hedging program and t
 sources: "Prices through the 19 November settlement · COT through the 10 November report · ICE stocks through 16 November · Data: ChartHorizon, CFTC, ICE Futures U.S., Yahoo Finance & press reports · Charts: ChartHorizon"
 cards: /assets/posts/2026-11-20-scarce-now-plenty-later/cards
 image: /assets/posts/2026-11-20-scarce-now-plenty-later/chart.jpg
-image_alt: "Arabica coffee: daily candles of the March 2027 contract fall from a closing high of 326.85 cents on 24 August to 276.00 on 19 November, 15.6 per cent lower. Below them, the producer and merchant net has crossed back above the midpoint of its six-month range and March's premium over May has climbed to 7.80 cents."
+image_alt: "Arabica coffee: daily candles of the March 2027 contract fall from a closing high of 329.75 cents on 6 July to 276.00 on 19 November, 16.3 per cent lower. Below them, the producer and merchant net has crossed back above the midpoint of its six-month range and March's premium over May has climbed to 7.80 cents."
 seo_title: "Arabica Coffee: ICE Stocks at a 1999 Low, Brazil Supply Ahead"
 description: "On 19 November arabica was the only futures market with all three ChartHorizon signals bullish: ICE stocks at a 1999 low, a big Brazil supply on the curve."
 markets: ["Coffee"]

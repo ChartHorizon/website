@@ -61,6 +61,8 @@ GRID, RULE = (52, 63, 76), (72, 84, 98)
 PLATE = (9, 15, 23)
 PLATE_ALPHA = 0.80                        # the panes stay faintly visible behind the headline
 
+WINDOW = 182                              # days: the dashboard's 6M range and its hedging window
+
 MONTHS = dict(zip("FGHJKMNQUVXZ", ("January", "February", "March", "April", "May", "June", "July",
                                    "August", "September", "October", "November", "December")))
 
@@ -96,19 +98,27 @@ def change_line(dates: list[str], closes: list[float]) -> str:
     return f"{'+' if pct >= 0 else '−'}{abs(pct):.1f}% since {day:%b} {day.day}"
 
 
-def from_dashboard(market: str, contract: str, last: str, cot_last: str, sessions: int) -> dict:
+def days_before(day: str, days: int) -> str:
+    return (datetime.date.fromisoformat(day) - datetime.timedelta(days)).isoformat()
+
+
+def from_dashboard(market: str, contract: str, last: str, cot_last: str) -> dict:
+    """The Futures tab at 6M with COT Hedging 6M switched on. The hedging window is anchored on the
+    last COT report and not on the last price (cotHedgeWindow in the dashboard's core.js), so it
+    reaches a few days further back than the candles do."""
     path = FF / "contract_history" / f"{contract}_5y.json"
     if not path.exists():
         sys.exit(f"!! no such contract in the dashboard's cache: {path}")
-    bars = [b for b in json.loads(path.read_text())["history"] if b["date"] <= last][-sessions:]
+    bars = [b for b in json.loads(path.read_text())["history"]
+            if days_before(last, WINDOW) <= b["date"] <= last]
     if not bars or bars[-1]["date"] != last:
         sys.exit(f"!! {contract} has no bar for {last}. An expired contract is emptied: use --data")
     db = sqlite3.connect(f"file:{FF / 'charthorizon.db'}?mode=ro", uri=True)
     name, category, currency, decimals = db.execute(
         "select display_name, category, currency, tick_decimals from market_meta where market_key=?",
         (market,)).fetchone()
-    cot = db.execute("select date, cot_net, cot_label from cot where market_key=? and date<=? "
-                     "and date>=date(?,'-6 months') order by date", (market, cot_last, last)).fetchall()
+    cot = db.execute("select date, cot_net, cot_label from cot where market_key=? and date between ? "
+                     "and ? order by date", (market, days_before(cot_last, WINDOW), cot_last)).fetchall()
     code = contract.split(".")[0]
     spread = db.execute("select date, spread, next_contract from calendar_spread where market_key=? "
                         "and front_contract=? and date between ? and ? order by date",
@@ -125,7 +135,7 @@ def from_dashboard(market: str, contract: str, last: str, cot_last: str, session
         "change": change_line([b["date"] for b in bars], [b["close"] for b in bars]),
         "dates": [b["date"] for b in bars],
         "bars": [[b["open"], b["high"], b["low"], b["close"]] for b in bars],
-        "cot": [[d, v] for d, v, _ in cot], "cot_label": f"{cohort} against its six-month midpoint",
+        "cot": [[d, v] for d, v, _ in cot], "cot_label": f"COT hedging, {cohort[0].lower()}{cohort[1:]}, 6M window",
         "spread": [[d, v] for d, v, _ in spread],
         "spread_label": f"Spread, {month} over {contract_month(spread[-1][2])[0]}",
     }
@@ -197,26 +207,29 @@ def draw_candles(d, bars, y0: float, y1: float) -> None:
     step = RIGHT / len(bars)
     half = step * 0.33
     for i, (o, h, l, c) in enumerate(bars):
-        x, col = (i + 0.5) * step, UP if c >= o else DOWN
+        # A day with a single price (a contract still far from expiry) has no direction to colour.
+        x, col = (i + 0.5) * step, SOFT if h == l else UP if c >= o else DOWN
         d.rectangle([x - SS, y(h), x + SS, y(l)], fill=col)
         top = y(max(o, c))
         d.rectangle([x - half, top, x + half, max(y(min(o, c)), top + 2 * SS)], fill=col)
 
 
 def draw_cot(d, card: dict, at, y0: float, y1: float) -> None:
-    """Bars from the midpoint of the six-month range, as the dashboard's hedging pane draws them.
-    The range is taken over all six months, also where the price window is shorter."""
+    """The dashboard's COT Hedging pane: every report of the six months as a bar from the midpoint
+    of that window's range, green above it and red below. One width for all bars, set by the
+    closest pair, because reports come twice a week since December 2026."""
     vals = [v for _, v in card["cot"]]
     mid, half = (max(vals) + min(vals)) / 2, (max(vals) - min(vals)) / 2 or 1
     ym = px((y0 + y1) / 2)
-    d.line([(0, ym), (RIGHT, ym)], fill=RULE, width=SS)
-    for day, v in card["cot"]:
-        if day < card["dates"][0]:
-            continue
-        x, h = at(day), (v - mid) / half * px((y1 - y0) / 2)
-        base = UP if h >= 0 else DOWN
-        col = tuple(round(c * 0.82 + n * 0.18) for c, n in zip(base, tc.NAVY))
-        d.rectangle([x - px(9), min(ym, ym - h), x + px(9), max(ym, ym - h)], fill=col)
+    soft = lambda c: tuple(round(a * 0.82 + n * 0.18) for a, n in zip(c, tc.NAVY))  # noqa: E731
+    for x in range(0, RIGHT, px(10)):
+        d.line([(x, ym), (min(x + px(6), RIGHT), ym)], fill=tuple(round(a * 0.5 + n * 0.5) for a, n in zip(UP, tc.NAVY)), width=SS)
+    shown = [(at(day), v) for day, v in card["cot"] if day >= card["dates"][0]]
+    gap = min((b[0] - a[0] for a, b in zip(shown, shown[1:]) if b[0] > a[0]), default=px(28))
+    w = min(px(14), max(px(8), gap * 0.55)) / 2
+    for x, v in shown:
+        h = (v - mid) / half * px((y1 - y0) / 2)
+        d.rectangle([x - w, min(ym, ym - h), x + w, max(ym, ym - h, min(ym, ym - h) + SS)], fill=soft(UP if h >= 0 else DOWN))
 
 
 def draw_spread(d, card: dict, at, y0: float, y1: float) -> None:
@@ -258,10 +271,10 @@ def title_lines(d, title: str, one_line: bool) -> tuple[list[str], float]:
     if one_line and 100 * 640 / width(" ".join(words)) >= 56:
         return [" ".join(words)], min(82, 100 * 640 / width(" ".join(words)))
     if len(words) == 1:
-        return words, min(82, 100 * 590 / width(words[0]))
+        return words, min(74, 100 * 560 / width(words[0]))
     pairs = [(" ".join(words[:i]), " ".join(words[i:])) for i in range(1, len(words))]
     best = min(pairs, key=lambda p: max(map(width, p)))
-    return list(best), min(82, 100 * 590 / max(map(width, best)))
+    return list(best), min(74, 100 * 560 / max(map(width, best)))
 
 
 def plate(img: Image.Image, title: str, kicker: str, one_line: bool, snapshot: bool) -> Image.Image:
@@ -294,17 +307,17 @@ def compose(card: dict, title: str, kicker: str, bare: bool = False) -> Image.Im
     d = ImageDraw.Draw(img)
     full = "cot" in card
     top = 150 if bare else 124
-    draw_candles(d, card["bars"], top, 412 if full else 676)
+    draw_candles(d, card["bars"], top, 420 if full else 676)
     if full:
         step, dates = RIGHT / len(card["bars"]), card["dates"]
 
         def at(day: str) -> float:
             return (next((i for i, x in enumerate(dates) if x >= day), len(dates) - 1) + 0.5) * step
 
-        draw_cot(d, card, at, 450, 554)
-        draw_spread(d, card, at, 598, 690)
+        draw_cot(d, card, at, 498, 562)
+        draw_spread(d, card, at, 622, 680)
         if not bare:
-            for y, label in ((426, card["cot_label"]), (574, card["spread_label"])):
+            for y, label in ((470, card["cot_label"]), (594, card["spread_label"])):
                 right_text(d, y, label, sans(16), SOFT)
     tone = UP if card["change"].startswith("+") else DOWN
     if bare:                              # shown a quarter this size: two words, large
@@ -348,7 +361,7 @@ def main() -> None:
     ap.add_argument("--last", help="with --market: the last session the post covers, YYYY-MM-DD")
     ap.add_argument("--cot", help="with --market: the last COT report date the post covers")
     ap.add_argument("--box", help="with --snapshot: the plot area as left,top,right,bottom")
-    ap.add_argument("--candles", type=int, help="how many to draw (default 76 daily, 100 intraday)")
+    ap.add_argument("--candles", type=int, help="with --snapshot: how many to draw (default 100)")
     for name in ("name", "sub", "price", "change"):
         ap.add_argument(f"--{name}", help="override the card's " + name)
     ap.add_argument("--save", help="write the card's data to this JSON file")
@@ -358,7 +371,7 @@ def main() -> None:
     if a.market:
         if not (a.contract and a.last and a.cot):
             ap.error("--market needs --contract, --last and --cot")
-        card = from_dashboard(a.market, a.contract, a.last, a.cot, a.candles or 76)
+        card = from_dashboard(a.market, a.contract, a.last, a.cot)
     elif a.snapshot:
         if not (a.name and a.sub and a.price and a.change):
             ap.error("--snapshot needs --name, --sub, --price and --change")

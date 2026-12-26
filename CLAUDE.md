@@ -189,8 +189,9 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    **Wire and Full Hand posts get a chart card** (operator call, 2026-12-26): `docs/chart_card.py`
    draws the market's own candles as the picture, name, price and change along the top, and the
    headline on a slightly translucent plate at the bottom left. **Full Hand is always drawn from
-   the dashboard's data** (`--market`/`--contract`/`--last`/`--cot`: price, COT against its
-   six-month midpoint, calendar spread), **never from TradingView**. **The Wire takes a
+   the dashboard's data** (`--market`/`--contract`/`--last`/`--cot`), as the Futures tab shows it
+   **at 6M with COT Hedging 6M on**: six months of candles, every COT report of the window as a bar
+   from the window's midpoint, the calendar spread; **never from TradingView**. **The Wire takes a
    TradingView snapshot** (`--snapshot`, shot with `tools/shoot_tv_intraday.py` in the content
    repo **on the day of the move**, because the widget always ends at the latest bar); the logo
    and "Chart: TradingView" are printed on that card and have no switch, since TradingView's
