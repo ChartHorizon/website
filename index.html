@@ -117,7 +117,7 @@ description: "Weekly futures notes read from the CFTC Commitments of Traders rep
   {%- include fx-standing.html where="main" %}
 
   <div class="strands">
-    {%- include strand.html key="wire" title="The Wire" hub="/wire/" label="All Wire reports" skip=lead_wire.url %}
+    {%- include strand.html key="wire" title="The Wire" hub="/wire/" label="All Wire reports" skip=lead_wire.url also_skip=lead.url %}
     {%- include strand.html key="ledger" title="Hedgers&rsquo; Ledger" hub="/ledger/" label="All Ledger releases" skip=lead.url %}
     {%- include strand.html key="explainer" title="Explainers" hub="/explainers/" label="All explainers" skip=lead.url %}
     {%- include strand.html key="tape" title="The Weekly Tape" hub="/tape/" label="All Tape notes" skip=lead.url %}
