@@ -76,8 +76,8 @@ too weak to count.
 
 <figure class="board">
   <img src="{{ page.cards }}/natural_gas_6m.webp" width="1200" height="1036" loading="lazy"
-       alt="Dashboard card for the February 2027 natural gas contract, daily candles from July to 28 December 2026: a decline from about 3.95 dollars to about 3.00 in early November, a range between 3.00 and 3.50 until Christmas, then a gap down and a last price of 2.771. Panels below show CFTC open interest falling from 1.84 to 1.49 million contracts, producer and merchant net above the midpoint of its six-month range since November, and the front-next spread falling from 0.811 to 0.555 dollars.">
-  <figcaption>Natural gas (Henry Hub), February 2027 contract · daily · six months to 28 December 2026 · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; front–next spread · NYMEX via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
+       alt="Dashboard card for the February 2027 natural gas contract, daily candles from July to 28 December 2026: a decline from about 3.95 dollars to about 3.00 in early November, a range between 3.00 and 3.50 until Christmas, then a gap down and a last price of 2.771. Panels below show CFTC open interest falling from 1.84 to 1.49 million contracts, producer and merchant net above the midpoint of its trailing six-month range since mid-September, and the February-March spread between 0.61 and 0.90 dollars until its fall to 0.555 on the last day.">
+  <figcaption>Natural gas (Henry Hub), February 2027 contract · daily · six months to 28 December 2026 · panels: CFTC open interest; producer/merchant net, each report against the midpoint of the six months up to it; front–next spread · NYMEX via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 The other side was right. Managed money was net short 211,586 contracts on 21 December. That was

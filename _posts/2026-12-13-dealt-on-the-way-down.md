@@ -26,7 +26,7 @@ said, and runs to 7 March, not to 7 January. Earlier versions of this note, the 
 open on the 19th and on the 10th. Brent's season now opens on 13 December too, which put it at 3/3
 beside WTI until the CFTC report of 21 December. The season section and its chart have been redrawn,
 and the dates under "What would switch it off" corrected. The rest, the card below included, stands
-as published on 13 December.*
+as published on 13 December. The two lower panels of the card were redrawn on 29 December, the way the dashboard now draws them.*
 
 It comes after a week in which oil went the other way. January WTI settled at $77.20 a barrel on
 Friday, 7.2 per cent lower on the week, 24.5 per cent below its close of 30 October and at its
@@ -44,8 +44,8 @@ the narrowest since 28 August.
 
 <figure class="board">
   <img src="{{ page.cards }}/wti_33.webp" width="1200" height="1067" loading="lazy"
-       alt="Daily candles of the January 2027 WTI crude contract from mid-June to 11 December 2026, with three panels beneath. The price falls from about $75 in mid-June to a low near $67 at the end of June, rises to a peak near $102 at the end of October, falls to about $80 by late November, trades between $80 and $87 into December and drops to $77.20 on 11 December. Open interest moves between about 1.82 and 2.0 million contracts. The producer and merchant net, drawn against the midpoint of its six-month range at 351,000 contracts, is above that line from mid-June to July, below it from August to early October and above it in every report since mid-October. The January-February spread falls from a peak of $1.33 in late November to 64 and 65 cents in the last two sessions. A footer says the seasonal window supports the setup about 26 more days, until 8 January 2027.">
-  <figcaption>WTI crude, January 2027 contract · daily · six months to 11 December 2026 · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; January–February spread · as published, with the season as the dashboard dated it on 13 December · NYMEX via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
+       alt="Daily candles of the January 2027 WTI crude contract from mid-June to 11 December 2026, with three panels beneath. The price falls from about $75 in mid-June to a low near $67 at the end of June, rises to a peak near $102 at the end of October, falls to about $80 by late November, trades between $80 and $87 into December and drops to $77.20 on 11 December. Open interest moves between about 1.82 and 2.0 million contracts. The producer and merchant net, each report drawn against the midpoint of the six months up to it, is above that line from mid-June to early September, below it in the four reports from 15 September to 6 October and above it in every report since; the midpoint ends at 351,000 contracts. The January-February spread climbs from $0.14 in early July to $3.66 in mid-September and falls to 64 and 65 cents in the last two sessions. A footer says the seasonal window supports the setup about 26 more days, until 8 January 2027.">
+  <figcaption>WTI crude, January 2027 contract · daily · six months to 11 December 2026 · panels: CFTC open interest; producer/merchant net, each report against the midpoint of the six months up to it; January–February spread · the season as the dashboard dated it on 13 December · NYMEX via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 ## The season

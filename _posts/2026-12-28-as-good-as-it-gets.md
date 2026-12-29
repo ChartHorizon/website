@@ -98,8 +98,8 @@ Monday morning the index was back at 106.4.
 
 <figure class="board">
   <img src="{{ page.cards }}/gold_6m.webp" width="1200" height="1036" loading="lazy"
-       alt="Dashboard card for the February 2027 gold contract, daily candles from the end of June to 24 December 2026: a rise to about 4,790 dollars in late August, a fall to 3,453.80 on 25 November and a last price of 3,646.70. Panels below show CFTC open interest between 350,000 and 428,000 contracts, producer and merchant net above the midpoint of its six-month range since October, and the front-next spread below zero throughout, last at about minus 30 dollars.">
-  <figcaption>Gold, February 2027 contract · daily · six months to 24 December 2026 · panels: CFTC open interest; producer/merchant net against the midpoint of its six-month range; front–next spread · CME Group via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
+       alt="Dashboard card for the February 2027 gold contract, daily candles from the end of June to 24 December 2026: a rise to about 4,790 dollars in late August, a fall to 3,453.80 on 25 November and a last price of 3,646.70. Panels below show CFTC open interest between 350,000 and 428,000 contracts, producer and merchant net above the midpoint of its trailing six-month range since the end of September, and the February-April spread below zero throughout, last at about minus 30 dollars.">
+  <figcaption>Gold, February 2027 contract · daily · six months to 24 December 2026 · panels: CFTC open interest; producer/merchant net, each report against the midpoint of the six months up to it; front–next spread · CME Group via Yahoo Finance, CFTC · ChartHorizon dashboard</figcaption>
 </figure>
 
 ## What could move it next

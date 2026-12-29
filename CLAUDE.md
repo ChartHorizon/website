@@ -184,7 +184,15 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
    (paper ground, `--bull`/`--bear` candles and COT bars, ink labels, a gold-ink category and a
    muted wordmark; `PAPER_CARD_COLORS` in `dashboard/app/web/core.js`). A card in the app's
    blue/salmon under an orange wordmark read here as a screenshot pasted onto the page. Issues
-   published before keep the cards they shipped with.
+   published before keep the colours they shipped with.
+   **On 2026-12-29 182 published dashboard cards were redrawn** (operator call) with the panes as the
+   dashboard draws them now: the calendar spread over the whole window with its rolls, each COT
+   report against the midpoint of the six months up to it. Card mode had kept the old panes until
+   that day. COT and open interest are those of the card's own day, and so is the price, except that
+   48 Ledger cards shot before the settlement now end on the settled close. 121 cards kept the old
+   panes: 118 whose front contract Yahoo has purged, plus gold of 2026-08-04, the dollar index of
+   2026-08-08 and `btc_futures_6m` of 2026-12-05. An alt text describes the COT bars **as drawn**,
+   report by report, never against one line.
 
    **Wire and Full Hand posts get a chart card** (operator call, 2026-12-26): `docs/chart_card.py`
    draws the market's own candles as the picture, name, price and change along the top, and the

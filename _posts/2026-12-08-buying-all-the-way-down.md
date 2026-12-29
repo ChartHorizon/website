@@ -140,7 +140,7 @@ last six months, which in the book's terms is a six-month COT Index crossing 50.
 
 <figure class="board">
   <img src="{{ page.cards }}/prog_gold.webp" width="1200" height="1036" loading="lazy"
-       alt="Dashboard chart of gold, February 2027 contract, over the six months to 7 December 2026, with the six-month hedging program overlay. The producer/merchant net is drawn as bars against the midpoint of its six-month range, about minus 18,000 contracts: below the line, in red, through August and September, and above it, in green, from late October, growing to the largest bar in the report of 1 December. The price falls from about 4,735 in late August to a low near 3,500 in November and ends at 3,784.80.">
+       alt="Dashboard chart of gold, February 2027 contract, over the six months to 7 December 2026, with the six-month hedging program overlay. The producer/merchant net is drawn as bars, each against the midpoint of the six months up to its report: above it, in green, in June and July, below it, in red, from 4 August to 22 September, and above it again since, closest to zero in the report of 1 December. The midpoint ends at about minus 18,000 contracts. The price falls from about 4,735 in late August to a low near 3,500 in November and ends at 3,784.80.">
   <figcaption>Gold, February 2027 contract, with the producer/merchant net drawn against the midpoint of its six-month range, the desk's hedging program, June to 7 December 2026 · ChartHorizon dashboard</figcaption>
 </figure>
 
