@@ -432,9 +432,14 @@ since **2026-09-19**, **`/dashboard/` links to the public source mirror**
   pointing at objects that do not exist yet. Since 2026-09-19 a third step joins it, **first**:
   re-sync and tag the public mirror (`dashboard/tools/publish-dashboard.sh --tag v<version>`),
   because the foot of this page now offers that mirror as the source these builds were frozen from.
-  Note `dashboard/tools/download-stats.py` reads **Cloudflare zone analytics**, not GitHub's
-  `download_count` — it has since 2026-08-21, and the GitHub-era numbers survive as a frozen
-  baseline CSV in the monorepo, so deleting those releases cost no history.
+  **The buttons do not link the files directly since 2026-12-30**: `dl_repo` is
+  `https://chart-horizon.com/get`, where a worker (`ops/worker-downloads` in the monorepo) counts
+  the click and answers 302 to the same path on `dl.chart-horizon.com`. Internal only, nothing of
+  it shows on the page. It stores day, version, platform, bot yes/no and a count, no IP, so
+  `privacy.html` is unaffected. The address is absolute on purpose (the build check reads a
+  root-relative href as a file in `_site`), `/get/*` in `_redirects` is the uncounted fallback
+  should the worker be off, and `robots.txt` keeps crawlers out of `/get/`. The GitHub-era numbers
+  survive as a frozen baseline CSV in the monorepo.
   **The `.dl-source` line** under the first-run disclosure is the AGPL source offer: one link,
   to the public mirror, styled as the block's closing furniture rather than a second CTA. See the
   constraint note at the top of this file for why it is allowed to exist at all.

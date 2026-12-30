@@ -31,3 +31,9 @@
 /2026/08/16/hedgers-ledger/         /ledger/   301
 /2026/08/21/hedgers-ledger/         /ledger/   301
 /2026/08/28/hedgers-ledger/         /ledger/   301
+
+# The download buttons on /dashboard/ go through chart-horizon.com/get/, where a worker counts
+# the click and redirects to the file (ops/worker-downloads in the monorepo). The worker runs
+# in front of Pages, so this rule is normally never reached: it is the fallback that keeps the
+# downloads working, uncounted, should the worker be switched off.
+/get/*  https://dl.chart-horizon.com/:splat  302
