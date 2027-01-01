@@ -1,6 +1,6 @@
 {
-  "as_of": "Dec 29, 2026",
-  "generated": "2026-12-30",
+  "as_of": "Dec 31, 2026",
+  "generated": "2027-01-01",
   "max_score": 5,
   "pair_max": 10,
   "pair_threshold": 6,
@@ -18,8 +18,8 @@
     },
     {
       "cur": "USD",
-      "score": 0.4,
-      "label": "+0.4"
+      "score": 1.4,
+      "label": "+1.4"
     },
     {
       "cur": "CAD",
@@ -30,13 +30,13 @@
   "bearish": [
     {
       "cur": "CHF",
-      "score": -3,
-      "label": "-3"
+      "score": -4,
+      "label": "-4"
     },
     {
       "cur": "JPY",
-      "score": -3,
-      "label": "-3"
+      "score": -2.8,
+      "label": "-2.8"
     },
     {
       "cur": "EUR",
@@ -53,33 +53,33 @@
   "bullish_pairs": [
     {
       "pair": "AUD/CHF",
-      "spread": 7,
-      "label": "Bull +7/10"
+      "spread": 8,
+      "label": "Bull +8/10"
     },
     {
       "pair": "AUD/JPY",
-      "spread": 7,
-      "label": "Bull +7/10"
+      "spread": 6.8,
+      "label": "Bull +6.8/10"
     },
     {
       "pair": "NZD/CHF",
-      "spread": 4.5,
-      "label": "Bull +4.5/10"
+      "spread": 5.5,
+      "label": "Bull +5.5/10"
+    },
+    {
+      "pair": "USD/CHF",
+      "spread": 5.4,
+      "label": "Bull +5.4/10"
     },
     {
       "pair": "NZD/JPY",
-      "spread": 4.5,
-      "label": "Bull +4.5/10"
+      "spread": 4.3,
+      "label": "Bull +4.3/10"
     },
     {
-      "pair": "AUD/CAD",
-      "spread": 3.7,
-      "label": "Bull +3.7/10"
-    },
-    {
-      "pair": "AUD/USD",
-      "spread": 3.6,
-      "label": "Bull +3.6/10"
+      "pair": "CAD/CHF",
+      "spread": 4.3,
+      "label": "Bull +4.3/10"
     }
   ],
   "bearish_pairs": [
@@ -100,8 +100,8 @@
     },
     {
       "pair": "EUR/USD",
-      "spread": 2.3,
-      "label": "Bear -2.3/10"
+      "spread": 3.3,
+      "label": "Bear -3.3/10"
     },
     {
       "pair": "EUR/CAD",
@@ -177,13 +177,13 @@
     },
     {
       "cur": "JPY",
-      "policy": "1.25%",
+      "policy": "1.50%",
       "bank": "Bank of Japan",
       "instrument": "Overnight Call Rate",
-      "bias": -1,
-      "bias_label": "-1",
+      "bias": -0.8,
+      "bias_label": "-0.8",
       "tone": "bear",
-      "as_of": "2026-09-24"
+      "as_of": "2026-12-21"
     },
     {
       "cur": "CHF",
