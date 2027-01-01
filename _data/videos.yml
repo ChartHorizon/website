@@ -30,7 +30,7 @@
 # Only a video with no thumbchart (a plate-only cover) falls back to the YouTube thumbnail,
 # copied once: curl -sfL -o /tmp/yt.jpg "https://i.ytimg.com/vi/<id>/maxresdefault.jpg"
 
-- id: MFDRjajUHUs
+- id: ZFWr0AEwwi4
   title: "How to Read Price Action: Why Markets Rise on Bad News"
   date: 2027-01-01
   alt: "Video cover: a thick ink line falls, turns and climbs to a red sun over a brush-drawn tree on paper, titled Bad news, higher price"
