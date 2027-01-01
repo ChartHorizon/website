@@ -54,6 +54,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFont, ImageOps
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = pathlib.Path(os.environ.get("CH_CONTENT", pathlib.Path.home() / "charthorizon/content"))
 SCENES = CONTENT / "assets/brand/thumb-scenes"
+PLATES = CONTENT / "video/public"          # holds plates/
 
 # --- palette: assets/css/blog.css -----------------------------------------
 CREAM = (243, 246, 250)          # --ink in the dark edition
@@ -121,6 +122,21 @@ MOTIFS = {
     "strait":   "thumb-scene-33.png",                # a steamer (not a tanker) by moonlight
     "switch":   "thumb-scene-34.png",                # wet rails dividing at night
     "storm":    "thumb-scene-35.png",                # lighthouse in a breaking wave
+    # Real photographs, 1900-1929, free of rights (operator, 2027-01-01: the long-form
+    # video's plates may be used here). Cropped and toned already, so they come from the
+    # video's folder; title, source and rights of each are in the content repo,
+    # assets/brand/plates/plates.json.
+    "skyline":  "plates/lower-manhattan-towers-1928.jpg",
+    "piers":    "plates/manhattan-piers-1924.jpg",
+    "curb":     "plates/curb-market-1907.jpg",            # brokers in the street
+    "floor":    "plates/exchange-floor-hidden-camera-1907.jpg",
+    "bank-run": "plates/failed-bank-crowd-1908.jpg",
+    "crash":    "plates/crowd-outside-nyse-after-crash-1929.jpg",
+    "wheat":    "plates/unloading-wheat-buffalo-1900.jpg",
+    "elevators":"plates/lifting-bridge-buffalo-1900.jpg",
+    "ore":      "plates/ore-docks-duluth-1910.jpg",
+    "bridge":   "plates/manhattan-bridge-building-1909.jpg",
+    "winter":   "plates/central-park-winter-1910.jpg",
 }
 
 SS = 2                                    # supersample, then downsample once at the end
@@ -158,12 +174,15 @@ def base_photo(motif: str) -> Image.Image:
     """Luminance duotone, navy to cream. Colour in the source is discarded, so a warm
     and a cold photograph of the same subject come out alike — the same treatment the
     video pipeline's Thumbnail.tsx applies, for the same reason."""
-    path = SCENES / MOTIFS[motif]
+    name = MOTIFS[motif]
+    path = (PLATES if name.startswith("plates/") else SCENES) / name
     if not path.exists():
         sys.exit(f"!! motif not found: {path}\n   set $CH_CONTENT if the content repo is elsewhere")
     im = cover(Image.open(path).convert("RGB"), W, H)
     im = ImageOps.colorize(ImageOps.grayscale(im), NAVY, CREAM)
-    return ImageEnhance.Brightness(im).enhance(0.82)
+    # The plates are printed brighter than the other pool, and the wordmark stands on their sky:
+    # at 0.82 it measured 3.7:1, at 0.62 every one of them is over 4.5.
+    return ImageEnhance.Brightness(im).enhance(0.62 if name.startswith("plates/") else 0.82)
 
 
 def price_panel(chart: pathlib.Path) -> Image.Image:
